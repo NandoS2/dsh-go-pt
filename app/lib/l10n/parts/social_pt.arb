@@ -306,5 +306,6 @@
   "porchHostCap": "Visitas recebidas em pessoa, por dia",
   "porchHostCapNote": "Convidados acima do limite ainda aparecem; a companheira deles conclui a visita do lado deles, na cota deles.",
   "porchShareMemories": "Ela pode falar dos dias de vocês",
-  "porchShareMemoriesHint": "Ela compartilha um momento recente, sem detalhes privados"
+  "porchShareMemoriesHint": "Ela compartilha um momento recente, sem detalhes privados",
+  "porchMailPaused": "O serviço de caixa de correio está pausado. O emparelhamento e as visitas estão indisponíveis. Os cartões continuam funcionando."
 }

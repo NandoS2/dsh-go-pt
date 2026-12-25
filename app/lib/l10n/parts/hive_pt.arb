@@ -123,7 +123,7 @@
   "hiveAskOwnWords": "Responda com suas palavras…",
   "hiveAskFailed": "Não entregue. Tente de novo",
   "hiveModeAsk": "Perguntar",
-  "hiveModeAuto": "Auto",
+  "hiveModeAuto": "Automático",
   "hiveModePlan": "Planejar",
   "hiveModeReadOnly": "Somente leitura",
   "hiveModeBypass": "Ignorar",
@@ -537,10 +537,82 @@
   "hiveUseCurrentDshAbout": "Mantém o contexto e as configurações. Os outros membros leem as mensagens novas depois.",
   "roomAsks": "{who} pergunta a {to}",
   "roomReplies": "{who} responde a {to}",
-  "roomTells": "{who} to {to}",
+  "roomTells": "{who} para {to}",
   "roomAsksYou": "{who} pergunta a você",
   "roomRepliesYou": "{who} responde a você",
   "roomTellsYou": "{who} para você",
   "roomLatest": "Mais recente",
-  "roomMadeCount": "{count, plural, =1{1 file} other{{count} files}}"
+  "roomMadeCount": "{count, plural, =1{1 arquivo} other{{count} arquivos}}",
+  "@roomAsks": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "@roomReplies": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "@roomTells": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "@roomAsksYou": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "@roomRepliesYou": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "@roomTellsYou": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "@roomSeatConfigureTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@hiveNewRoomAddAnother": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@hiveRoomSeatLimitReached": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
 }

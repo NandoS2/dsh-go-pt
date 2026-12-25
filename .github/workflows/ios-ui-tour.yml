@@ -45,7 +45,7 @@ jobs:
 
       - name: Resolve dependencies
         run: |
-          python3 app/tool/l10n_merge.py --no-gen
+          python3 app/tool/l10n_merge.py --no-gen --locale pt
           cd app
           flutter pub get --enforce-lockfile
           flutter gen-l10n

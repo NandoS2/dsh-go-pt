@@ -52,7 +52,9 @@ jobs:
       - name: Buscar upstream
         run: |
           git remote add upstream https://github.com/ccch1mneyyy/dsh-Go.git 2>/dev/null || true
-          git fetch --no-tags upstream main
+          # O repositorio e publico: sem isso o git tenta pedir credencial e
+          # falha com "could not read Username for https://github.com".
+          GIT_TERMINAL_PROMPT=0 git fetch --no-tags upstream main
           echo "UPSTREAM_SHA=$(git rev-parse upstream/main)" >> "$GITHUB_ENV"
           echo "upstream: $(git rev-parse --short upstream/main)"
 
@@ -298,7 +300,10 @@ jobs:
             echo "- upstream: \`$UPSTREAM_SHA\`"
             echo "- mudou: \`${{ steps.check.outputs.changed }}\`"
             echo "- merge ok: \`${{ steps.merge.outputs.ok }}\`"
-            [ -f pt-fill-report.txt ] && echo "- chaves: $(cat pt-fill-report.txt)"
+            # Ultima linha do bloco: o [ -f ] que falha quando o arquivo nao
+            # existe derrubaria o passo inteiro (e o job) no caso "nada a
+            # fazer", que e o caminho normal.
+            [ ! -f pt-fill-report.txt ] || echo "- chaves: $(cat pt-fill-report.txt)"
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Avisar no Telegram

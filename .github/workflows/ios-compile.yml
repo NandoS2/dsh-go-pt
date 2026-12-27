@@ -118,7 +118,7 @@ jobs:
       - name: Resolve dependencies
         run: |
           flutter --version
-          python3 app/tool/l10n_merge.py --no-gen
+          python3 app/tool/l10n_merge.py --no-gen --locale pt
           cd app
           flutter pub get --enforce-lockfile
           flutter gen-l10n
@@ -471,7 +471,7 @@ jobs:
       - name: Resolve dependencies
         if: ${{ !cancelled() && steps.prepare.outcome == 'success' }}
         run: |
-          python3 app/tool/l10n_merge.py --no-gen
+          python3 app/tool/l10n_merge.py --no-gen --locale pt
           cd app
           flutter pub get --enforce-lockfile
           flutter gen-l10n

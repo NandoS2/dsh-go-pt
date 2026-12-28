@@ -544,6 +544,10 @@ class _SettingsOverviewState extends ConsumerState<SettingsOverview> {
         leading = AccountAvatar(profile: account.profile, size: OverviewCard.avatarSize);
         title = account.profile?.displayName ?? l10n.hubSettingsAccount;
         subtitle = balanceLine ?? account.profile?.contact ?? l10n.commonSignedIn;
+      case AccountPhase.signingIn when kHideDeepSeekAccount:
+        leading = const OverviewGlyph(AppIcons.apiKey);
+        title = l10n.hubSettingsApiKey;
+        subtitle = l10n.hubSettingsSigningIn;
       case AccountPhase.signingIn:
         leading = const OverviewGlyph(AppIcons.apiKey);
         title = l10n.hubSettingsAccount;
@@ -566,10 +570,6 @@ class _SettingsOverviewState extends ConsumerState<SettingsOverview> {
           mono = balanceLine == null;
           warn = low;
         }
-      case AccountPhase.signingIn when kHideDeepSeekAccount:
-        leading = const OverviewGlyph(AppIcons.apiKey);
-        title = l10n.hubSettingsApiKey;
-        subtitle = l10n.hubSettingsSigningIn;
       case AccountPhase.unsupported:
         leading = const OverviewGlyph(AppIcons.apiKey);
         title = l10n.hubSettingsNoApiKey;

@@ -17734,6 +17734,9 @@ class L10nJa extends L10n {
   String get localeKo => '한국어';
 
   @override
+  String get localePt => 'Português (Brasil)';
+
+  @override
   String get localEnvChooseTitle => 'DSHをどこで実行しますか？';
 
   @override

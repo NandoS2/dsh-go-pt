@@ -328,7 +328,7 @@
   "stateDiagnosticsSaved": "Salvo em {where}",
   "stateDownloadsPrefix": "Downloads/",
   "stateSharePluginCount": "{count, plural, =1{1 plugin} other{{count} plugins}}",
-  "stateShareSkillCount": "{count, plural, =1{1 skill} other{{count} skills}}",
+  "stateShareSkillCount": "{count, plural, =1{1 habilidade} other{{count} habilidades}}",
   "stateShareSettingCount": "{count, plural, =1{1 grupo de configurações} other{{count} grupos de configurações}}",
   "stateAlertCompletedReply": "Concluído · {reply}",
   "stateAlertErrorDetail": "Erro · {detail}",

@@ -9,6 +9,7 @@ import 'app_localizations_en.dart';
 import 'app_localizations_es.dart';
 import 'app_localizations_ja.dart';
 import 'app_localizations_ko.dart';
+import 'app_localizations_pt.dart';
 import 'app_localizations_ru.dart';
 import 'app_localizations_zh.dart';
 
@@ -99,6 +100,7 @@ abstract class L10n {
     Locale('es'),
     Locale('ja'),
     Locale('ko'),
+    Locale('pt'),
     Locale('ru'),
     Locale('zh'),
   ];
@@ -32518,6 +32520,12 @@ abstract class L10n {
   /// In zh, this message translates to:
   /// **'한국어'**
   String get localeKo;
+
+  /// No description provided for @localePt.
+  ///
+  /// In zh, this message translates to:
+  /// **'Português (Brasil)'**
+  String get localePt;
 
   /// No description provided for @localEnvChooseTitle.
   ///
@@ -72017,7 +72025,7 @@ class _L10nDelegate extends LocalizationsDelegate<L10n> {
   }
 
   @override
-  bool isSupported(Locale locale) => <String>['en', 'es', 'ja', 'ko', 'ru', 'zh'].contains(locale.languageCode);
+  bool isSupported(Locale locale) => <String>['en', 'es', 'ja', 'ko', 'pt', 'ru', 'zh'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_L10nDelegate old) => false;
@@ -72034,6 +72042,8 @@ L10n lookupL10n(Locale locale) {
       return L10nJa();
     case 'ko':
       return L10nKo();
+    case 'pt':
+      return L10nPt();
     case 'ru':
       return L10nRu();
     case 'zh':

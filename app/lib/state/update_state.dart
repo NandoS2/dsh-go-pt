@@ -696,7 +696,7 @@ class AppUpdateController extends Notifier<AppUpdateState> {
     final now = _now();
     final checker = UpdateChecker(
       http: _http,
-      sources: updateSourcesWith(prefs?.getString(altFeedPrefKey)),
+      sources: _sources,
       userAgent: _userAgent,
     );
     final result = await checker.check(preferred: prefs?.getString(_endpointKey));
@@ -837,6 +837,15 @@ class AppUpdateController extends Notifier<AppUpdateState> {
   /// The alternative manifest typed in Settings ('' = use the built-in one).
   String get altFeed => _prefs?.getString(altFeedPrefKey) ?? '';
 
+  /// The sources a check or download uses: the alternative manifest from
+  /// Settings when set, otherwise whatever [updateSourcesProvider] resolves.
+  /// Reading the provider here (instead of rebuilding the defaults) keeps
+  /// tests and any future override in charge of where the app asks.
+  UpdateSources get _sources {
+    final alt = _prefs?.getString(altFeedPrefKey) ?? '';
+    return alt.trim().isEmpty ? ref.read(updateSourcesProvider) : updateSourcesWith(alt);
+  }
+
   /// Saves [value] as the alternative manifest. An empty value restores the
   /// built-in repository; anything else must be an http(s) URL ending in .json.
   Future<void> setAltFeed(String value) async {
@@ -891,7 +900,7 @@ class AppUpdateController extends Notifier<AppUpdateState> {
     if (!owns()) return;
 
     final prefs = _prefs;
-    final sources = updateSourcesWith(prefs?.getString(altFeedPrefKey));
+    final sources = _sources;
     final mirror = prefs?.getString(_mirrorKey);
     var sha256 = asset.sha256;
     if (sha256 == null) {

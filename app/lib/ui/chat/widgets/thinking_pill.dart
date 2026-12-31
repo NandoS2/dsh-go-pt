@@ -208,10 +208,10 @@ class _ThinkingPillState extends State<ThinkingPill> {
   @override
   Widget build(BuildContext context) {
     final active = widget.active;
-    final open = active || _expanded;
+    final open = _open;
     final reasoning = _filtered(widget.reasoning);
-    final preview = open ? '' : thinkingPreview(reasoning);
-    final heading = (active, _expanded, preview, widget.meta);
+    final preview = open || active ? '' : thinkingPreview(reasoning);
+    final heading = (active, open, _expanded, preview, widget.meta);
     if (heading != _headerInputs) {
       _headerInputs = heading;
       _header = Builder(builder: (context) => _buildHeader(context, preview));
@@ -230,8 +230,8 @@ class _ThinkingPillState extends State<ThinkingPill> {
               onBodyTap: collapse,
             )
           : _CollapsibleReasoningBody(
-              onCollapse: collapse,
-              child: MarkdownBody(text: reasoning.trim(), streaming: active, secondary: true, selectable: false),
+              onCollapse: _closeFullText,
+              child: _reasoningText(context, reasoning.trim(), active, automatic),
             );
     }
 

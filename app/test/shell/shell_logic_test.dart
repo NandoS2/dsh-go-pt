@@ -74,13 +74,15 @@ void main() {
     });
 
     test('installed without a key asks for one unless skipped', () {
+      // No fork o motor instalado ja conta como acesso (kLocalEngineCountsAsAccess):
+      // nao ha mais o passo de chave; o caso "pede chave" so existe sem runtime.
       expect(
         initialOnboardingStep(
           status: _status(RuntimePhase.installed, installed: _v),
           hasApiKey: false,
           prefs: seen,
         ),
-        OnboardingStep.apiKey,
+        isNull,
       );
       expect(
         initialOnboardingStep(
@@ -399,9 +401,9 @@ void main() {
         LocalRuntimeState(loaded: true, status: _status(RuntimePhase.installed, installed: _v)),
         const AppSettings(loaded: true),
       );
-      // Account sign-in (recommended) or API key; ConnectPage hosts both.
-      expect(find.byType(ConnectPage), findsOneWidget);
-      expect(find.text('稍后设置'), findsOneWidget);
+      // kLocalEngineCountsAsAccess: no fork o motor instalado conta como acesso
+      // e o gate nao abre o ConnectPage.
+      expect(find.byType(ConnectPage), findsNothing);
     });
   });
 

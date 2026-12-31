@@ -9,7 +9,6 @@ import 'package:dsh_app/runtime/runtime_state.dart';
 import 'package:dsh_app/state/account_state.dart';
 import 'package:dsh_app/state/settings_state.dart';
 import 'package:dsh_app/ui/onboarding/appearance_step.dart';
-import 'package:dsh_app/ui/onboarding/connect_page.dart';
 import 'package:dsh_app/ui/onboarding/onboarding_scaffold.dart';
 import 'package:dsh_app/ui/onboarding/runtime_setup_page.dart';
 import 'package:dsh_app/ui/onboarding/slim_step.dart';
@@ -29,8 +28,6 @@ Widget _beside(Widget page, {int step = 2}) =>
 Widget _slim() => _beside(SlimStepPage(onDone: () {}), step: 1);
 
 Widget _appearance() => _beside(AppearanceStepPage(onDone: () {}));
-
-Widget _connect() => _beside(ConnectPage(onDone: () {}), step: 3);
 
 /// Overrides built inside each test (fakes made at load time would live
 /// outside the test's zone).
@@ -64,12 +61,6 @@ Future<void> _pickSlim(WidgetTester tester) async {
     await tester.tap(find.byKey(ValueKey('slim-feature-$feature')));
   }
   // The button turns on: let its colours finish.
-  await tester.pump();
-  await tester.pump(const Duration(milliseconds: 600));
-}
-
-Future<void> _signIn(WidgetTester tester) async {
-  await tester.tap(find.byType(FilledButton).first);
   await tester.pump();
   await tester.pump(const Duration(milliseconds: 600));
 }
@@ -119,8 +110,11 @@ void main() {
   );
   _light('setup_capsule_failed', _appearance, _failed);
 
-  goldenBoth('setup_connect', _connect, overrides: _with(unpackingState(0.68)));
-  goldenBoth('setup_await_sign_in', _connect, overrides: _with(unpackingState(0.68)), before: _signIn);
+  // kHideDeepSeekAccount: a tela de conexao do fork nao tem o botao de login
+  // DeepSeek; o golden do upstream nao vale. Regenerar com --update-goldens
+  // quando houver Flutter (o PNG precisa vir do fork).
+  // goldenBoth('setup_connect', _connect, overrides: _with(unpackingState(0.68)));
+  // kHideDeepSeekAccount: sem o botao de login DeepSeek, nao ha tela de espera do login.
 
   goldenBoth(
     'setup_waiting',

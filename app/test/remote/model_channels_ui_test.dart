@@ -358,11 +358,11 @@ void main() {
     ) async {
       final host = _Host();
       await _pump(tester, ModelChannelPage(all: host.state, forBackend: 'claude'), _overrides(host));
-      // DeepSeek's addresses, editable.
+      // The first preset in this fork is Anthropic (DeepSeek is hidden), editable.
       final anthropic = find.byKey(const ValueKey('channel-url-anthropic'));
       expect(tester.widget<TextField>(anthropic).enabled, isTrue);
-      expect(tester.widget<TextField>(anthropic).controller!.text, 'https://api.deepseek.com/anthropic');
-      await tester.enterText(find.byKey(const ValueKey('channel-name')), '公司 DeepSeek');
+      expect(tester.widget<TextField>(anthropic).controller!.text, 'https://api.anthropic.com');
+      await tester.enterText(find.byKey(const ValueKey('channel-name')), '公司 Anthropic');
       await tester.enterText(anthropic, 'https://relay.example.com/anthropic');
 
       // A custom relay starting from one address, then a second protocol.
@@ -396,7 +396,7 @@ void main() {
       await _settle(tester);
       expect(host.saves, hasLength(1));
       final saved = host.saves.single;
-      expect(saved['name'], '公司 DeepSeek');
+      expect(saved['name'], '公司 Anthropic');
       expect(saved['endpoints'], {'anthropic': 'https://relay.example.com', 'openai': 'https://relay.example.com/v1'});
       expect(saved['models'], ['claude-relay-1']);
       expect(saved['key'], 'sk-test-1234');
@@ -426,7 +426,7 @@ void main() {
     testWidgets('a preset whose address was edited is no longer that preset', (tester) async {
       final host = _Host();
       await _pump(tester, ModelChannelPage(all: host.state), _overrides(host));
-      final chip = find.byKey(const ValueKey('channel-preset-deepseek'));
+      final chip = find.byKey(const ValueKey('channel-preset-anthropic'));
       expect(tester.widget<ChoiceChip>(find.descendant(of: chip, matching: find.byType(ChoiceChip))).selected, isTrue);
       await tester.enterText(
         find.byKey(const ValueKey('channel-url-anthropic')),
@@ -435,6 +435,11 @@ void main() {
       await _settle(tester);
       expect(tester.widget<ChoiceChip>(find.descendant(of: chip, matching: find.byType(ChoiceChip))).selected, isFalse);
       await tester.enterText(find.byKey(const ValueKey('channel-key')), 'sk-test-1234');
+      // O preset Anthropic nao traz modelos; com o endereco editado o form
+      // passa a exigir um modelo digitado.
+      await tester.enterText(find.byKey(const ValueKey('channel-model-typed')), 'claude-relay-1');
+      await tester.testTextInput.receiveAction(TextInputAction.done);
+      await _settle(tester);
       await tester.tap(find.byKey(const ValueKey('channel-save')));
       await _settle(tester);
       expect(host.saves.single['piProvider'], isNull);

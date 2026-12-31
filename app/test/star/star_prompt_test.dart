@@ -111,7 +111,7 @@ const _halfHour = Duration(minutes: 30);
 /// Half an hour in: due.
 const _due = StarPromptRecord(used: _halfHour);
 
-final _github = Uri.parse('https://github.com/ccch1mneyyy/dsh-go');
+final _github = Uri.parse('https://github.com/NandoS2/dsh-go-pt');
 
 String _title(int hours) => lookupL10n(AppLocale.zhCN).starPromptTitle(hours);
 
@@ -813,9 +813,13 @@ void main() {
               ...bench.overrides,
               localRuntimeProvider.overrideWith(
                 () => FakeRuntime(
-                  const LocalRuntimeState(
+                  // No fork, engine instalado ja conta como acesso; para ficar no
+                  // primeiro uso (sem acesso) quando connected e false, o runtime falta.
+                  LocalRuntimeState(
                     loaded: true,
-                    status: RuntimeStatus(phase: RuntimePhase.installed, installedVersion: 'r1', bundledVersion: 'r1'),
+                    status: connected
+                        ? const RuntimeStatus(phase: RuntimePhase.installed, installedVersion: 'r1', bundledVersion: 'r1')
+                        : const RuntimeStatus(phase: RuntimePhase.notInstalled, bundledVersion: 'r1'),
                   ),
                 ),
               ),

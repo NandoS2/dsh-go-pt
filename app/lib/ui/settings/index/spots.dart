@@ -1369,6 +1369,14 @@ abstract final class Spots {
     title: (l) => l.updateAutoCheck,
     keywords: (l) => l.searchKwUpdateAuto,
   );
+  static final updateFeed = SettingSpot(
+    'update-feed',
+    page: SettingsPageId.about,
+    // Sem chave l10n: o gen-l10n so conhece as chaves de parts/*.arb, e uma
+    // chave nova escrita a mao seria apagada por `flutter pub get`.
+    title: (l) => 'Feed alternativo',
+    keywords: (l) => l.searchKwUpdate,
+  );
   static final star = SettingSpot(
     'star',
     page: SettingsPageId.about,
@@ -1475,6 +1483,7 @@ final _rows = <SettingSpot>[
   Spots.version,
   Spots.updateCheck,
   Spots.updateAuto,
+  Spots.updateFeed,
   Spots.star,
   Spots.licenses,
 ];

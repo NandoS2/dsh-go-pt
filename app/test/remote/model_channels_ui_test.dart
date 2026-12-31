@@ -435,6 +435,11 @@ void main() {
       await _settle(tester);
       expect(tester.widget<ChoiceChip>(find.descendant(of: chip, matching: find.byType(ChoiceChip))).selected, isFalse);
       await tester.enterText(find.byKey(const ValueKey('channel-key')), 'sk-test-1234');
+      // O preset Anthropic nao traz modelos; com o endereco editado o form
+      // passa a exigir um modelo digitado.
+      await tester.enterText(find.byKey(const ValueKey('channel-model-typed')), 'claude-relay-1');
+      await tester.testTextInput.receiveAction(TextInputAction.done);
+      await _settle(tester);
       await tester.tap(find.byKey(const ValueKey('channel-save')));
       await _settle(tester);
       expect(host.saves.single['piProvider'], isNull);

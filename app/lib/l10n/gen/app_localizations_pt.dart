@@ -37311,6 +37311,9 @@ class L10nPt extends L10n {
   String get updateCheck => 'Verificar atualizações';
 
   @override
+  String get updateAltFeedTitle => 'Feed alternativo';
+
+  @override
   String get updateAutoCheck => 'Verificar automaticamente';
 
   @override

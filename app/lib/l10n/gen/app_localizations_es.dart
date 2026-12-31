@@ -37553,6 +37553,9 @@ class L10nEs extends L10n {
   String get updateCheck => 'Buscar actualizaciones';
 
   @override
+  String get updateAltFeedTitle => 'Feed alternativo';
+
+  @override
   String get updateAutoCheck => 'Comprobar automáticamente';
 
   @override

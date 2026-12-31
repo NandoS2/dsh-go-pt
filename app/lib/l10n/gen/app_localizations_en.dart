@@ -36993,6 +36993,9 @@ class L10nEn extends L10n {
   String get updateCheck => 'Check for updates';
 
   @override
+  String get updateAltFeedTitle => 'Alternative feed';
+
+  @override
   String get updateAutoCheck => 'Check automatically';
 
   @override

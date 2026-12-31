@@ -64543,6 +64543,12 @@ abstract class L10n {
   /// **'检查更新'**
   String get updateCheck;
 
+  /// No description provided for @updateAltFeedTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Alternative feed'**
+  String get updateAltFeedTitle;
+
   /// No description provided for @updateAutoCheck.
   ///
   /// In zh, this message translates to:

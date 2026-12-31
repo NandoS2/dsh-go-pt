@@ -35467,6 +35467,9 @@ class L10nKo extends L10n {
   String get updateCheck => '업데이트 확인';
 
   @override
+  String get updateAltFeedTitle => '대체 피드';
+
+  @override
   String get updateAutoCheck => '자동 업데이트 확인';
 
   @override

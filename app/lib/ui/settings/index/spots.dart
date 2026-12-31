@@ -1369,6 +1369,12 @@ abstract final class Spots {
     title: (l) => l.updateAutoCheck,
     keywords: (l) => l.searchKwUpdateAuto,
   );
+  static final updateFeed = SettingSpot(
+    'update-feed',
+    page: SettingsPageId.about,
+    title: (l) => l.updateAltFeedTitle,
+    keywords: (l) => l.searchKwUpdate,
+  );
   static final star = SettingSpot(
     'star',
     page: SettingsPageId.about,
@@ -1475,6 +1481,7 @@ final _rows = <SettingSpot>[
   Spots.version,
   Spots.updateCheck,
   Spots.updateAuto,
+  Spots.updateFeed,
   Spots.star,
   Spots.licenses,
 ];

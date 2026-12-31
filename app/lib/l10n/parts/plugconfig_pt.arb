@@ -63,5 +63,7 @@
   "pluginConfigNameWorktree": "Gerenciador de worktree",
   "pluginConfigNameWorktreeTools": "Ferramentas de worktree",
   "pluginConfigNameRalphWorkflow": "Motor de fluxo de trabalho",
-  "pluginConfigNameRalphTools": "Ferramentas Ralph"
+  "pluginConfigNameRalphTools": "Ferramentas Ralph",
+  "pluginConfigShortcut": "Plugin settings",
+  "pluginConfigRelayHint": "The host’s web home page opens. Find this plugin in the plugin list."
 }

@@ -135,5 +135,13 @@
   "searchNeedsSlimShown": "Guardado no modo Simples",
   "searchKwSlimMode": "simples,simplificar,ocultar,limpar,recursos demais,excesso,companheiro,sala,taverna,pet,ilha da baleia,comunidade,fórum",
   "searchKwAgents": "agentes,Claude,Codex,Antigravity,agy,agente externo,login de agente,modo de permissão",
-  "searchKwAgentChannels": "canal personalizado,canal de terceiros,relay,agregador,chave de API,login oficial,OAuth,gateway local,trocar canal"
+  "searchKwAgentChannels": "canal personalizado,canal de terceiros,relay,agregador,chave de API,login oficial,OAuth,gateway local,trocar canal",
+  "searchKwEngineHeapCap": "low memory,heap size,memory limit,Node",
+  "searchKwReleaseEngine": "free memory,release memory,stop engine,shut down local engine",
+  "searchKwSidebarBrowser": "sidebar browser,web page,open URL,in-app browser",
+  "searchKwContributors": "authors,developers,credits,GitHub",
+  "searchClearHistory": "Clear search history",
+  "searchKwMoveDevice": "new phone,transfer settings,device migration,change phones",
+  "searchKwHideReplyFork": "hide fork,branch conversation,reply buttons,more menu",
+  "searchKwHideReplyRegenerate": "hide regenerate,retry,generate again,reply buttons,more menu"
 }

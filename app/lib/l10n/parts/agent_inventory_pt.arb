@@ -27,5 +27,8 @@
   "agentInstructionNew": "Ainda não existe; salvar cria",
   "agentInstructionPlaceholder": "Notas para o agente, como compilar e as convenções",
   "agentInstructionLoadFailed": "Não foi possível ler este arquivo",
-  "agentInstructionSaveFailed": "Não foi possível salvar: {error}"
+  "agentInstructionSaveFailed": "Não foi possível salvar: {error}",
+  "agentInventoryAcpNote": "Only MCP servers supplied by DSH Go are listed. Their connection status is unknown. The CLI’s own MCP servers, skills, subagents and instructions are not read.",
+  "agentInventoryUnread": "Not read",
+  "agentMcpSupplied": "Supplied"
 }

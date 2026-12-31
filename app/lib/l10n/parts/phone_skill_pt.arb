@@ -135,5 +135,14 @@
   "phoneSkillScriptRenameTitle": "Nome do parâmetro",
   "phoneSkillScriptRenameHint": "O modelo passa o valor com este nome ao reproduzir",
   "phoneSkillScriptRenamed": "Renomeado",
-  "phoneSkillScriptGone": "Este skill não tem mais roteiro de reprodução."
+  "phoneSkillScriptGone": "Este skill não tem mais roteiro de reprodução.",
+  "phoneSkillsRecentSkip": "Last skipped draft on this device",
+  "phoneSkillsSkipGoal": "The task goal was missing. Try stating it directly.",
+  "phoneSkillsSkipOutcome": "The task did not finish normally or had no final reply.",
+  "phoneSkillsSkipActions": "There was too little usable action history. Some recent actions cannot be learned.",
+  "phoneSkillsSkipModel": "The model did not return a usable skill draft.",
+  "phoneSkillsSkipExisting": "This task used an existing skill, so there was no new draft.",
+  "phoneSkillsSkipProvider": "The model and provider for this task could not be reused.",
+  "phoneSkillsSkipOff": "Phone control or learning was off at the time.",
+  "phoneSkillsSkipFailed": "Drafting or saving failed. Check the engine log in Diagnostics."
 }

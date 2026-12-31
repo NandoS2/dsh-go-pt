@@ -203,5 +203,9 @@
   },
   "workshopAccountSignOut": "Sair",
   "workshopAccountSignedOut": "Você saiu. Para revogar o acesso por completo, remova-o em Aplicativos nas configurações do GitHub.",
-  "workshopAccountSignOutFailed": "Não foi possível sair. Tente novamente mais tarde."
+  "workshopAccountSignOutFailed": "Não foi possível sair. Tente novamente mais tarde.",
+  "workshopErrorCapacity": "The Workshop server is at capacity. A maintainer needs to free up space before you try again.",
+  "workshopErrorBadCatalog": "The workshop catalog has an invalid format and could not be updated.",
+  "workshopErrorCatalogRollback": "The new catalog is older or missing withdrawal records. The cached catalog was kept.",
+  "workshopErrorTls": "Couldn’t establish a secure connection to the Workshop. Try again later or switch networks."
 }

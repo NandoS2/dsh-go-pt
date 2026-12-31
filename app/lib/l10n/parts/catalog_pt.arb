@@ -107,5 +107,9 @@
   "diagnosticsForAi": "Deixar a IA ler os diagnósticos",
   "diagnosticsForAiHint": "Gravar o instantâneo onde o motor pode ler",
   "diagnosticsForAiDone": "Gravado — peça à IA para \"verificar os diagnósticos\"",
-  "diagnosticsForAiFailed": "Não gravado: o runtime local não está instalado"
+  "diagnosticsForAiFailed": "Não gravado: o runtime local não está instalado",
+  "catalogSearchFeatures": "Search features",
+  "catalogNoFeaturesFound": "No matching features",
+  "catalogArtifactsAlias": "Artifacts",
+  "catalogDshChatOnly": "Open a DSH chat to use this feature"
 }

@@ -7,5 +7,17 @@
   "fileUploadToHostHint": "Para o espaço de trabalho desta conversa no computador, sem compressão",
   "fileUploadProgress": "Enviando {done}/{total}: {name}",
   "fileUploadDone": "Enviado para o computador: {names}",
-  "fileUploadFailed": "Não foi possível enviar para o computador"
+  "fileUploadFailed": "Não foi possível enviar para o computador",
+  "fileUploadPercent": "{percent}% · {name}",
+  "fileDisplayOptions": "Sort and display",
+  "fileSortByName": "By name",
+  "fileSortRecent": "Recently modified first",
+  "fileSortLargest": "Largest files first",
+  "fileShowHidden": "Show hidden files and folders",
+  "fileHiddenOnly": "This folder contains only hidden items",
+  "fileWordText": "Preview text",
+  "fileWordLayout": "View PDF layout",
+  "fileWordTextNote": "Text preview omits images and original layout.",
+  "fileRecentlyViewed": "Recently viewed",
+  "fileClearRecentlyViewed": "Clear file history for this chat"
 }

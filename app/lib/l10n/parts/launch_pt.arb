@@ -40,5 +40,16 @@
   "iconShortcutUnsupported": "Esta tela inicial não aceita atalhos",
   "iconShortcutFailed": "Não foi possível adicionar. Tente mais tarde.",
   "searchKwLaunchScreen": "splash,início,tela de abertura,animação de abertura,som de abertura,vídeo de abertura",
-  "searchKwIconShortcut": "atalho,ícone personalizado,imagem da tela inicial"
+  "searchKwIconShortcut": "atalho,ícone personalizado,imagem da tela inicial",
+  "launchPlayOnStartup": "Play on startup",
+  "launchPlaybackOff": "The app will open directly next time. Your chosen launch screen is kept.",
+  "launchFooterPictures": "Pictures and animations up to 8 MB. Plays once at startup. Click to skip.",
+  "launchPickerUnavailable": "Couldn’t open the file picker",
+  "iconShortcutChatAdd": "Add a picture shortcut to the home screen",
+  "iconShortcutChatNote": "Tap the shortcut to open this conversation. Adding it again updates its picture shortcut. Some launchers add a small badge.",
+  "iconShortcutChatUnavailable": "This conversation is unavailable. Try again from the conversation list.",
+  "iconShortcutChatUpdated": "Home screen shortcut updated",
+  "iconShortcutUseCurrent": "Use current app icon",
+  "launchRefreshStatus": "Check engine status again",
+  "launchWaitingSettings": "Reading your settings. If this takes too long, close the app and reopen it."
 }

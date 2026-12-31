@@ -64,5 +64,7 @@
   "linuxProxySameAsHttp": "Igual ao HTTP",
   "linuxProxyLoopbackNote": "127.0.0.1 significa este celular, não seu computador.",
   "linuxProxyUrlInvalid": "Informe um endereço começando com http:// ou https://, como http://127.0.0.1:7890",
-  "searchKwLinux": "Linux,terminal,linha de comando,máquina virtual,gh,GitHub CLI,python,pip,proxy"
+  "searchKwLinux": "Linux,terminal,linha de comando,máquina virtual,gh,GitHub CLI,python,pip,proxy",
+  "linuxAssetsUnavailable": "This app package lacks usable Linux components. Use a build that includes them. Restarting the app or reinstalling Linux won’t add them.",
+  "linuxCloseUnconfirmed": "Linux could not confirm a clean shutdown. Your data is still on disk. Turn off the switch to stop automatic recovery attempts. Reinstalling erases all data inside Linux."
 }

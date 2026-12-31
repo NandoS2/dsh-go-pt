@@ -380,5 +380,16 @@
   "agentStartupNote": "Salvo por host. Trocar de conversa ou abrir o histórico não sobrescreve isto.",
   "agentStartupLastUsed": "Seguir o último usado",
   "agentStartupLastUsedSubtitle": "Reabre o último motor que você usou",
-  "agentStartupUnavailable": "Não detectado no momento"
+  "agentStartupUnavailable": "Não detectado no momento",
+  "agentWake": "Wake session",
+  "agentOpenCwdMissing": "The working directory on the host is missing or inaccessible. Restore access and try again.",
+  "agentRemoveNpm": "Uninstall {name} npm components",
+  "@agentRemoveNpm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentRemoveNpmConfirm": "Uninstall only global npm packages that DSH Go installed on this host. Other apps and devices will also lose access to those commands. Independently installed components, sign-ins and chat history will stay."
 }

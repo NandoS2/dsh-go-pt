@@ -56,5 +56,12 @@
   "liveIosSubtitle": "Mostre seu pet, o progresso e o temporizador na Dynamic Island e na tela de bloqueio",
   "liveIosFooter": "Requer iOS 16.2+ (Dynamic Island ou tela de bloqueio; títulos ficam ocultos na tela de bloqueio). O iOS 17+ permite parar um turno pelo cartão; apps suspensos mostram “Sem atualizar”.",
   "liveIosUnsupported": "Precisa de iOS 16.2 ou superior",
-  "liveIosBlockedText": "Ative as Atividades ao Vivo em Ajustes → DSH Go"
+  "liveIosBlockedText": "Ative as Atividades ao Vivo em Ajustes → DSH Go",
+  "notifyHideDetails": "Hide chat details",
+  "notifyHideDetailsHint": "Chat notifications, live activities and desktop pet alerts show status only. Open the chat to see details and approve requests.",
+  "searchKwNotifyHideDetails": "privacy lock screen notification preview hide summary approval",
+  "liveChipStatus": "Show status in the chip",
+  "liveChipStatusHint": "While a chat is running, use a short status in the status bar chip instead of a timer. The system decides how it appears.",
+  "searchKwLiveChipStatus": "status bar,chip,timer,island,live activity",
+  "searchNeedsLiveUpdates": "Requires Live Updates permission on Android 16 or later"
 }

@@ -67,27 +67,6 @@ class AppUpdateTiles extends ConsumerWidget {
       ],
     );
   }
-}
-
-class UpdateCheckTile extends ConsumerWidget {
-  const UpdateCheckTile({super.key, this.tint, this.subtitle});
-
-  final int? tint;
-  final String? subtitle;
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final update = ref.watch(appUpdateProvider);
-    return SettingsTile(
-      icon: tint == null ? null : AppIcons.checkUpdate,
-      tint: tint ?? 0,
-      spot: Spots.updateCheck,
-      subtitle: subtitle,
-      value: _value(context, update),
-      onTap: update.check == UpdateCheckPhase.checking ? null : () => unawaited(checkForUpdates(context, ref)),
-      chevron: update.check != UpdateCheckPhase.checking,
-    );
-  }
 
   /// Asks for an alternative `update.json` URL; an empty answer restores the
   /// built-in repository.
@@ -118,6 +97,28 @@ class UpdateCheckTile extends ConsumerWidget {
     if (url == null) return;
     await controller.setAltFeed(url);
   }
+}
+
+class UpdateCheckTile extends ConsumerWidget {
+  const UpdateCheckTile({super.key, this.tint, this.subtitle});
+
+  final int? tint;
+  final String? subtitle;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final update = ref.watch(appUpdateProvider);
+    return SettingsTile(
+      icon: tint == null ? null : AppIcons.checkUpdate,
+      tint: tint ?? 0,
+      spot: Spots.updateCheck,
+      subtitle: subtitle,
+      value: _value(context, update),
+      onTap: update.check == UpdateCheckPhase.checking ? null : () => unawaited(checkForUpdates(context, ref)),
+      chevron: update.check != UpdateCheckPhase.checking,
+    );
+  }
+
 
   Widget? _value(BuildContext context, AppUpdateState update) {
     final colors = DshColors.of(context);

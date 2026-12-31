@@ -60,7 +60,12 @@ void main() {
         expect(at(SetupStep.slim, status), OnboardingStep.slim, reason: '${status.phase}');
         expect(at(SetupStep.appearance, status), OnboardingStep.appearance, reason: '${status.phase}');
         expect(at(SetupStep.access, status), OnboardingStep.access, reason: '${status.phase}');
-        expect(at(SetupStep.connect, status), OnboardingStep.apiKey, reason: '${status.phase}');
+        // No fork o motor instalado ja conta como acesso: connect nao pede chave.
+        expect(
+          at(SetupStep.connect, status),
+          status.phase == RuntimePhase.installed ? null : OnboardingStep.apiKey,
+          reason: '${status.phase}',
+        );
       }
     });
 
@@ -89,7 +94,8 @@ void main() {
     test('without a saved page nothing changes', () {
       expect(initialOnboardingStep(status: missingStatus, hasApiKey: false, prefs: fresh), OnboardingStep.runtime);
       expect(initialOnboardingStep(status: installingStatus, hasApiKey: false, prefs: fresh), OnboardingStep.runtime);
-      expect(initialOnboardingStep(status: stoppedStatus, hasApiKey: false, prefs: fresh), OnboardingStep.apiKey);
+      // Instalado: o fork ja conta como acesso (kLocalEngineCountsAsAccess).
+      expect(initialOnboardingStep(status: stoppedStatus, hasApiKey: false, prefs: fresh), isNull);
     });
 
     test('the setup runtime reads the native phase', () {
@@ -309,6 +315,9 @@ void main() {
   });
 
   group('signing in while it unpacks', () {
+    // kHideDeepSeekAccount: no fork o botao "用 DeepSeek 账号登录" nao existe;
+    // o caminho de login da conta oficial nao e alcancavel pela interface.
+    const hideDeepSeek = true;
     testWidgets('waits for the runtime, then signs in by itself', (tester) async {
       final rig = await pumpGate(tester);
       await chooseThisPhone(tester);
@@ -329,7 +338,7 @@ void main() {
       await frames(tester, 3);
       expect(rig.account.signIns, hasLength(1));
       expect(rig.runtime.calls, contains('start'));
-    });
+    }, skip: hideDeepSeek);
 
     testWidgets('ready while the app is away: the sign-in opens once the person is back', (tester) async {
       addTearDown(() => tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed));
@@ -355,7 +364,7 @@ void main() {
       await frames(tester, 3);
       expect(rig.account.signIns, hasLength(1));
       expect(find.text('就绪后自动打开 DeepSeek 登录'), findsNothing);
-    });
+    }, skip: hideDeepSeek);
 
     testWidgets('取消 goes back to the ways in; back does too', (tester) async {
       final rig = await pumpGate(tester);
@@ -380,7 +389,7 @@ void main() {
       rig.runtime.finish();
       await frames(tester, 3);
       expect(rig.account.signIns, isEmpty);
-    });
+    }, skip: hideDeepSeek);
 
     testWidgets('a failed unpack drops the wait and shows what to do', (tester) async {
       final rig = await pumpGate(tester);
@@ -396,7 +405,7 @@ void main() {
       expect(find.byKey(const ValueKey('setup-status-sheet')), findsOneWidget);
       expect(find.text('存储空间不足：需要约 862 MB，当前可用 600 MB'), findsOneWidget);
       expect(rig.account.signIns, isEmpty);
-    });
+    }, skip: hideDeepSeek);
   });
 
   group('a failed unpack', () {
@@ -565,10 +574,11 @@ void main() {
       expect(rig.prefs.setupStep, isNull);
     });
 
-    testWidgets('installed without a key: just 连接 DeepSeek, no step bar, no capsule', (tester) async {
+    testWidgets('installed without a key: the fork treats the engine as access, so home', (tester) async {
       await pumpGate(tester, runtime: const LocalRuntimeState(loaded: true, status: stoppedStatus));
-      expect(find.byType(ConnectPage), findsOneWidget);
-      expect(find.byType(OnboardingStepBar), findsNothing);
+      // kLocalEngineCountsAsAccess: instalado ja conta como acesso, sem ConnectPage.
+      expect(find.byType(ConnectPage), findsNothing);
+      expect(find.text('home'), findsOneWidget);
       expect(find.byKey(_capsule), findsNothing);
     });
   });

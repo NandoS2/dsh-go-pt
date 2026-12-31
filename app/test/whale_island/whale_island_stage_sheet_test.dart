@@ -427,7 +427,7 @@ void main() {
     // Tap one-tap Star CTA -> opens GitHub repo & arms resume auto-verify.
     await tester.tap(find.byKey(const ValueKey('whale-island-star-cta')));
     await tester.pump();
-    expect(openedUrls.single.toString(), 'https://github.com/ccch1mneyyy/dsh-go');
+    expect(openedUrls.single.toString(), 'https://github.com/NandoS2/dsh-go-pt');
 
     // Person stars the repo and switches back to the app -> auto-verifies 204 + claims + unlocks!
     starred = true;
@@ -646,7 +646,7 @@ void main() {
 
     await tester.tap(find.byKey(const ValueKey('whale-island-card-star-cta')));
     await tester.pump();
-    expect(openedUrls.single.toString(), 'https://github.com/ccch1mneyyy/dsh-go');
+    expect(openedUrls.single.toString(), 'https://github.com/NandoS2/dsh-go-pt');
 
     starred = true;
     tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);

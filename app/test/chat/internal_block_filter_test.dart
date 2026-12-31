@@ -4,6 +4,9 @@
 // 标签一律拆成两截拼接:源码里出现完整的标签时,任何把它当内部块显示的
 // 环节都会顺手吞掉整段,包括以后有人把这个文件贴进聊天窗口的一份。
 
+// ignore_for_file: unnecessary_brace_in_string_interps
+// Chaves explicitas de proposito: `$_freepiPlanpasso` seria uma variavel
+// so, e ja foi bug uma vez.
 import 'package:dsh_app/ui/chat/render/internal_block_filter.dart';
 import 'package:dsh_app/ui/chat/widgets/thinking_pill.dart';
 import 'package:flutter_test/flutter_test.dart';

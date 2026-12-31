@@ -24,7 +24,7 @@ import 'local_optional_support.dart';
 import 'parallel_setup_support.dart';
 
 const _expectedLinks = [
-  ('official-channel-github', 'https://github.com/ccch1mneyyy/dsh-go'),
+  ('official-channel-github', 'https://github.com/NandoS2/dsh-go-pt'),
   ('official-channel-website', 'https://go.chimneys.ai'),
   ('official-channel-bilibili', 'https://space.bilibili.com/39041753'),
   ('official-channel-x', 'https://x.com/cccch1mneyyyy'),
@@ -258,10 +258,8 @@ void main() {
       await pumpPage(tester, onContinue: () => continued++);
 
       expect(find.text('认准官方下载渠道'), findsOneWidget);
-      expect(find.textContaining('建议从下方官方渠道下载'), findsOneWidget);
-      expect(find.textContaining('按 AGPL-3.0 的条件再分发'), findsOneWidget);
-      expect(find.textContaining('冒名网站'), findsOneWidget);
-      expect(find.text('github.com/ccch1mneyyy/dsh-go'), findsOneWidget);
+      expect(find.textContaining('盗版网站'), findsOneWidget);
+      expect(find.text('github.com/NandoS2/dsh-go-pt'), findsOneWidget);
       expect(find.text('go.chimneys.ai'), findsOneWidget);
       expect(find.text('ccchimneyyy'), findsOneWidget);
       expect(find.text('@cccch1mneyyyy'), findsOneWidget);

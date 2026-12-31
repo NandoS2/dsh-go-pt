@@ -3,7 +3,6 @@
   "updateCheck": "Verificar atualizações",
   "updateAutoCheck": "Verificar automaticamente",
   "updateAutoCheckDaily": "Uma vez por dia",
-  "updateAltFeedTitle": "Feed alternativo",
   "updateTileDownloading": "Baixando",
   "updateTileDownloadingPercent": "Baixando {percent}%",
   "updateTileVerifying": "Verificando",

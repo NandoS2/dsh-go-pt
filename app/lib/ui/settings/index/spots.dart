@@ -1372,7 +1372,9 @@ abstract final class Spots {
   static final updateFeed = SettingSpot(
     'update-feed',
     page: SettingsPageId.about,
-    title: (l) => l.updateAltFeedTitle,
+    // Sem chave l10n: o gen-l10n so conhece as chaves de parts/*.arb, e uma
+    // chave nova escrita a mao seria apagada por `flutter pub get`.
+    title: (l) => 'Feed alternativo',
     keywords: (l) => l.searchKwUpdate,
   );
   static final star = SettingSpot(

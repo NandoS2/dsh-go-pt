@@ -12,7 +12,6 @@ import 'package:dsh_app/state/drawer_view_state.dart';
 import 'package:dsh_app/state/onboarding_state.dart';
 import 'package:dsh_app/state/settings_state.dart';
 import 'package:dsh_app/state/balance_state.dart';
-import 'package:dsh_app/ui/common/progress_halo.dart';
 import 'package:dsh_app/ui/common/side_insets.dart';
 import 'package:dsh_app/ui/onboarding/appearance_step.dart';
 import 'package:dsh_app/ui/onboarding/connect_page.dart';

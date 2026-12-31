@@ -2,7 +2,6 @@
   "updateCheck": "업데이트 확인",
   "updateAutoCheck": "자동 업데이트 확인",
   "updateAutoCheckDaily": "하루에 한 번 확인",
-  "updateAltFeedTitle": "대체 피드",
   "updateTileDownloading": "다운로드 중",
   "updateTileDownloadingPercent": "다운로드 중 {percent}%",
   "updateTileVerifying": "검증 중",

@@ -2,7 +2,6 @@
   "updateCheck": "アップデートを確認",
   "updateAutoCheck": "自動でアップデートを確認",
   "updateAutoCheckDaily": "1日1回確認",
-  "updateAltFeedTitle": "代替フィード",
   "updateTileDownloading": "ダウンロード中",
   "updateTileDownloadingPercent": "ダウンロード中 {percent}%",
   "updateTileVerifying": "検証中",

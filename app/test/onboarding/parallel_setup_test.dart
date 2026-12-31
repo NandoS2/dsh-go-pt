@@ -333,7 +333,7 @@ void main() {
       await frames(tester, 3);
       expect(rig.account.signIns, hasLength(1));
       expect(rig.runtime.calls, contains('start'));
-    }, skip: hideDeepSeek ? 'kHideDeepSeekAccount: login DeepSeek oculto no fork' : null);
+    }, skip: hideDeepSeek);
 
     testWidgets('ready while the app is away: the sign-in opens once the person is back', (tester) async {
       addTearDown(() => tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed));
@@ -359,7 +359,7 @@ void main() {
       await frames(tester, 3);
       expect(rig.account.signIns, hasLength(1));
       expect(find.text('就绪后自动打开 DeepSeek 登录'), findsNothing);
-    }, skip: hideDeepSeek ? 'kHideDeepSeekAccount: login DeepSeek oculto no fork' : null);
+    }, skip: hideDeepSeek);
 
     testWidgets('取消 goes back to the ways in; back does too', (tester) async {
       final rig = await pumpGate(tester);
@@ -384,7 +384,7 @@ void main() {
       rig.runtime.finish();
       await frames(tester, 3);
       expect(rig.account.signIns, isEmpty);
-    }, skip: hideDeepSeek ? 'kHideDeepSeekAccount: login DeepSeek oculto no fork' : null);
+    }, skip: hideDeepSeek);
 
     testWidgets('a failed unpack drops the wait and shows what to do', (tester) async {
       final rig = await pumpGate(tester);
@@ -400,7 +400,7 @@ void main() {
       expect(find.byKey(const ValueKey('setup-status-sheet')), findsOneWidget);
       expect(find.text('存储空间不足：需要约 862 MB，当前可用 600 MB'), findsOneWidget);
       expect(rig.account.signIns, isEmpty);
-    }, skip: hideDeepSeek ? 'kHideDeepSeekAccount: login DeepSeek oculto no fork' : null);
+    }, skip: hideDeepSeek);
   });
 
   group('a failed unpack', () {

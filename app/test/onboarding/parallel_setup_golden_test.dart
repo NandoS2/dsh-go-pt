@@ -9,7 +9,6 @@ import 'package:dsh_app/runtime/runtime_state.dart';
 import 'package:dsh_app/state/account_state.dart';
 import 'package:dsh_app/state/settings_state.dart';
 import 'package:dsh_app/ui/onboarding/appearance_step.dart';
-import 'package:dsh_app/ui/onboarding/connect_page.dart';
 import 'package:dsh_app/ui/onboarding/onboarding_scaffold.dart';
 import 'package:dsh_app/ui/onboarding/runtime_setup_page.dart';
 import 'package:dsh_app/ui/onboarding/slim_step.dart';
@@ -29,8 +28,6 @@ Widget _beside(Widget page, {int step = 2}) =>
 Widget _slim() => _beside(SlimStepPage(onDone: () {}), step: 1);
 
 Widget _appearance() => _beside(AppearanceStepPage(onDone: () {}));
-
-Widget _connect() => _beside(ConnectPage(onDone: () {}), step: 3);
 
 /// Overrides built inside each test (fakes made at load time would live
 /// outside the test's zone).

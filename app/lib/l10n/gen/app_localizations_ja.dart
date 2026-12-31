@@ -35408,9 +35408,6 @@ class L10nJa extends L10n {
   String get updateCheck => 'アップデートを確認';
 
   @override
-  String get updateAltFeedTitle => '代替フィード';
-
-  @override
   String get updateAutoCheck => '自動でアップデートを確認';
 
   @override

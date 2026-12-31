@@ -35298,9 +35298,6 @@ class L10nZh extends L10n {
   String get updateCheck => '检查更新';
 
   @override
-  String get updateAltFeedTitle => '备用更新源';
-
-  @override
   String get updateAutoCheck => '自动检查更新';
 
   @override

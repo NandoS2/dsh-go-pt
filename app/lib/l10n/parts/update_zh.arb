@@ -2,7 +2,6 @@
   "updateCheck": "检查更新",
   "updateAutoCheck": "自动检查更新",
   "updateAutoCheckDaily": "每天检查一次",
-  "updateAltFeedTitle": "备用更新源",
   "updateTileDownloading": "下载中",
   "updateTileDownloadingPercent": "下载中 {percent}%",
   "@updateTileDownloadingPercent": {

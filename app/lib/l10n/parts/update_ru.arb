@@ -2,7 +2,6 @@
   "updateCheck": "Проверить обновления",
   "updateAutoCheck": "Проверять автоматически",
   "updateAutoCheckDaily": "Раз в день",
-  "updateAltFeedTitle": "Альтернативный канал",
   "updateTileDownloading": "Загрузка",
   "updateTileDownloadingPercent": "Загрузка {percent}%",
   "updateTileVerifying": "Проверка",

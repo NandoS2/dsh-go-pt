@@ -52,7 +52,7 @@ class AppUpdateTiles extends ConsumerWidget {
           icon: tint == null ? null : AppIcons.autoUpdate,
           tint: tint ?? 0,
           spot: Spots.updateFeed,
-          title: l10n.updateAltFeedTitle,
+          title: 'Feed alternativo',
           subtitle: controller.altFeed.isEmpty
               ? 'Padrão: repositório do fork'
               : controller.altFeed,

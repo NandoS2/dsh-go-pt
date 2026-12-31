@@ -38428,9 +38428,6 @@ class L10nRu extends L10n {
   String get updateCheck => 'Проверить обновления';
 
   @override
-  String get updateAltFeedTitle => 'Альтернативный канал';
-
-  @override
   String get updateAutoCheck => 'Проверять автоматически';
 
   @override

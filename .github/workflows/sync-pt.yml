@@ -87,7 +87,9 @@ jobs:
       - name: Abrir issue quando há conflito
         if: steps.check.outputs.changed == 'true' && steps.merge.outputs.ok == 'false'
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # O GITHUB_TOKEN da integracao foi recusado com "Resource not accessible
+          # by integration (createIssue)"; o PAT ja tem os escopos do resto do fluxo.
+          GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
           body=$(printf 'O upstream **%s** não pôde ser mesclado automaticamente em `main`.\n\n```\n%s\n```\n\nResolva manualmente e rode este workflow de novo.\n' \
             "$UPSTREAM_SHA" "$(cat /tmp/conflict.txt 2>/dev/null)")

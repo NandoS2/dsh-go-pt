@@ -271,9 +271,13 @@ void main() {
               clock: () => now,
               http: http,
               onResumes: (r) => resume = r,
-              runtime: const LocalRuntimeState(
+              // No fork, engine instalado ja conta como acesso (kLocalEngineCountsAsAccess);
+              // para ainda estar no primeiro uso sem acesso, o runtime precisa faltar.
+              runtime: LocalRuntimeState(
                 loaded: true,
-                status: RuntimeStatus(phase: RuntimePhase.installed, installedVersion: 'r1', bundledVersion: 'r1'),
+                status: connected
+                    ? const RuntimeStatus(phase: RuntimePhase.installed, installedVersion: 'r1', bundledVersion: 'r1')
+                    : const RuntimeStatus(phase: RuntimePhase.notInstalled, bundledVersion: 'r1'),
               ),
             ),
             settingsProvider.overrideWith(

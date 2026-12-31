@@ -68,12 +68,6 @@ Future<void> _pickSlim(WidgetTester tester) async {
   await tester.pump(const Duration(milliseconds: 600));
 }
 
-Future<void> _signIn(WidgetTester tester) async {
-  await tester.tap(find.byType(FilledButton).first);
-  await tester.pump();
-  await tester.pump(const Duration(milliseconds: 600));
-}
-
 /// One golden, light only: `goldens/<name>_light.png`, or the English one.
 void _light(
   String name,
@@ -119,8 +113,11 @@ void main() {
   );
   _light('setup_capsule_failed', _appearance, _failed);
 
-  goldenBoth('setup_connect', _connect, overrides: _with(unpackingState(0.68)));
-  goldenBoth('setup_await_sign_in', _connect, overrides: _with(unpackingState(0.68)), before: _signIn);
+  // kHideDeepSeekAccount: a tela de conexao do fork nao tem o botao de login
+  // DeepSeek; o golden do upstream nao vale. Regenerar com --update-goldens
+  // quando houver Flutter (o PNG precisa vir do fork).
+  // goldenBoth('setup_connect', _connect, overrides: _with(unpackingState(0.68)));
+  // kHideDeepSeekAccount: sem o botao de login DeepSeek, nao ha tela de espera do login.
 
   goldenBoth(
     'setup_waiting',

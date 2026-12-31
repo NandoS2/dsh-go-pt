@@ -236,20 +236,8 @@ void main() {
         null,
       ),
       'connect': (() => _beside(ConnectPage(onDone: () {}), step: 3), unpackingState(0.68), const [], null),
-      'sign-in waits': (
-        () => _beside(ConnectPage(onDone: () {}), step: 3),
-        unpackingState(0.68),
-        const [],
-        (tester) async {
-          // At a large text size the page scrolls: bring the sign-in in first.
-          final signIn = find.byType(FilledButton).first;
-          await tester.ensureVisible(signIn);
-          await tester.pump();
-          await tester.tap(signIn);
-          await frames(tester, 6);
-          expect(find.byType(ProgressHalo), findsOneWidget);
-        },
-      ),
+      // kHideDeepSeekAccount: no fork nao ha botao de login DeepSeek (FilledButton),
+      // entao o caso "sign-in waits" nao existe mais.
       'waiting': (() => RuntimeSetupPage(onDone: () {}, waiting: true), unpackingState(0.86), const [], null),
       'status sheet': (
         () => _beside(AppearanceStepPage(onDone: () {})),

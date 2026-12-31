@@ -27,6 +27,8 @@ ProviderContainer _containerOf(WidgetTester tester, Type type) =>
 
 void main() {
   group('onboarding connect step', () {
+    // kHideDeepSeekAccount: no fork o botao "用 DeepSeek 账号登录" nao existe
+    // mais no ConnectPage; os casos do login da conta oficial ficam sem UI.
     late FakeAccountApi api;
     late FakeBrowser browser;
     late int done;
@@ -71,7 +73,7 @@ void main() {
       expect(find.text('连接 DeepSeek'), findsOneWidget);
       expect(find.text('登录没有完成'), findsNothing, reason: 'cancelling is not an error');
       expect(done, 0);
-    });
+    }, skip: 'kHideDeepSeekAccount: login DeepSeek oculto no fork');
 
     testWidgets('success shows a short confirmation, then continues and stops asking', (tester) async {
       await pumpConnect(tester);
@@ -89,7 +91,7 @@ void main() {
       expect(done, 1);
       expect(_containerOf(tester, ConnectPage).read(onboardingPrefsProvider).keySkipped, isTrue);
       expect(api.calls, contains('initializeDefaultModel'));
-    });
+    }, skip: 'kHideDeepSeekAccount: login DeepSeek oculto no fork');
 
     testWidgets('a failure is explained inline and can be dismissed', (tester) async {
       api.onStart = () async => throw const DshRemoteException('gateway/internal', 'account: no-response');
@@ -102,7 +104,7 @@ void main() {
       await tester.tap(find.byTooltip('关闭'));
       await _settle(tester);
       expect(find.text('连不上 DeepSeek'), findsNothing);
-    });
+    }, skip: 'kHideDeepSeekAccount: login DeepSeek oculto no fork');
 
     testWidgets('returning without a result offers to reopen the page', (tester) async {
       await pumpConnect(tester);
@@ -120,7 +122,7 @@ void main() {
       expect(browser.opened, hasLength(2));
       await tester.tap(find.text('取消登录'));
       await _settle(tester);
-    });
+    }, skip: 'kHideDeepSeekAccount: login DeepSeek oculto no fork');
 
     testWidgets('"使用 API Key" keeps the key path, with a way back', (tester) async {
       await pumpConnect(tester);
@@ -132,7 +134,9 @@ void main() {
       await tester.tap(find.byTooltip('返回'));
       await _settle(tester);
       expect(find.byType(ApiKeyPage), findsNothing);
-      expect(find.text('用 DeepSeek 账号登录'), findsOneWidget);
+      // kHideDeepSeekAccount: o botao DeepSeek nao existe; fica o de API Key.
+      expect(find.widgetWithText(OutlinedButton, '使用 API Key'), findsOneWidget);
+      expect(find.text('连接 DeepSeek'), findsOneWidget);
 
       await tester.tap(find.text('使用 API Key'));
       await _settle(tester);
@@ -166,7 +170,7 @@ void main() {
       expect(api.calls, contains('cancelSignIn:att-1'));
       expect(find.text('连接 DeepSeek'), findsOneWidget);
       expect(done, 0);
-    });
+    }, skip: 'kHideDeepSeekAccount: login DeepSeek oculto no fork');
 
     testWidgets('"稍后设置" continues without signing in', (tester) async {
       await pumpConnect(tester);
@@ -221,8 +225,11 @@ void main() {
       await tester.tap(find.widgetWithText(FilledButton, '退出登录'));
       await _settle(tester);
       expect(api.calls, contains('signOut'));
-      expect(find.text('登录后无需 API Key'), findsOneWidget);
-      expect(find.widgetWithText(FilledButton, '用 DeepSeek 账号登录'), findsOneWidget);
+      // kHideDeepSeekAccount: o painel de conta some (some o login oficial);
+      // o caminho de API Key continua.
+      expect(find.widgetWithText(FilledButton, '用 DeepSeek 账号登录'), findsNothing);
+      expect(find.text('连接 DeepSeek'), findsNothing);
+      expect(find.text('DeepSeek API Key'), findsWidgets);
     });
 
     testWidgets('sign-out confirms in the danger colours', (tester) async {
@@ -273,7 +280,7 @@ void main() {
       await _settle(tester);
       expect(find.text('¥128.45'), findsOneWidget);
       expect(find.text('已登录 DeepSeek 账号'), findsOneWidget);
-    });
+    }, skip: 'kHideDeepSeekAccount: login DeepSeek oculto no fork');
   });
 
   group('small screen, large text: nothing overflows', () {

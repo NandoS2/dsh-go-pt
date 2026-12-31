@@ -813,9 +813,13 @@ void main() {
               ...bench.overrides,
               localRuntimeProvider.overrideWith(
                 () => FakeRuntime(
-                  const LocalRuntimeState(
+                  // No fork, engine instalado ja conta como acesso; para ficar no
+                  // primeiro uso (sem acesso) quando connected e false, o runtime falta.
+                  LocalRuntimeState(
                     loaded: true,
-                    status: RuntimeStatus(phase: RuntimePhase.installed, installedVersion: 'r1', bundledVersion: 'r1'),
+                    status: connected
+                        ? const RuntimeStatus(phase: RuntimePhase.installed, installedVersion: 'r1', bundledVersion: 'r1')
+                        : const RuntimeStatus(phase: RuntimePhase.notInstalled, bundledVersion: 'r1'),
                   ),
                 ),
               ),

@@ -24,9 +24,6 @@ class L10nPt extends L10n {
       'Uma vez autorizado, a acessibilidade será reativada se for desligada nas configurações do sistema. Para parar o controle do celular, desligue no DSH Go.';
 
   @override
-  String get a11yRestoreForceStop => 'Depois de uma parada forçada, reabra o DSH Go para restaurar o serviço.';
-
-  @override
   String get a11yRestoreGrant => 'Autorizar e ativar';
 
   @override
@@ -37,9 +34,6 @@ class L10nPt extends L10n {
 
   @override
   String get a11yRestoreGrantAdb => 'Conceder com ADB direto';
-
-  @override
-  String get a11yRestoreRootNote => 'Usa a conexão root autorizada para conceder apenas esta permissão.';
 
   @override
   String get a11yRestoreSetup => 'Configure o Shizuku ou a depuração sem fio';
@@ -88,6 +82,12 @@ class L10nPt extends L10n {
   @override
   String get a11yRestoreManualResume =>
       'Automatic restoration lost permission. After resuming, turn on the DSH accessibility service in system settings.';
+
+  @override
+  String get a11yRestorePauseTitle => 'Turn off DSH accessibility?';
+
+  @override
+  String get a11yRestorePauseAction => 'Turn off';
 
   @override
   String get accessPickTitle => 'Com o que o DSH Go pode ajudar?';
@@ -267,10 +267,6 @@ class L10nPt extends L10n {
   @override
   String get accessRestrictedMenu =>
       'Em Informações do app, toque nos três pontos no canto superior direito e escolha “Permitir configurações restritas”';
-
-  @override
-  String get accessRestrictedAdvanced =>
-      'Em Informações do app, abra “Configurações avançadas” e ative “Permitir configurações restritas”';
 
   @override
   String get accessRestrictedBack => 'De volta em Acessibilidade, ative “DSH Phone Control”';
@@ -1176,9 +1172,6 @@ class L10nPt extends L10n {
   String get activityStepIncomplete => 'Incompleto';
 
   @override
-  String get activityStepNeedsPermission => 'Precisa de permissão';
-
-  @override
   String get activityTools => 'Ferramentas';
 
   @override
@@ -1213,9 +1206,6 @@ class L10nPt extends L10n {
 
   @override
   String get activityStepResult => 'Resultado';
-
-  @override
-  String get activityStepDeclined => 'Você recusou esta chamada de ferramenta';
 
   @override
   String get activityStepNoOutput => 'Sem saída';
@@ -1276,12 +1266,6 @@ class L10nPt extends L10n {
 
   @override
   String get activityApprovalAllowed => 'Permitido';
-
-  @override
-  String get activityApprovalUnanswered => 'Nenhuma aprovação recebida';
-
-  @override
-  String get activityApprovalAnswered => 'Respondido';
 
   @override
   String get activityToolRead => 'Ler';
@@ -1360,21 +1344,6 @@ class L10nPt extends L10n {
 
   @override
   String get activitySpanTiny => '<0,1 seg';
-
-  @override
-  String activityTokensTenThousands(String value) {
-    return '${value}K';
-  }
-
-  @override
-  String activityTokensHundredMillions(String value) {
-    return '${value}M';
-  }
-
-  @override
-  String activityUsageContextSemantics(String percent) {
-    return 'Contexto $percent usado, ver uso';
-  }
 
   @override
   String activityUsageSystemTokens(String tokens) {
@@ -2044,9 +2013,6 @@ class L10nPt extends L10n {
   String get agentBackendNotInstalled => 'Não instalado';
 
   @override
-  String get agentBackendInstallComponent => 'Toque para instalar';
-
-  @override
   String get agentBackendInstalling => 'Instalando…';
 
   @override
@@ -2267,11 +2233,6 @@ class L10nPt extends L10n {
   String get agentEndpointModelsMissing => 'Informe ao menos um nome de modelo';
 
   @override
-  String agentEndpointSaved(String name) {
-    return '$name salvo';
-  }
-
-  @override
   String get modelChannelsTitle => 'Canais de modelo';
 
   @override
@@ -2281,9 +2242,6 @@ class L10nPt extends L10n {
   String modelChannelsOf(String name) {
     return 'Canais de modelo de $name';
   }
-
-  @override
-  String get modelChannelsOneHint => 'Novas conversas rodam na conta, ou em um canal abaixo';
 
   @override
   String get modelChannelsManyHint => 'Vários canais ao mesmo tempo; escolha o modelo na conversa';
@@ -2302,16 +2260,6 @@ class L10nPt extends L10n {
 
   @override
   String get modelChannelsAccounts => 'No que cada agente roda';
-
-  @override
-  String get modelChannelsAccountsNote =>
-      'Os logins de conta pertencem a cada agente e não podem ser compartilhados; toque para entrar ou trocar.';
-
-  @override
-  String get modelChannelsAccount => 'Login de conta';
-
-  @override
-  String get modelChannelsAll => 'Gerenciar todos os canais';
 
   @override
   String get modelChannelsDshHint => 'Canais e assinaturas do próprio DSH';
@@ -2333,21 +2281,12 @@ class L10nPt extends L10n {
   String get modelChannelsUnsupported => 'Este host ainda não suporta canais de modelo; atualize-o primeiro';
 
   @override
-  String get modelChannelAddresses => 'Endereços';
-
-  @override
-  String get modelChannelOfficial => 'endereço oficial';
-
-  @override
   String get modelChannelGeminiUrlHint => 'Deixe vazio para o endereço do próprio Google';
 
   @override
   String modelChannelKeyKeep(String tail) {
     return 'Deixe vazio para manter a chave atual ($tail); uma nova chega a todo agente que a usa';
   }
-
-  @override
-  String get modelChannelUsers => 'Quem usa';
 
   @override
   String get modelChannelNoUsers => 'Do jeito que está, nenhum agente pode usar este canal ainda';
@@ -2368,14 +2307,6 @@ class L10nPt extends L10n {
   }
 
   @override
-  String get modelChannelModelsWait => 'Listados automaticamente assim que o endereço e a chave forem informados';
-
-  @override
-  String modelChannelModelsFound(int count) {
-    return '$count modelos encontrados. Toque em Escolher para selecionar os que usar';
-  }
-
-  @override
   String get modelChannelModelsChoose => 'Escolher';
 
   @override
@@ -2390,9 +2321,6 @@ class L10nPt extends L10n {
   String modelChannelModelsManual(String reason) {
     return 'Não foi possível listar os modelos ($reason). Digite os nomes, separados por vírgulas';
   }
-
-  @override
-  String get modelChannelModelsPick => 'Escolha os modelos a usar';
 
   @override
   String get modelChannelRemove => 'Apagar canal';
@@ -3920,6 +3848,9 @@ class L10nPt extends L10n {
       'Codex is missing the package for this platform. Check that your npm registry has the package, then rescan in Agent settings or set a custom CLI path to a working copy of Codex.';
 
   @override
+  String get agentCodexReinstallTitle => 'Reinstall Codex?';
+
+  @override
   String get agentCodexReinstall => 'Reinstall Codex';
 
   @override
@@ -4213,6 +4144,11 @@ class L10nPt extends L10n {
       'The Codex server crashed (SIGSEGV / 139). Check the CLI version and launch environment on the host. Include the crash time when reporting it.';
 
   @override
+  String agentRemoveTitle(String name) {
+    return 'Uninstall $name?';
+  }
+
+  @override
   String get agentRemoveComponent => 'Uninstall component';
 
   @override
@@ -4436,15 +4372,7 @@ class L10nPt extends L10n {
   String get androidShellEntryHint => 'Canal separado de comandos do sistema, desligado por padrão';
 
   @override
-  String get androidShellSubtitle =>
-      'Rode comandos do sistema Android neste celular via Shizuku ou ADB próprio (separado do bash do Ubuntu).';
-
-  @override
   String get androidShellEnable => 'Permitir Android Shell';
-
-  @override
-  String get androidShellEnableHint =>
-      'Independente do modo sem interrupção e da confirmação de tela.\n\nSó adiciona um canal de comandos Android; ferramentas do Ubuntu como bash e run_code continuam funcionando lado a lado.';
 
   @override
   String get androidShellConfirmationNote =>
@@ -4499,10 +4427,6 @@ class L10nPt extends L10n {
 
   @override
   String get androidShellAuthorize => 'Pedir autorização do Shizuku';
-
-  @override
-  String get androidShellAuthorizeHint =>
-      'Instale e inicie o Shizuku primeiro, depois toque aqui para autorizar o dsh-Go. Abrir ou atualizar esta página não pede.';
 
   @override
   String get androidShellStatus => 'Estado da execução';
@@ -4800,9 +4724,6 @@ class L10nPt extends L10n {
   String get botsFolderRoomDefault => 'Diretório próprio de cada Bot';
 
   @override
-  String get botsFolderHint => 'Pastas no host conectado.';
-
-  @override
   String get botsFolderCurrent => 'Diretório atual';
 
   @override
@@ -4813,6 +4734,9 @@ class L10nPt extends L10n {
 
   @override
   String get botsFolderConfirm => 'Usar este diretório de trabalho?';
+
+  @override
+  String get botsFolderUse => 'Use it';
 
   @override
   String get botsFolderRefused =>
@@ -5419,26 +5343,10 @@ class L10nPt extends L10n {
   }
 
   @override
-  String get botsUpdateRequired => 'O DS Bot precisa de atualização';
-
-  @override
   String get botsInstall => 'Instalar DS Bot';
 
   @override
-  String get botsUpdateForPhone => 'Atualize para usar no seu celular';
-
-  @override
   String get botsInstallDescription => 'Bots sempre ativos, cada um com memória e função próprias';
-
-  @override
-  String botsInstallOnHost(String host) {
-    return 'Instale em $host para começar';
-  }
-
-  @override
-  String botsRunsOnHost(String host) {
-    return 'Roda em $host';
-  }
 
   @override
   String get botsInstalling => 'Instalando';
@@ -6292,9 +6200,6 @@ class L10nPt extends L10n {
   String get botsEveryone => 'Todos';
 
   @override
-  String get botsActivelyRunning => 'Em execução';
-
-  @override
   String get botsListSeparator => ',';
 
   @override
@@ -6590,9 +6495,6 @@ class L10nPt extends L10n {
   String get catalogSchedulesSummary => 'Tarefas agendadas e recorrentes';
 
   @override
-  String get catalogAgentModelsSection => 'Agentes e modelos';
-
-  @override
   String get catalogPermission => 'Permissões';
 
   @override
@@ -6602,49 +6504,16 @@ class L10nPt extends L10n {
   String get catalogAgentPresets => 'Predefinições de agente';
 
   @override
-  String get catalogAgentPresetsSummary => 'Como novas conversas funcionam';
-
-  @override
   String get catalogModels => 'Modelos';
 
   @override
   String get catalogModelsSummary => 'Assinaturas e provedores personalizados';
 
   @override
-  String get catalogSubagentSettings => 'Configurações de subagente';
-
-  @override
-  String get catalogSubagentSettingsSummary => 'Profundidade, paralelismo e modelos';
-
-  @override
-  String get catalogAgentLoop => 'Ciclo do agente';
-
-  @override
-  String get catalogAgentLoopSummary => 'Limite de chamadas paralelas de ferramentas';
-
-  @override
-  String get catalogShellSettings => 'Execução de comandos';
-
-  @override
-  String get catalogShellSettingsSummary => 'Tempos limite e limites de saída';
-
-  @override
-  String get catalogWebSearch => 'Busca na web';
-
-  @override
-  String get catalogWebSearchSummary => 'Serviço de busca e orçamento';
-
-  @override
   String get catalogPlugins => 'Plugins';
 
   @override
   String get catalogPluginsSummary => 'Plugins instalados e mercados';
-
-  @override
-  String get catalogPluginInventory => 'Inventário de plugins';
-
-  @override
-  String get catalogPluginInventorySummary => 'Todos os plugins carregados';
 
   @override
   String get catalogCordisSummary => 'Painéis dinâmicos de plugins';
@@ -6692,37 +6561,16 @@ class L10nPt extends L10n {
   String get catalogShareProfileSummary => 'Plugins, configurações e skills';
 
   @override
-  String get catalogHostsSettingsSection => 'Hosts e configurações';
-
-  @override
   String get catalogSearch => 'Buscar conversas';
 
   @override
   String get catalogSearchSummary => 'Buscar por título ou conteúdo';
 
   @override
-  String get catalogNotifications => 'Notificações';
-
-  @override
-  String get catalogNotificationsSummary => 'Alertas de conclusão e aprovação';
-
-  @override
   String get catalogWorkspaces => 'Espaços de trabalho';
 
   @override
   String get catalogWorkspacesSummary => 'Adicionar e alternar pastas';
-
-  @override
-  String get catalogGeneral => 'Geral';
-
-  @override
-  String get catalogGeneralSummary => 'Exibição, envio e envio de logs';
-
-  @override
-  String get catalogAccount => 'Conta';
-
-  @override
-  String get catalogAccountSummary => 'Login, saldo e recargas';
 
   @override
   String get catalogRemoteSummary => 'Conectar a um computador ou servidor';
@@ -6732,18 +6580,6 @@ class L10nPt extends L10n {
 
   @override
   String get catalogPhoneControlSummary => 'Ver sua tela e tocar por você';
-
-  @override
-  String get catalogEngine => 'Motor local';
-
-  @override
-  String get catalogEngineSummary => 'Status e logs do motor neste telefone';
-
-  @override
-  String get catalogDiagnostics => 'Diagnósticos';
-
-  @override
-  String get catalogDiagnosticsSummary => 'Exportar pacote de diagnósticos';
 
   @override
   String get catalogWebSummary => 'Interface oficial do DSH';
@@ -7375,28 +7211,10 @@ class L10nPt extends L10n {
   String get chatVoicePermissionNeeded => 'A entrada de voz precisa de acesso ao microfone';
 
   @override
-  String get chatVoiceUnavailable => 'Reconhecimento de fala não disponível neste celular';
-
-  @override
   String get chatVoiceNotHeard => 'Não entendi. Tente de novo.';
 
   @override
   String get chatVoiceTranscriptionFailed => 'Não foi possível transcrever esta gravação';
-
-  @override
-  String get chatVoiceNetworkFailed => 'Não foi possível transcrever. Verifique sua conexão.';
-
-  @override
-  String get chatVoiceLanguageUnsupported => 'Este idioma ainda não é suportado';
-
-  @override
-  String get chatVoiceMicrophoneBusy => 'O microfone está em uso';
-
-  @override
-  String get chatVoiceBusy => 'O reconhecimento de fala está ocupado. Tente mais tarde.';
-
-  @override
-  String get chatVoiceRecognitionFailed => 'Falha no reconhecimento de fala';
 
   @override
   String get chatListening => 'Ouvindo';
@@ -8033,9 +7851,6 @@ class L10nPt extends L10n {
   }
 
   @override
-  String get chatToolNeedsApproval => 'Precisa de aprovação para rodar';
-
-  @override
   String get chatCommand => 'Comando';
 
   @override
@@ -8203,9 +8018,6 @@ class L10nPt extends L10n {
   }
 
   @override
-  String get chatMe => 'Eu';
-
-  @override
   String chatGoalSemantics(String objective) {
     return 'Objetivo, $objective';
   }
@@ -8240,9 +8052,6 @@ class L10nPt extends L10n {
 
   @override
   String get chatTimelineTasks => 'Tarefas';
-
-  @override
-  String get chatTimelineReports => 'Relatórios';
 
   @override
   String get chatTimelineEmpty => 'Ainda não há árvore de tarefas';
@@ -8522,9 +8331,6 @@ class L10nPt extends L10n {
   String get chatTimelineWeight => 'Peso';
 
   @override
-  String get chatTimelineMode => 'Ordem';
-
-  @override
   String get chatTimelineSerial => 'Uma de cada vez';
 
   @override
@@ -8535,9 +8341,6 @@ class L10nPt extends L10n {
 
   @override
   String get chatTimelineLastUpdate => 'Atualizado';
-
-  @override
-  String get chatTimelineActiveWindow => 'Ativo';
 
   @override
   String get chatTimelineCoverage => 'Abrange';
@@ -9150,10 +8953,6 @@ class L10nPt extends L10n {
   String get companionLogTitle => 'Registro';
 
   @override
-  String get companionContextUnsupported =>
-      'Este host é antigo demais para a persona e as memórias dela — só sua mensagem é enviada. Atualize o host ou mude para o modo Light.';
-
-  @override
   String get companionLogEmpty => 'Nada dito ainda.';
 
   @override
@@ -9161,6 +8960,9 @@ class L10nPt extends L10n {
 
   @override
   String get companionLogOpenChat => 'Abrir no chat';
+
+  @override
+  String get companionLogOpenChatTitle => 'Open in the main chat?';
 
   @override
   String get companionLogOpenChatHint =>
@@ -9233,13 +9035,19 @@ class L10nPt extends L10n {
   String get companionMenuRestart => 'Começar de novo';
 
   @override
-  String get companionMenuRestartHint => 'Iniciar uma nova conversa';
+  String get companionMenuRestartTitle => 'Start a new chat?';
+
+  @override
+  String get companionMenuRestartAction => 'Start';
 
   @override
   String get companionMenuRestartConfirm => 'Ela vai recomeçar; os chats anteriores ficam salvos no host.';
 
   @override
   String get companionMenuRemovePack => 'Remover recursos';
+
+  @override
+  String get companionMenuRemoveTitle => 'Remove her files?';
 
   @override
   String get companionMenuRemoveConfirm =>
@@ -9454,9 +9262,6 @@ class L10nPt extends L10n {
   String get companionMemoryTitle => 'O que ela lembra';
 
   @override
-  String get companionMemoryCard => 'Ficha';
-
-  @override
   String get companionMemoryPerson => 'Pessoa';
 
   @override
@@ -9518,23 +9323,10 @@ class L10nPt extends L10n {
       'Ela aprende coisas enquanto vocês conversam — ou anote o que quiser que ela lembre.';
 
   @override
-  String get companionMemoryUnsupported => 'Este host ainda não consegue guardar as memórias dela';
-
-  @override
-  String get companionMemoryUnsupportedHint =>
-      'Indisponível pelo relay do DSH Remote, ou a bridge dsh-go deste host precisa de atualização.';
-
-  @override
   String get companionMemoryLoadFailed => 'Não foi possível carregar';
 
   @override
-  String get companionMemoryRetry => 'Tentar de novo';
-
-  @override
   String get companionMemoryConflict => 'Foi alterado em outro lugar agora, então foi atualizado';
-
-  @override
-  String get companionMemoryFull => 'A lista está cheia. Apague alguns antes';
 
   @override
   String get companionMemorySaveFailed => 'Não consegui salvar. Tente de novo?';
@@ -9836,46 +9628,7 @@ class L10nPt extends L10n {
   String get companionSignalLateUse => 'Já está tão tarde e você ainda está aqui comigo... que tal descansar um pouco?';
 
   @override
-  String get companionRecallTitle => 'Lembrar coisas no modo completo';
-
-  @override
-  String get companionRecallHint => 'Ativar inicia uma nova conversa; mudar o que ela lembra desativa';
-
-  @override
-  String get companionRecallConfirm =>
-      'Envia até 12 memórias confirmadas a cada resposta no modo completo e começa um chat novo (o atual fica na sua lista). Editar memórias desativa isso automaticamente.';
-
-  @override
-  String get companionRecallTurnOn => 'Ativar';
-
-  @override
-  String get companionRecallOn => 'A partir desta nova conversa, vou lembrar do que você me pediu para guardar.';
-
-  @override
-  String get companionRecallBusy => 'Outra conversa já está usando a lembrança automática. Desative lá primeiro.';
-
-  @override
-  String get companionRecallUnsupported => 'Este host não consegue ativar a lembrança automática agora';
-
-  @override
-  String get companionRecallFailed => 'A lembrança automática não ativou. Tente de novo.';
-
-  @override
-  String get companionRecallOff =>
-      'A lembrança automática está desligada. Sua próxima mensagem começa uma nova conversa.';
-
-  @override
-  String get companionRecallOffFailed => 'A lembrança automática não desligou. Tente de novo.';
-
-  @override
-  String get companionRecallStopped =>
-      'A lembrança automática pausou após uma mudança de memória e iniciou um chat novo. Reative quando quiser no menu.';
-
-  @override
   String get companionMenuVoice => 'A voz dela';
-
-  @override
-  String get companionMenuVoiceHint => 'Lê as palavras dela em voz alta com a voz do próprio celular';
 
   @override
   String get companionVoiceHello => 'Oi, esta é a minha voz. Deixe ativada se você gostar.';
@@ -9892,9 +9645,6 @@ class L10nPt extends L10n {
 
   @override
   String get companionVoiceOffHint => 'Ao ativar, ela primeiro se apresenta com a voz escolhida.';
-
-  @override
-  String get companionVoiceOff => 'Desligada';
 
   @override
   String get companionVoiceSource => 'Voz';
@@ -10213,10 +9963,6 @@ class L10nPt extends L10n {
   String get companionAdaptNetwork => 'sem conexão';
 
   @override
-  String get companionMemoryMigrationPending =>
-      'Algumas memórias antigas ainda não foram movidas. As originais continuam guardadas. Você pode tentar de novo depois.';
-
-  @override
   String get companionMemoryWaiting =>
       'A extração de memórias está aguardando. Suas palavras originais ficam salvas neste celular.';
 
@@ -10224,156 +9970,22 @@ class L10nPt extends L10n {
   String get companionMemoryWidgetPending => 'A linha antiga no widget vai sumir em breve.';
 
   @override
-  String get companionMemoryConfiguration =>
-      'Este canal ainda não está pronto para salvar memórias novas automaticamente. Suas palavras são guardadas; você ainda pode editar as memórias.';
-
-  @override
-  String get companionMemoryWording => 'Editar só o texto';
-
-  @override
-  String get companionMemoryPin => 'Fixar';
-
-  @override
-  String get companionMemoryUnpin => 'Desafixar';
-
-  @override
-  String get companionMemoryConfirmReality => 'Isso é verdade na minha vida real';
-
-  @override
-  String get companionMemorySources => 'Minhas palavras originais';
-
-  @override
-  String get companionMemoryEditSource => 'Editar estas palavras';
-
-  @override
-  String get companionMemoryDeleteSource => 'Apagar a cópia do celular';
-
-  @override
-  String get companionMemoryDeleteSourceHint =>
-      'Apaga esta cópia do celular e as memórias que dependem só dela; os chats do host e outras cópias ficam seguros.';
-
-  @override
-  String get companionMemoryNoSource => 'Foi escrita à mão, ou a fonte original não está mais disponível.';
-
-  @override
   String get companionMemoryCleanupUnknown =>
       'Não consigo confirmar todas as mensagens originais que deveriam ser apagadas. Nada foi apagado.';
-
-  @override
-  String get companionMemoryTooLong => 'Longo demais para extrair automaticamente nesta versão';
-
-  @override
-  String get companionMemoryNotExtracted => 'Este lote não foi salvo como memórias';
-
-  @override
-  String get companionMemoryPending => 'Ainda não processado';
-
-  @override
-  String get companionMemorySourceKept => 'Palavras originais mantidas';
-
-  @override
-  String get companionMemoryDisplayOnly => 'Registro antigo, mantido para consulta';
-
-  @override
-  String get companionMemoryCancelled => 'Plano cancelado';
-
-  @override
-  String get companionMemoryLess => 'Falar menos disso';
-
-  @override
-  String get companionMemoryNever => 'Não tocar mais nisso';
-
-  @override
-  String get companionMemoryNormal => 'Pode voltar a falar disso';
-
-  @override
-  String get companionMemoryCancelPlan => 'Cancelar este plano';
 
   @override
   String get companionMemoryActions => 'Opções para esta memória';
 
   @override
-  String get companionMemoryWhich => 'Qual delas?';
-
-  @override
   String get companionMemoryForgotten => 'Tá, esqueci.';
-
-  @override
-  String get companionMemoryNeverDone => 'Tá, não vou mais tocar nisso.';
-
-  @override
-  String get companionMemoryLessDone => 'Tá, vou mencionar menos.';
-
-  @override
-  String get companionMemoryNormalDone => 'Claro, podemos falar disso quando você quiser.';
-
-  @override
-  String get companionMemoryCancelledDone => 'Tá, não vou ficar esperando para te perguntar.';
-
-  @override
-  String get companionMemoryCorrected => 'Ah, eu tinha confundido.';
-
-  @override
-  String get companionMemoryHostSourceRemaining =>
-      'Cópia do celular apagada. O chat do host continua — apague-o da sua lista de chats, se quiser.';
 
   @override
   String get companionMemoryHostRestarted =>
       'O host reiniciou. Sua mensagem está salva; toque em Enviar de novo para continuar.';
 
   @override
-  String get companionMemoryUsage => 'Uso do modelo';
-
-  @override
-  String get companionMemoryUsageHint =>
-      'Chamadas recentes da companhia capturadas. “Desconhecido” não é grátis; os custos são estimativas, não faturas do provedor.';
-
-  @override
-  String get companionMemoryUsageUnknown => 'Desconhecido';
-
-  @override
-  String get companionMemoryUsageExtract => 'Extração de memórias';
-
-  @override
-  String get companionMemoryUsageOrganize => 'Consolidação de memórias';
-
-  @override
-  String get companionMemoryUsageChat => 'Chat';
-
-  @override
-  String get companionMemoryUsageWaiting => 'Aguardando registros de uso';
-
-  @override
-  String get companionMemoryUsageIncomplete =>
-      'A cobertura de uso está incompleta; os registros conhecidos ficam mantidos';
-
-  @override
-  String get companionMemoryUsageInput => 'Entrada sem cache';
-
-  @override
-  String get companionMemoryUsageCacheRead => 'Leitura de cache';
-
-  @override
-  String get companionMemoryUsageCacheWrite => 'Escrita de cache';
-
-  @override
-  String get companionMemoryUsageOutput => 'Saída';
-
-  @override
-  String get companionMemoryUsageCost => 'Custo estimado';
-
-  @override
-  String get companionMemoryUsageNotSent => 'Não enviado localmente';
-
-  @override
-  String get companionMemoryUsageEmpty => 'Nenhum uso registrado ainda';
-
-  @override
   String get companionMemoryHostUnsupported =>
       'Este host é antigo demais para as memórias dela — atualize o host para ativá-las.';
-
-  @override
-  String get companionMemoryPostponedDone => 'Tá, retomamos quando você tiver um horário novo.';
 
   @override
   String get companionTasksTitle => 'Incumbências';
@@ -10448,6 +10060,9 @@ class L10nPt extends L10n {
   String get companionReminderOverlap => 'Esse horário acontece duas vezes nesse dia. Qual delas?';
 
   @override
+  String get companionReminderOverlapChoose => 'Choose which';
+
+  @override
   String get companionReminderFirst => 'A primeira';
 
   @override
@@ -10476,9 +10091,6 @@ class L10nPt extends L10n {
       'Seu pedido de cancelar está salvo. Ainda não confirmei que este lembrete foi removido.';
 
   @override
-  String get companionReminderWhich => 'Qual deles? Toque nele em Incumbências.';
-
-  @override
   String get companionReminderSyntax => 'Me diga quando, como “Me lembre amanhã às 08:00 de levar meu RG”.';
 
   @override
@@ -10492,11 +10104,6 @@ class L10nPt extends L10n {
 
   @override
   String get companionReminderUnknownNotification => 'Este lembrete pode já ter tocado. Não tenho certeza.';
-
-  @override
-  String companionReminderUnhandled(String text) {
-    return 'Ainda não consigo ajudar com esta parte: $text';
-  }
 
   @override
   String companionReminderCancelSource(String text) {
@@ -10513,21 +10120,6 @@ class L10nPt extends L10n {
 
   @override
   String get companionReminderPastRegistration => 'Foi agendado antes.';
-
-  @override
-  String get companionLookupAccepted => 'Tá, vou verificar e deixar o que encontrar em Incumbências.';
-
-  @override
-  String get companionLookupSyntax => 'Qual museu ou biblioteca, e em que dia? Me diga o nome completo e a data.';
-
-  @override
-  String get companionLookupDateMissing => 'Que dia devo verificar? Me dê uma data específica.';
-
-  @override
-  String get companionLookupZoneMissing => 'Em que fuso horário fica? Me diga a data e o fuso juntos.';
-
-  @override
-  String get companionLookupWhich => 'Qual consulta devo descartar? Toque nela em Incumbências.';
 
   @override
   String get companionLookupQueued => 'Estou verificando. Um instante.';
@@ -10609,38 +10201,25 @@ class L10nPt extends L10n {
   String get companionNotesView => 'Dar uma olhada';
 
   @override
-  String get companionNotesSyntax =>
-      'Quais notas do dia devo organizar, e continuar mesmo se você sair? Depois escolha a pasta.';
-
-  @override
-  String get companionNotesDateMissing => 'A data, o fuso ou o prazo ainda não estão claros. Pode repetir?';
-
-  @override
-  String get companionNotesConnect => 'Conecte primeiro o computador com suas notas, depois escolha a pasta.';
-
-  @override
   String get companionNotesOriginalHost => 'Isto fica no computador que você usou antes. Conecte-se a ele e eu retomo.';
-
-  @override
-  String get companionNotesUnavailable => 'Este computador não consegue assumir isto agora.';
-
-  @override
-  String get companionNotesNoDirectory => 'Nenhuma pasta escolhida ainda, então não comecei.';
 
   @override
   String get companionNotesChooseDirectory => 'Escolha a pasta de notas';
 
   @override
+  String get companionNotesChangeDirectory => 'Pick a new notes folder';
+
+  @override
   String get companionNotesChooseOutput => 'Escolha onde salvar';
+
+  @override
+  String get companionNotesChangeOutput => 'Pick a new place to save';
 
   @override
   String get companionNotesKeepDirectory => 'Mesma pasta de notas';
 
   @override
   String get companionNotesKeepOutput => 'Mesma pasta de salvamento';
-
-  @override
-  String get companionNotesWhich => 'Qual devo descartar? Toque nela em Incumbências.';
 
   @override
   String get companionNotesQueued => 'Entendi. Esperando o computador pegar.';
@@ -10853,16 +10432,6 @@ class L10nPt extends L10n {
   String get companionMapQueued => 'O endereço está salvo. O mapa ainda não abriu.';
 
   @override
-  String get companionMapSyntax =>
-      'Dê um endereço completo, ex.: abra no mapa «Rua das Flores, 18, portão leste» (escolha um se houver vários).';
-
-  @override
-  String get companionMapWhich => 'Qual endereço? Escolha em Incumbências.';
-
-  @override
-  String get companionMapNoTarget => 'Nenhum mapa foi selecionado, então nada abriu.';
-
-  @override
   String get companionMapSaveFailed =>
       'Não consegui confirmar se o mapa abriu. Não vou tentar de novo automaticamente.';
 
@@ -10893,17 +10462,6 @@ class L10nPt extends L10n {
   String get companionFindTitle => 'Encontrar rascunhos';
 
   @override
-  String get companionFindSyntax =>
-      'Me diga qual pasta (só nível superior), a data de edição, se deve rodar depois que você sair, e algum prazo.';
-
-  @override
-  String get companionFindWhich => 'Qual busca você quer parar? Você pode selecioná-la nas suas incumbências.';
-
-  @override
-  String get companionFindConnect =>
-      'Nenhuma pasta foi selecionada neste computador ainda. Conecte-se a ele e escolha uma primeiro.';
-
-  @override
   String get companionFindSavedDirectory => 'Escolha uma pasta que você já usou';
 
   @override
@@ -10916,9 +10474,6 @@ class L10nPt extends L10n {
   String get companionFindEveningSeven => '19:00 da noite';
 
   @override
-  String get companionFindDeadlineMissing => 'O prazo ainda não foi definido, então esta busca não começou.';
-
-  @override
   String companionFindChooseDirectory(String name) {
     return 'Escolher a pasta “$name”';
   }
@@ -10928,12 +10483,6 @@ class L10nPt extends L10n {
 
   @override
   String get companionFindKeepDirectory => 'Manter a mesma pasta';
-
-  @override
-  String get companionFindUnavailable => 'Este computador ainda não consegue encontrar e abrir seus rascunhos.';
-
-  @override
-  String get companionFindNoDirectory => 'Nenhuma pasta foi selecionada, então esta busca não começou.';
 
   @override
   String get companionFindDone => 'A busca terminou. Os resultados estão abaixo.';
@@ -10998,10 +10547,6 @@ class L10nPt extends L10n {
   }
 
   @override
-  String get companionFindEnumerationComplete =>
-      'Terminei de ler os nomes de arquivos neste nível (arquivos adicionados durante a busca podem não aparecer).';
-
-  @override
   String get companionFindEnumerationPartial => 'Algumas áreas não foram buscadas por completo.';
 
   @override
@@ -11027,13 +10572,7 @@ class L10nPt extends L10n {
   }
 
   @override
-  String get companionFindWasOpenable => 'Este rascunho abria na época. Abrir agora vai verificar se ele mudou.';
-
-  @override
   String get companionFindWasUnreadable => 'Não foi possível ler este rascunho na época.';
-
-  @override
-  String get companionFindOpenSource => 'Abrir este original';
 
   @override
   String get companionFindSourceOffline =>
@@ -11075,30 +10614,8 @@ class L10nPt extends L10n {
   String get companionCompareB => 'B · rascunho posterior';
 
   @override
-  String get companionCompareSyntax =>
-      'Escolha A (mais antigo) e B (mais novo), além de esperar pelo computador, continuar depois de sair, e algum prazo.';
-
-  @override
-  String get companionCompareWhich => 'Qual comparação deve parar? Abra essa tarefa e escolha Parar.';
-
-  @override
-  String get companionCompareDeadlineMissing =>
-      'O prazo ainda não está claro. Informe a data, a hora e o fuso horário.';
-
-  @override
-  String get companionCompareUnavailable => 'Este computador ainda não consegue comparar dois rascunhos.';
-
-  @override
-  String get companionCompareConnect =>
-      'Conecte-se ao computador original para escolher A e B primeiro (ainda não há escolhas em cache offline).';
-
-  @override
   String get companionCompareAmbiguousFile =>
       'Mais de um rascunho selecionado tem este nome. Conecte-se ao computador original para escolhê-lo de novo.';
-
-  @override
-  String get companionCompareNoInputs =>
-      'Os dois rascunhos originais não foram selecionados, então esta comparação não começou.';
 
   @override
   String get companionCompareOriginalHost =>
@@ -11269,24 +10786,7 @@ class L10nPt extends L10n {
   String get companionCompareKeepInputs => 'Manter os A e B escolhidos originalmente';
 
   @override
-  String get companionCompareNewDeadline => 'Usa seu fuso horário local atual; deixe vazio para manter o prazo antigo.';
-
-  @override
   String get companionReceiptTitle => 'Tabela de recibos';
-
-  @override
-  String get companionReceiptSyntax =>
-      'Me diga os quatro recibos, o nome da nova planilha, e se deve continuar depois que você sair. Eu nunca sobrescrevo arquivos existentes.';
-
-  @override
-  String get companionReceiptUnavailable => 'Este computador ainda não consegue preparar esta tabela de recibos.';
-
-  @override
-  String get companionReceiptConnect =>
-      'Reconecte o computador original para escolher os quatro recibos e a pasta de saída — não vou adivinhar.';
-
-  @override
-  String get companionReceiptWhich => 'Qual tabela deve parar? Abra essa tarefa e cancele lá.';
 
   @override
   String get companionReceiptSaveFailed =>
@@ -11294,10 +10794,6 @@ class L10nPt extends L10n {
 
   @override
   String get companionReceiptOriginalHost => 'Reconecte o computador original para continuar ou conferir o resultado.';
-
-  @override
-  String get companionReceiptNoInputs =>
-      'Os quatro recibos e a pasta de saída ainda não foram todos escolhidos. Nada será entregue ainda.';
 
   @override
   String companionReceiptInput(String index) {
@@ -11500,10 +10996,6 @@ class L10nPt extends L10n {
 
   @override
   String get companionScreenSwitch => 'Deixe ela assistir com você';
-
-  @override
-  String get companionScreenNeedsAccess =>
-      'Ative primeiro o serviço de acessibilidade do controle do celular, ou deixe ela gravar a tela';
 
   @override
   String get companionScreenAllowProjection => 'Permitir gravação de tela';
@@ -11829,6 +11321,12 @@ class L10nPt extends L10n {
   }
 
   @override
+  String get companionRosterRemoveBody => 'Her files are deleted. Memories and reminders stay.';
+
+  @override
+  String get companionRosterRemoveAction => 'Remove';
+
+  @override
   String get companionMemoryPaused => 'Ela não consegue salvar memórias novas sozinha agora';
 
   @override
@@ -11862,9 +11360,6 @@ class L10nPt extends L10n {
 
   @override
   String get companionAppearanceTitle => 'Aparência do quarto';
-
-  @override
-  String get companionAppearanceSubtitle => 'Cor de destaque, brilho e fundo';
 
   @override
   String get companionAppearanceTheme => 'Cor de destaque';
@@ -11934,9 +11429,6 @@ class L10nPt extends L10n {
 
   @override
   String get companionAppearanceReset => 'Restaurar padrões';
-
-  @override
-  String get companionSpeechPullHint => 'Puxe para baixo para ver o histórico';
 
   @override
   String get companionBindSessionTitle => 'Vincular chat existente';
@@ -12054,6 +11546,9 @@ class L10nPt extends L10n {
       'Delete only this finished task record? Conversations and memories will be kept.';
 
   @override
+  String get companionTaskDeleteTitle => 'Delete this entry?';
+
+  @override
   String get companionTouchReply => 'Use model replies for touch';
 
   @override
@@ -12071,11 +11566,29 @@ class L10nPt extends L10n {
   String get companionMemoryCopyJson => 'Copy memories as JSON';
 
   @override
+  String get companionMemoryCopyHint => 'Memory text only';
+
+  @override
+  String get companionMemoryPaste => 'Paste memory JSON';
+
+  @override
+  String get companionMemoryImport => 'Import';
+
+  @override
+  String get companionMemoryPickOne => 'Pick one to check';
+
+  @override
   String get companionMemoryInvalidJson =>
       'No new memories to import. Check the text or summary fields. Duplicates are skipped.';
 
   @override
   String get companionRecoverChats => 'Recover chats from removed companions';
+
+  @override
+  String get companionRecoverChatsTitle => 'Unbind every companion\'s chats?';
+
+  @override
+  String get companionRecoverChatsAction => 'Unbind';
 
   @override
   String get companionRecoverChatsHint =>
@@ -12338,9 +11851,6 @@ class L10nPt extends L10n {
   String get companionHiveModeEach => 'Cada';
 
   @override
-  String get companionHiveStateWorking => 'Trabalhando';
-
-  @override
   String get companionHiveStateDecide => 'Decisão';
 
   @override
@@ -12351,9 +11861,6 @@ class L10nPt extends L10n {
 
   @override
   String get companionHiveStateDone => 'Concluído';
-
-  @override
-  String get companionHiveStateIdle => 'Ocioso';
 
   @override
   String get companionHiveActionEnter => 'Abrir';
@@ -12385,9 +11892,6 @@ class L10nPt extends L10n {
   String companionHiveMoreRooms(int count) {
     return '+$count mais';
   }
-
-  @override
-  String get companionHiveAddMember => 'Adicionar';
 
   @override
   String get companionHiveHubTitle => 'Central de Comando do Hive';
@@ -12447,12 +11951,6 @@ class L10nPt extends L10n {
 
   @override
   String get companionProcessShowTitle => 'Mostrar raciocínio e passos de ferramenta';
-
-  @override
-  String get companionProcessToggleShow => 'Mostrar raciocínio e passos de ferramenta';
-
-  @override
-  String get companionProcessToggleHide => 'Ocultar raciocínio e passos de ferramenta';
 
   @override
   String get companionProcessThinkingHeader => 'Raciocinando';
@@ -13411,10 +12909,6 @@ class L10nPt extends L10n {
   String get diagnosticsMemoryTitle => 'App process memory';
 
   @override
-  String get diagnosticsMemoryHint =>
-      'Excludes separate engine and child processes. PSS counts a share of shared pages, RSS counts them in full. Don’t add the two.';
-
-  @override
   String get diagnosticsMemoryJava => 'Java heap';
 
   @override
@@ -13451,9 +12945,6 @@ class L10nPt extends L10n {
   String get automaticDiagnosticsEnable => 'Concordar e ativar';
 
   @override
-  String get automaticDiagnosticsOff => 'Desligado';
-
-  @override
   String get automaticDiagnosticsWaiting => 'Aguardando o motor local em primeiro plano';
 
   @override
@@ -13486,10 +12977,6 @@ class L10nPt extends L10n {
   String get automaticDiagnosticsViewReport => 'Ver a última conversa de análise';
 
   @override
-  String get automaticDiagnosticsReportHint =>
-      'Toque para ver sem interromper sua conversa (pode ainda estar rodando).';
-
-  @override
   String get automaticDiagnosticsReportTitle => 'Relatório de análise automática de falhas';
 
   @override
@@ -13514,10 +13001,6 @@ class L10nPt extends L10n {
   @override
   String get systemImePrivacy =>
       'Reproduza primeiro; cada captura exige confirmação nativa. Lê só eventos fixos dos últimos 120s (até 64) — sem texto digitado, registros brutos nem permissões pedidas automaticamente.';
-
-  @override
-  String get systemImeEvidenceLimits =>
-      'Nota: pedidos de mostrar/ocultar não garantem visibilidade do teclado, e capturas vazias ou com falha não provam que está tudo bem.';
 
   @override
   String get systemImeNotCollected => 'Não coletado';
@@ -13565,10 +13048,6 @@ class L10nPt extends L10n {
   String get systemImePermissions => 'Permissões de controle do celular (opcional)';
 
   @override
-  String get systemImePermissionsHint =>
-      'Opcional — não é preciso ativar um canal privilegiado só para diagnóstico, e permissões anteriores não aprovam esta captura sozinhas.';
-
-  @override
   String get systemImeClear => 'Limpar evidência e cancelar captura';
 
   @override
@@ -13611,10 +13090,6 @@ class L10nPt extends L10n {
 
   @override
   String get diagnosticsIssueCopyAndOpen => 'Copy and open GitHub';
-
-  @override
-  String get diagnosticsRuntimeHint =>
-      'RSS includes shared pages and can overlap between processes. Only visible local engine processes are sampled.';
 
   @override
   String get diagnosticsEngineRss => 'Local engine RSS';
@@ -16656,9 +16131,6 @@ class L10nPt extends L10n {
   String get fileSharingEnableRootConfirm => 'Parar o motor e ativar';
 
   @override
-  String get fileSharingDisableRootTitle => 'Desligar o modo manutenção e retomar';
-
-  @override
   String get fileSharingBannerTitle => 'O modo manutenção do rootfs do Ubuntu está ligado';
 
   @override
@@ -16670,9 +16142,6 @@ class L10nPt extends L10n {
 
   @override
   String get fileSharingBannerExitAndStart => 'Sair e iniciar o motor';
-
-  @override
-  String get fileSharingBannerExitOnly => 'Sair da manutenção';
 
   @override
   String get fileSharingMountGuideTitle => 'Como montar as pastas do DSH Go';
@@ -16736,6 +16205,12 @@ class L10nPt extends L10n {
   @override
   String get fileSharingBackupDshOnlyHint =>
       'Includes readable chats, history caches and settings in this folder. Excludes the workspace and other folders.';
+
+  @override
+  String get fileSharingBackupAsk => 'Back up the home folder?';
+
+  @override
+  String get fileSharingBackupConfirm => 'Choose location';
 
   @override
   String get harmonyUnknownResults =>
@@ -17351,9 +16826,6 @@ class L10nPt extends L10n {
   String get hiveAskAllow => 'Permitir';
 
   @override
-  String get hiveAskAlways => 'Permitir sempre';
-
-  @override
   String get hiveAskDeny => 'Negar';
 
   @override
@@ -17399,9 +16871,6 @@ class L10nPt extends L10n {
   }
 
   @override
-  String get hiveNewRoomPermissions => 'Permissões';
-
-  @override
   String get hiveKeyTooltip => 'Colmeia';
 
   @override
@@ -17414,11 +16883,6 @@ class L10nPt extends L10n {
 
   @override
   String get hiveClose => 'Fechar';
-
-  @override
-  String hiveExchanged(int count) {
-    return '$count mensagens';
-  }
 
   @override
   String get hiveThisDevice => 'Na sua mão';
@@ -17499,11 +16963,6 @@ class L10nPt extends L10n {
   @override
   String roomTellsYou(String who) {
     return '$who para você';
-  }
-
-  @override
-  String roomWorking(String agent, String task) {
-    return '$agent: $task';
   }
 
   @override
@@ -17647,9 +17106,6 @@ class L10nPt extends L10n {
   String get roomSee => 'Dar uma olhada';
 
   @override
-  String get roomSideOpen => 'Detalhes da sala';
-
-  @override
   String roomSideStarted(String ago) {
     return 'Iniciada $ago';
   }
@@ -17691,11 +17147,6 @@ class L10nPt extends L10n {
   String get roomLiveThinking => 'Pensando…';
 
   @override
-  String roomLiveBefore(String what) {
-    return 'Antes: $what';
-  }
-
-  @override
   String get roomLatest => 'Mais recente';
 
   @override
@@ -17711,16 +17162,9 @@ class L10nPt extends L10n {
   String get roomMadeRefresh => 'Refresh file';
 
   @override
-  String get roomMadeChanged =>
-      'The size or modification time has changed since the task finished. Review the file again.';
-
-  @override
-  String roomMadeModified(String time) {
-    return 'Modified $time';
+  String roomMadeChanged(String time) {
+    return 'Alterado · modificado em $time';
   }
-
-  @override
-  String get roomMadeDetailsOnly => 'This file is too large to preview. Only file details are shown.';
 
   @override
   String get roomReportReview => 'Needs review';
@@ -17750,12 +17194,6 @@ class L10nPt extends L10n {
   String roomReportReviewTask(String task, String text) {
     return 'Review $task · $text';
   }
-
-  @override
-  String get roomMadeGone => 'O arquivo sumiu ou é grande demais para exibir aqui';
-
-  @override
-  String get roomMadeNoPreview => 'Este tipo de arquivo não pode ser exibido aqui';
 
   @override
   String get hiveNowTitle => 'Agora';
@@ -17966,9 +17404,6 @@ class L10nPt extends L10n {
       'Isso interrompe o trabalho ativo nesta sala e exclui o histórico de discussão, o quadro de tarefas e os anexos da sala. O histórico de conversa e os arquivos do espaço de trabalho de cada agente são mantidos. Não é possível desfazer.';
 
   @override
-  String get roomDeleteConfirm => 'Excluir sala';
-
-  @override
   String get hivePairSshNode => 'Parear como computador';
 
   @override
@@ -18083,6 +17518,12 @@ class L10nPt extends L10n {
 
   @override
   String get roomArchiveDone => 'Archive completed tasks';
+
+  @override
+  String get roomArchiveTitle => 'Archive finished tasks?';
+
+  @override
+  String get roomArchiveConfirm => 'Archive';
 
   @override
   String get roomArchiveBody => 'Remove completed tasks from the board. The room keeps its history, results and files.';
@@ -18263,9 +17704,6 @@ class L10nPt extends L10n {
   String get hubSettingsChat => 'Conversa';
 
   @override
-  String get hubSettingsAutoCommands => 'Executar comandos automaticamente';
-
-  @override
   String get hubSettingsPhoneFiles => 'Acessar arquivos do celular';
 
   @override
@@ -18279,9 +17717,6 @@ class L10nPt extends L10n {
 
   @override
   String get hubSettingsPhoneControl => 'Controle do celular';
-
-  @override
-  String get hubSettingsPhoneControlHint => 'Vê sua tela e toca por você';
 
   @override
   String get hubSettingsPreferences => 'Preferências pessoais';
@@ -18315,16 +17750,7 @@ class L10nPt extends L10n {
   String get hubSettingsCollapseSteps => 'Recolher etapas ao concluir';
 
   @override
-  String get hubSettingsCollapseStepsHint => 'Agrupa raciocínio e chamadas de ferramenta em uma linha';
-
-  @override
-  String get hubSettingsWebPhoneLayout => 'Layout de celular na Web';
-
-  @override
   String get hubSettingsWebPhoneLayoutHint => 'Adapta o DSH Web às telas de celular';
-
-  @override
-  String get hubSettingsEngineExtensions => 'Motor e extensões';
 
   @override
   String get hubSettingsEngine => 'Motor local';
@@ -18333,16 +17759,10 @@ class L10nPt extends L10n {
   String get hubSettingsProviders => 'Modelos';
 
   @override
-  String get hubSettingsEngineSettings => 'Parâmetros do motor';
-
-  @override
   String get hubSettingsShareConfig => 'Compartilhar configuração';
 
   @override
   String get hubSettingsAllFeatures => 'Todos os recursos';
-
-  @override
-  String get hubSettingsAbout => 'Sobre';
 
   @override
   String get hubSettingsCommunity => 'Comunidade';
@@ -18659,6 +18079,9 @@ class L10nPt extends L10n {
   String get hubBackupRestore => 'Restore settings';
 
   @override
+  String get hubBackupRestoreTitle => 'Replace current settings with this backup?';
+
+  @override
   String get hubBackupConfirm =>
       'Replace your current theme mode, text size, avatar size and chat preferences with those in this backup.';
 
@@ -18762,9 +18185,6 @@ class L10nPt extends L10n {
     String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count hosts', one: '1 host');
     return '$_temp0';
   }
-
-  @override
-  String get hubValueNoHosts => 'Nenhum';
 
   @override
   String hubValuePlugins(int count) {
@@ -18960,59 +18380,11 @@ class L10nPt extends L10n {
       'Dica: Dê uma estrela ao DSH Go no GitHub e verifique na página Sobre para forjar esta medalha dourada';
 
   @override
-  String get stargazerInviteEyebrow => 'OBSERVADOR DE ESTRELAS · MEDALHA DE LEMBRANÇA';
-
-  @override
-  String get stargazerInviteTitle => 'Etiqueta Pixel do Observador';
-
-  @override
-  String get stargazerInviteBody => 'Dê uma estrela no GitHub para incrustar a estrela dourada e carimbar o verso';
-
-  @override
-  String get stargazerInviteAction => 'Inspecionar';
-
-  @override
-  String get stargazerPlaqueEyebrow => 'ETIQUETA DO OBSERVADOR';
-
-  @override
-  String get stargazerPlaqueTitle => 'Toque para inspecionar em 3D';
-
-  @override
-  String get stargazerTiltHint => 'Arraste 360° para inspecionar · Vire para ver o carimbo do verso';
-
-  @override
-  String get stargazerSheetTitle => 'Inspecionar etiqueta';
-
-  @override
-  String get stargazerInspectFront => 'Frente';
-
-  @override
-  String get stargazerInspectBack => 'Verso';
-
-  @override
-  String get stargazerInspectZoom => 'Macro';
-
-  @override
-  String get stargazerSheetLead =>
-      'Cada estrela no GitHub é um farol que guia este pequeno peixe-voador mais longe no mar. Verifique com acesso de leitura e escopo zero ao GitHub para gravar seu nome para sempre.';
-
-  @override
   String get stargazerSignInTitle => 'Conecte o GitHub para verificar a estrela';
 
   @override
   String get stargazerSignInLead =>
       'Lê apenas seu perfil público e o status público de estrela (sem escopos de repositório ou escrita).';
-
-  @override
-  String stargazerVerifySignedIn(String login) {
-    return 'Verificar @$login e forjar medalha';
-  }
-
-  @override
-  String get stargazerConnectAndVerify => 'Conectar GitHub e verificar';
-
-  @override
-  String get stargazerOpenRepo => 'Dar estrela ao DSH Go no GitHub';
 
   @override
   String stargazerChecking(String login) {
@@ -19032,22 +18404,6 @@ class L10nPt extends L10n {
 
   @override
   String get stargazerUnconfigured => 'O login pelo GitHub não está configurado nesta versão.';
-
-  @override
-  String get stargazerForgedTitle => 'Sua Medalha de Estrela Dourada está forjada';
-
-  @override
-  String get stargazerForgedBody =>
-      'Exibida permanentemente em Sobre e na sua Caixa de Lembranças — e alguém na Cabine da Companhia tem um agradecimento esperando por você.';
-
-  @override
-  String get stargazerEngravedAccount => 'Gravada para';
-
-  @override
-  String get stargazerEngravedDate => 'Estrela em';
-
-  @override
-  String get stargazerSwitchAccount => 'Trocar conta do GitHub';
 
   @override
   String get whaleIslandTitle => 'Ilha da Baleia · Cabine 3D';
@@ -19761,6 +19117,9 @@ class L10nPt extends L10n {
 
   @override
   String get iosPhoneLinkCopyNotFound => 'No pairingFile.plist found. Check the name and location of the copy.';
+
+  @override
+  String get iosLinuxUninstallTitle => 'Uninstall the Linux environment?';
 
   @override
   String get launchScreenTitle => 'Tela de abertura';
@@ -21216,6 +20575,9 @@ class L10nPt extends L10n {
       'Paste mcpServers or a single server configuration. Check commands and secrets before saving.';
 
   @override
+  String get mcpJsonUnsupported => 'Configuration not supported';
+
+  @override
   String get mcpJsonInvalid => 'Check the configuration. Use command for stdio or url for HTTP.';
 
   @override
@@ -21273,11 +20635,6 @@ class L10nPt extends L10n {
 
   @override
   String get mediaGenerating => 'Gerando';
-
-  @override
-  String mediaGeneratingProgress(String progress) {
-    return 'Gerando · $progress';
-  }
 
   @override
   String get mediaCancelled => 'Cancelado';
@@ -21641,9 +20998,6 @@ class L10nPt extends L10n {
   String get mediaSettingsBaseUrl => 'URL base da API';
 
   @override
-  String get mediaSettingsBaseUrlInvalid => 'O endereço precisa começar com https://';
-
-  @override
   String get mediaSettingsProvider => 'ID do provedor';
 
   @override
@@ -21892,9 +21246,6 @@ class L10nPt extends L10n {
   String get plugslotsQuickPanelSection => 'Atalhos de plugins';
 
   @override
-  String get plugslotsDrawerShortcuts => 'Atalhos de plugins';
-
-  @override
   String get plugslotsTerminalToolbar => 'Comandos de plugins';
 
   @override
@@ -21913,9 +21264,6 @@ class L10nPt extends L10n {
 
   @override
   String get plugslotsDiffActions => 'Ações de diff do plugin';
-
-  @override
-  String get plugslotsArtifactsActions => 'Ações de artefato do plugin';
 
   @override
   String plugslotsWantsDiff(String plugin) {
@@ -21946,9 +21294,6 @@ class L10nPt extends L10n {
   String plugslotsPinLimit(int max) {
     return 'No máximo $max itens fixados aqui';
   }
-
-  @override
-  String get plugslotsExternalAgentHint => 'Usando plugins da ponte do host ativo';
 
   @override
   String plugslotsAttachFailed(String plugin) {
@@ -21998,16 +21343,7 @@ class L10nPt extends L10n {
   }
 
   @override
-  String get plugslotsClearData => 'Limpar dados do plugin';
-
-  @override
-  String get plugslotsClearDataDone => 'Dados do plugin limpos';
-
-  @override
   String get plugslotsThemesSection => 'Temas de plugins';
-
-  @override
-  String get plugslotsThemesEmpty => 'Nenhum tema de plugin instalado';
 
   @override
   String get plugslotsThemePreview => 'Prévia';
@@ -22040,11 +21376,6 @@ class L10nPt extends L10n {
 
   @override
   String get plugslotsCanvasOffline => 'Não é possível carregar os ativos da tela do plugin agora';
-
-  @override
-  String plugslotsCanvasOpenLinkTitle(String host) {
-    return 'Abrir link externo $host?';
-  }
 
   @override
   String get plugslotsCanvasRetry => 'Recarregar';
@@ -22451,43 +21782,7 @@ class L10nPt extends L10n {
   String get phoneBackgroundAllow => 'Permitir acesso';
 
   @override
-  String get phoneToolScreen => 'Ler tela';
-
-  @override
-  String get phoneToolCollect => 'Rolar e coletar';
-
-  @override
-  String get phoneToolTap => 'Toque';
-
-  @override
-  String get phoneToolType => 'Digitar';
-
-  @override
-  String get phoneToolScroll => 'Deslizar';
-
-  @override
-  String get phoneToolKey => 'Tecla';
-
-  @override
-  String get phoneToolTapCoordinates => 'Toque por coordenadas';
-
-  @override
-  String get phoneToolHandoff => 'Devolver para você';
-
-  @override
-  String get phoneToolOpenApp => 'Abrir app';
-
-  @override
   String get phoneToolListApps => 'Ver apps';
-
-  @override
-  String get phoneToolIntent => 'Ação do sistema';
-
-  @override
-  String get phoneToolNotify => 'Enviar notificação';
-
-  @override
-  String get phoneToolClipboard => 'Área de transferência';
 
   @override
   String get phoneToolAction => 'Ação';
@@ -22730,9 +22025,6 @@ class L10nPt extends L10n {
   String get phoneDndSuiMissing => 'Sui não detectado. Instale o módulo Sui no Magisk ou KernelSU, reinicie e volte.';
 
   @override
-  String get phoneDndSuiRunning => 'Interface do Sui disponível';
-
-  @override
   String get phoneDndSuiStopped =>
       'Interface do Sui indisponível. Confira se o módulo Sui está ativado, reinicie e tente de novo.';
 
@@ -22777,20 +22069,8 @@ class L10nPt extends L10n {
       'O Shizuku está em execução e autorizado. Conecte a tela em segundo plano em seguida.';
 
   @override
-  String get phoneDndShizukuInstalled => 'Shizuku instalado';
-
-  @override
-  String get phoneDndShizukuRunning => 'Shizuku em execução';
-
-  @override
-  String get phoneDndShizukuGranted => 'DSH Go permitido';
-
-  @override
   String get phoneDndShizukuCompatibility =>
       'Esta versão do Android tem problemas de compatibilidade com a versão oficial do Shizuku.';
-
-  @override
-  String get phoneDndWirelessDebuggingOn => 'Depuração sem fio ativa';
 
   @override
   String get phoneDndPaired => 'Pareado';
@@ -22976,9 +22256,6 @@ class L10nPt extends L10n {
   String get phoneControlAccessibilityService => 'Serviço de acessibilidade';
 
   @override
-  String get phoneControlAccessibilityReady => 'Pronto para ler a tela e tocar';
-
-  @override
   String get phoneControlAccessibilityReconnect => 'Serviço desconectado. Desative e ative de novo.';
 
   @override
@@ -23005,13 +22282,7 @@ class L10nPt extends L10n {
   String get phoneControlNotifications => 'Notificações';
 
   @override
-  String get phoneControlNotificationsPairingHint => 'Usadas para aprovações, parada e códigos de pareamento';
-
-  @override
   String get phoneControlNotificationsHint => 'Necessárias para aprovações e o botão “Parar”';
-
-  @override
-  String get phoneControlAllowed => 'Permitido';
 
   @override
   String get phoneControlTry => 'Testar';
@@ -23340,9 +22611,6 @@ class L10nPt extends L10n {
 
   @override
   String get phoneSafeMoveAsideTitle => 'Mover estes arquivos primeiro?';
-
-  @override
-  String get phoneSafeMoveAsideIntro => 'Eles afetam todas as configurações, incluindo o modo seguro:';
 
   @override
   String get phoneSafeMoveAsideNote =>
@@ -24015,9 +23283,6 @@ class L10nPt extends L10n {
   String get phoneLocalOcrPrivacyDetails => 'Detalhes de privacidade';
 
   @override
-  String get phoneSelfCheckPartial => 'Verificação parcial — só itens observados têm resultados';
-
-  @override
   String get phoneTraceSelfCheckScope =>
       'Lê a tela atual localmente 3 vezes e verifica cada registro de tempo salvo relendo-o (sem chamar modelo). Independe da autoverificação em segundo plano acima.';
 
@@ -24306,14 +23571,6 @@ class L10nPt extends L10n {
       'Esta conexão oferece suporte a uma vaga em segundo plano. Sua preferência permanece salva.';
 
   @override
-  String get phoneSkillBundlePublishedUnverified =>
-      'Os arquivos foram publicados, mas a verificação completa não foi concluída. Não salve de novo.';
-
-  @override
-  String get phoneSkillBundleUnknown =>
-      'O resultado do salvamento não foi confirmado. Os arquivos podem já ter sido gravados. Não salve de novo.';
-
-  @override
   String phoneSkillBundleRevision(String revision) {
     return 'Revisão da rota: $revision';
   }
@@ -24512,6 +23769,51 @@ class L10nPt extends L10n {
   String get phoneActionCursorHint => 'Show where AI taps, holds and swipes on the main screen';
 
   @override
+  String get phoneFailureReinstallEngineAsk => 'Reinstall the engine?';
+
+  @override
+  String get phoneFailureReinstallEngineStart => 'Reinstall and start';
+
+  @override
+  String get phoneParkedDisplayCloseTitle => 'Close this background screen?';
+
+  @override
+  String get phoneAlwaysAllowAsk => 'Send without asking?';
+
+  @override
+  String get phoneToolScreen => 'Ler tela';
+
+  @override
+  String get phoneToolCollect => 'Rolar e coletar';
+
+  @override
+  String get phoneToolTap => 'Toque';
+
+  @override
+  String get phoneToolType => 'Digitar';
+
+  @override
+  String get phoneToolScroll => 'Deslizar';
+
+  @override
+  String get phoneToolKey => 'Tecla';
+
+  @override
+  String get phoneToolTapCoordinates => 'Toque por coordenadas';
+
+  @override
+  String get phoneToolHandoff => 'Devolver para você';
+
+  @override
+  String get phoneToolIntent => 'Ação do sistema';
+
+  @override
+  String get phoneToolNotify => 'Enviar notificação';
+
+  @override
+  String get phoneToolClipboard => 'Área de transferência';
+
+  @override
   String get phoneTaskResultReady => 'Tarefa concluída · Ver resultado';
 
   @override
@@ -24521,19 +23823,12 @@ class L10nPt extends L10n {
   String get phoneBackgroundGuideTitle => 'Confirmações e retorno';
 
   @override
-  String get phoneBackgroundGuideSubtitle => 'Veja confirmações e resultados de tarefas na hora certa';
-
-  @override
   String get phoneBackgroundGuideBody =>
       'Quando sua aprovação é necessária, um cartão do DSH Go aparece; caso contrário ele manda uma notificação ou volta para o app.\n\nPermita as notificações de controle do celular e os alertas pop-up nas configurações do sistema.';
 
   @override
   String get phoneBackgroundOemHint =>
       'Nas permissões de sistema do DSH Go, permita “Exibir pop-ups em segundo plano” (se existir; os nomes variam por celular) para o app voltar sozinho.';
-
-  @override
-  String get phoneBackgroundReturnHint =>
-      'Se o app não voltar ao terminar, toque em “Tarefa concluída · Ver resultado”. Se notificações ou pop-ups em segundo plano estiverem bloqueados, volte para o DSH Go manualmente.';
 
   @override
   String get phoneBackgroundGotIt => 'Entendi';
@@ -24574,9 +23869,6 @@ class L10nPt extends L10n {
 
   @override
   String get phonePrivilegedGrantSuiPermission => 'Autorize o Sui e depois conceda';
-
-  @override
-  String get phonePrivilegedSuggested => 'Sugerido';
 
   @override
   String get phonePrivilegedRootRiskTitle => 'Dar acesso root ao DSH Go?';
@@ -24639,12 +23931,6 @@ class L10nPt extends L10n {
 
   @override
   String get phoneSkillImportHint => 'Escolha um arquivo .md em UTF-8';
-
-  @override
-  String get phoneSkillImportPreview => 'Prévia da importação';
-
-  @override
-  String get phoneSkillImportPreviewHint => 'É isto que será salvo. Importar não executa nenhuma tarefa no celular.';
 
   @override
   String get phoneSkillImportConfirm => 'Importar skill';
@@ -25163,6 +24449,9 @@ class L10nPt extends L10n {
 
   @override
   String get phoneSkillScriptGone => 'Este skill não tem mais roteiro de reprodução.';
+
+  @override
+  String get phoneSkillsEmptyTitle => 'No skills yet';
 
   @override
   String get phoneModeTitle => 'Como o DSH confirma';
@@ -25828,6 +25117,9 @@ class L10nPt extends L10n {
   }
 
   @override
+  String get pluginsImportLocalWarning => 'Its code runs on this device. Only install packages you trust.';
+
+  @override
   String get pluginsImportLocalInvalid => 'Escolha um plugin DSH .tgz criado com npm pack.';
 
   @override
@@ -26023,9 +25315,6 @@ class L10nPt extends L10n {
 
   @override
   String get pluginsAllowBuildScripts => 'Permitir scripts de build?';
-
-  @override
-  String get pluginsBuildScriptPackages => 'Estes pacotes executam scripts durante a instalação:';
 
   @override
   String pluginsBuildScriptWarning(String host) {
@@ -27207,25 +26496,12 @@ class L10nPt extends L10n {
   String get plugslotsPanelOffline => 'Não é possível alcançar o plugin';
 
   @override
-  String plugslotsIssueTooMany(int max) {
-    return 'Até $max; o resto fica oculto';
-  }
-
-  @override
   String plugslotsIssueTrimmed(int max) {
     return 'Mais de $max caracteres; encurtado';
   }
 
   @override
-  String plugslotsIssueNeedsApp(String version) {
-    return 'Precisa do DSH Go $version ou mais novo';
-  }
-
-  @override
   String get plugslotsIssueNewerProtocol => 'Precisa de um app mais novo';
-
-  @override
-  String get plugslotsIssueUnknownIcon => 'Ícone desconhecido; usando o padrão';
 
   @override
   String plugslotsIssueUnknownEffect(String name) {
@@ -27247,23 +26523,10 @@ class L10nPt extends L10n {
   String get plugslotsIssueThrottled => 'Avisos frequentes demais; ignorados';
 
   @override
-  String plugslotsIssueInvoke(String message) {
-    return 'A chamada falhou: $message';
-  }
-
-  @override
-  String plugslotsIssueStream(String message) {
-    return 'Os dados falharam: $message';
-  }
-
-  @override
   String get plugslotsIssueMissing => 'Falta um campo obrigatório';
 
   @override
   String get plugslotsIssueDuplicate => 'ID duplicado; ignorado';
-
-  @override
-  String get plugslotsIssueNoPlacement => 'Nenhum lugar para mostrar';
 
   @override
   String plugslotsWantsMessage(String plugin) {
@@ -27843,11 +27106,12 @@ class L10nPt extends L10n {
       'Ativada por padrão. Habilita a compressão após a autenticação, voltando a sem compressão se não houver suporte.';
 
   @override
-  String get remoteRestartManaged => 'Reiniciar DSH gerenciado';
+  String remoteRestartManagedTitle(String name) {
+    return 'Restart DSH on “$name”?';
+  }
 
   @override
-  String get remoteRestartManagedWarning =>
-      'Para e reinicia o DSH remoto controlado pelo app, o que pode interromper outros clientes e conversas ativas.\\n\\nConfirme primeiro que ninguém mais está usando. Os testes de conexão normais nunca fazem isso.';
+  String get remoteRestartManaged => 'Reiniciar DSH gerenciado';
 
   @override
   String get remoteErrSharedInstance =>
@@ -28035,10 +27299,6 @@ class L10nPt extends L10n {
 
   @override
   String get remoteDshStarted => 'DSH iniciado no host';
-
-  @override
-  String get remoteErrDshTokenRejected =>
-      'O DSH remoto rejeitou o token e não foi reiniciado automaticamente. Verifique o token ou reinicie manualmente a instância gerenciada em Editar host.';
 
   @override
   String get remoteErrDshSignIn => 'Não foi possível entrar no DSH remoto';
@@ -28626,9 +27886,6 @@ class L10nPt extends L10n {
   }
 
   @override
-  String get remoteHostKeyChangeWarning => 'O DSH se recusará a conectar se a impressão digital mudar.';
-
-  @override
   String get remoteHostKeyTrustAgain => 'Confiar de novo';
 
   @override
@@ -28896,13 +28153,6 @@ class L10nPt extends L10n {
   @override
   String get remoteKeyStorageHelp =>
       'Salva apenas neste celular, criptografada pelo Android Keystore. Compatível com Ed25519, RSA e ECDSA.';
-
-  @override
-  String get remotePasswordStorageHelpIos => 'Salva apenas neste celular, criptografada pelo chaveiro do sistema';
-
-  @override
-  String get remoteKeyStorageHelpIos =>
-      'Salva apenas neste celular, criptografada pelo chaveiro do sistema. Compatível com Ed25519, RSA e ECDSA.';
 
   @override
   String get remotePrivateKey => 'Chave privada';
@@ -29457,9 +28707,6 @@ class L10nPt extends L10n {
   String get remoteNetworkFallbackPathUnverified => 'O tipo de rota WebRTC não foi confirmado.';
 
   @override
-  String get remoteNetworkSnapshotHint => 'Mostra a última rota e latência medidas. Atualize para testar de novo.';
-
-  @override
   String get remoteNetworkObservedAt => 'Última verificação';
 
   @override
@@ -29981,6 +29228,11 @@ class L10nPt extends L10n {
   String get remoteNetworkNextRetry => 'Next retry';
 
   @override
+  String remoteStopManagedTitle(String name) {
+    return 'Stop DSH on “$name”?';
+  }
+
+  @override
   String get remoteStopManaged => 'Stop managed DSH';
 
   @override
@@ -30073,14 +29325,14 @@ class L10nPt extends L10n {
   String get remoteSshCredentialsReadFailed => 'Couldn’t read the sign-in details for this host.';
 
   @override
+  String get remoteSshReenterTitle => 'Re-enter credentials?';
+
+  @override
   String get remoteSshReenter => 'Re-enter credentials';
 
   @override
   String get remoteSshReenterHint =>
       'The app will retry and keep any credentials it can read. Re-enter the rest, including any key passphrase. Saving removes unreadable items left blank. Cancel editing to keep the saved credentials unchanged.';
-
-  @override
-  String get remotePairEntry => 'Parear um computador escaneando';
 
   @override
   String get remotePairTitle => 'Parear um computador';
@@ -30379,9 +29631,6 @@ class L10nPt extends L10n {
   String get askAiHelpTitle => 'Ajuda';
 
   @override
-  String get askAiHelpSubtitle => 'Pergunte à IA sobre qualquer coisa aqui';
-
-  @override
   String askAiAboutApp(String question) {
     return 'Sobre o app DSH Go: $question';
   }
@@ -30574,10 +29823,6 @@ class L10nPt extends L10n {
 
   @override
   String get selfUpdateRoot => 'Root';
-
-  @override
-  String get selfUpdateSecurityNoteRoot =>
-      'Todas as rotas obedecem à assinatura e à política de segurança do sistema, e nenhuma promete pular verificações. A rota Root vem de um plugin Root ativado; uma falha nunca troca de rota sozinha.';
 
   @override
   String get selfUpdateRootHint =>
@@ -31063,10 +30308,6 @@ class L10nPt extends L10n {
   String get selfUpdateAdb => 'ADB local';
 
   @override
-  String get selfUpdateSecurityNote =>
-      'Todas as rotas seguem as regras de assinatura de APK e de segurança do sistema; verificações ainda podem rodar. Root não é suportado, e rotas com falha não trocam sozinhas.';
-
-  @override
   String get selfUpdateNativeConfirm =>
       'Instala só atualizações verificadas deste app, ainda exigindo a confirmação do sistema. Autorizar o Shizuku não aprova a instalação, e o controle do celular pode continuar desligado.';
 
@@ -31075,11 +30316,6 @@ class L10nPt extends L10n {
 
   @override
   String get selfUpdateRefresh => 'Atualizar o estado da rota';
-
-  @override
-  String selfUpdateShizukuStatus(String status) {
-    return 'Shizuku: $status';
-  }
 
   @override
   String get selfUpdateReady => 'Autorizado';
@@ -31145,10 +30381,6 @@ class L10nPt extends L10n {
   String get selfUpdateEndWaiting => 'Encerrar esta espera';
 
   @override
-  String get selfUpdateEndWaitingNote =>
-      'Só encerre a espera quando o sistema terminar. Isto limpa nosso estado de espera sem cancelar a instalação do sistema nem tentar de novo automaticamente; reinstalar ainda exige confirmação.';
-
-  @override
   String get backupRecordFailed =>
       'Não foi possível salvar o registro de restauração localmente. Anote o ID da conversa acima e confira o host de destino — não importe de novo.';
 
@@ -31190,8 +30422,16 @@ class L10nPt extends L10n {
   }
 
   @override
-  String backupRestoreConfirm(String title, String workspace) {
-    return 'Restaurar “$title” em “$workspace”? Cria uma nova conversa sem sobrescrever o histórico existente.';
+  String get backupRestoreAction => 'Restore';
+
+  @override
+  String backupRestoreBody(String workspace) {
+    return 'Creates a new chat in “$workspace”. Nothing is overwritten.';
+  }
+
+  @override
+  String backupRestoreTitle(String title) {
+    return 'Restore “$title”?';
   }
 
   @override
@@ -31237,14 +30477,19 @@ class L10nPt extends L10n {
   String get backupCheck => 'Conferir';
 
   @override
+  String get backupAcknowledgeBody => 'Clearing this lets you import again, which may create a duplicate chat.';
+
+  @override
+  String get backupAcknowledgeTitle => 'Already checked on the host?';
+
+  @override
   String get backupAcknowledge => 'Conferido no destino';
 
   @override
-  String get backupAcknowledgeConfirm =>
-      'Já verificou no destino? Limpar isto permite importar de novo manualmente, o que pode criar uma conversa duplicada.';
+  String get backupOnPhone => 'Backups neste celular';
 
   @override
-  String get backupOnPhone => 'Backups neste celular';
+  String get backupEmptyTitle => 'No backups yet';
 
   @override
   String get backupEmpty =>
@@ -31254,8 +30499,10 @@ class L10nPt extends L10n {
   String get backupRestore => 'Restaurar no espaço de trabalho atual';
 
   @override
-  String get backupDeleteConfirm =>
-      'Excluir este backup local e seus registros de restauração? A conversa no seu host continua segura.';
+  String get backupDeleteBody => 'Its restore records go too. The chat on the host stays.';
+
+  @override
+  String get backupDeleteTitle => 'Delete this backup?';
 
   @override
   String get backupOnlyNew => 'Skip backed-up chats with no new messages';
@@ -31272,6 +30519,9 @@ class L10nPt extends L10n {
   @override
   String get backupOfflineHint =>
       'Choose one chat to save just the text of your questions and replies, encrypted on this device. Read it with your computer off and update it manually after reconnecting.';
+
+  @override
+  String get backupOfflineDeleteBody => 'The chat on the host stays.';
 
   @override
   String get backupOfflineDelete => 'Delete the offline copy from this device? The original chat stays on the host.';
@@ -31745,6 +30995,11 @@ class L10nPt extends L10n {
 
   @override
   String get shellNoCompletedChats => 'No completed chats';
+
+  @override
+  String shellArchiveChatConfirmation(String title) {
+    return 'Archive “$title”?';
+  }
 
   @override
   String get shellCodexArchiveConfirm =>
@@ -33170,6 +32425,12 @@ class L10nPt extends L10n {
   String get skydiveGatewayAuth => 'The service rejected the API key. Check the key and permissions.';
 
   @override
+  String get skydiveEntryHint => 'ChatGPT watches the screen live and acts';
+
+  @override
+  String get skydiveExperimental => 'Beta';
+
+  @override
   String get slimTitle => 'Modo simples';
 
   @override
@@ -33257,9 +32518,6 @@ class L10nPt extends L10n {
   String get porchCardPending => 'Ainda não foi ao correio; sai quando você estiver on-line';
 
   @override
-  String get porchCardDraftBadge => 'Rascunho';
-
-  @override
   String get porchCardDrafting => 'Ela está escolhendo o que vestir…';
 
   @override
@@ -33331,9 +32589,6 @@ class L10nPt extends L10n {
   String get porchJournal => 'Diário';
 
   @override
-  String get porchJournalEmpty => 'Os cartões-postais que você guardar ficam aqui.';
-
-  @override
   String porchPostcardCame(String fish) {
     return '$fish apareceu';
   }
@@ -33355,9 +32610,6 @@ class L10nPt extends L10n {
 
   @override
   String get porchPostcardTo => 'Para';
-
-  @override
-  String get porchPostcardFrom => 'De';
 
   @override
   String get porchPostcardGifts => 'Presentes trocados';
@@ -34083,10 +33335,6 @@ class L10nPt extends L10n {
   @override
   String get speechBackdropHint =>
       'As imagens são suavizadas e escurecidas para as legendas continuarem legíveis. Com sua companhia, ela fala junto com a voz.';
-
-  @override
-  String get speechBackdropHintChange =>
-      'Toque em Minha imagem de novo para alterar. Com sua companhia, ela fala junto com a voz.';
 
   @override
   String get speechBackdropNoCompanion => 'Configure-a primeiro na sala de companhia para trazê-la às chamadas.';
@@ -35190,9 +34438,6 @@ class L10nPt extends L10n {
   String get stateExportFailed => 'Não foi possível exportar';
 
   @override
-  String get stateSizeExtraLarge => 'Extra grande';
-
-  @override
   String get stateSubscriptionUnsupported => 'Este motor não permite entrar com assinatura';
 
   @override
@@ -36102,10 +35347,6 @@ class L10nPt extends L10n {
   }
 
   @override
-  String get tavernDeleteFromMessage =>
-      'Exclui esta mensagem até a última, incluindo alternativas e ramificações. Não dá para desfazer.';
-
-  @override
   String get tavernSwitchedBranch => 'Mudou para outra ramificação';
 
   @override
@@ -36871,12 +36112,6 @@ class L10nPt extends L10n {
 
   @override
   String get tavernLorebookConstant => 'Sempre';
-
-  @override
-  String get tavernLorebookOff => 'Desativado';
-
-  @override
-  String get tavernLorebookEmpty => 'Este cartão não tem lorebook';
 
   @override
   String get tavernImportFromFile => 'De um arquivo';
@@ -37843,6 +37078,9 @@ class L10nPt extends L10n {
   String get tavernPromptCleanup => 'Clear old prompt details';
 
   @override
+  String get tavernPromptCleanupTitle => 'Clear old request details?';
+
+  @override
   String get tavernPromptCleanupHint => 'Keep the last two successful prompts per chat and compact the database';
 
   @override
@@ -38732,9 +37970,6 @@ class L10nPt extends L10n {
   String tavernGroupCreateFailed(String reason) {
     return 'Não foi possível criar o grupo: $reason';
   }
-
-  @override
-  String get tavernGroupTag => 'Grupo';
 
   @override
   String tavernGroupMemberCount(int count) {
@@ -39841,9 +39076,6 @@ class L10nPt extends L10n {
 
   @override
   String get tavernPackCardExport => 'Exportar com pacotes';
-
-  @override
-  String get tavernPackCardExportMenuSubtitle => 'Incorporar à ficha os recursos dos pacotes escolhidos';
 
   @override
   String get tavernPackCardExportSubtitle => 'Visualize antes; exporte quando nada bloquear';
@@ -42381,19 +41613,7 @@ class L10nPt extends L10n {
   }
 
   @override
-  String get viewChartMin => 'Mín.';
-
-  @override
-  String get viewChartQ1 => 'T1';
-
-  @override
   String get viewChartMedian => 'Mediana';
-
-  @override
-  String get viewChartQ3 => 'T3';
-
-  @override
-  String get viewChartMax => 'Máx.';
 
   @override
   String viewChartOutliers(int count) {
@@ -42403,12 +41623,6 @@ class L10nPt extends L10n {
       other: '$count valores atípicos',
       one: '1 valor atípico',
     );
-    return '$_temp0';
-  }
-
-  @override
-  String viewChartSampleCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count valores', one: '1 valor');
     return '$_temp0';
   }
 
@@ -43492,6 +42706,9 @@ class L10nPt extends L10n {
 
   @override
   String get webReopenPage => 'Reopen web page';
+
+  @override
+  String get webReopenTitle => 'Reopen this page?';
 
   @override
   String get webReopenConfirm => 'Unsent text and attachments may be lost. Reopen this page?';
@@ -44755,4 +43972,10 @@ class L10nPt extends L10n {
   @override
   String get workspaceRecoveryFailed =>
       'A operação não terminou. Confira o estado e os registros do motor; esta página mostra o modo ativo.';
+
+  @override
+  String get workspaceRecoveryEnableAsk => 'Switch to the recovery index?';
+
+  @override
+  String get workspaceRecoveryDisableAsk => 'Switch back to the original index?';
 }

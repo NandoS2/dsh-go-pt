@@ -10032,7 +10032,7 @@ class L10nPt extends L10n {
 
   @override
   String get companionVoiceStyleDefault =>
-      'Speak in a gentle, slightly playful young woman\'s voice, as if chatting with a friend.';
+      'Fale com uma voz jovem, natural, suave e um pouco brincalhona, como se estivesse conversando com um amigo.';
 
   @override
   String get companionVoiceStyleHelper =>
@@ -22420,7 +22420,8 @@ class L10nPt extends L10n {
   String get phoneEngineError => 'Algo deu errado';
 
   @override
-  String get phoneEngineRuntimeCorrupt => 'O runtime incluído está danificado. Reinstale o DSH.';
+  String get phoneEngineRuntimeCorrupt =>
+      'O runtime incluído não passou na verificação SHA-256. Baixe o app novamente da página oficial de releases e instale por cima da versão atual. Não desinstale nem redefina o ambiente.';
 
   @override
   String get phoneEngineExited => 'O motor encerrou inesperadamente';
@@ -31593,7 +31594,7 @@ class L10nPt extends L10n {
 
   @override
   String get shellOfficialChannelsMessage =>
-      'Surgiram sites não oficiais e builds modificadas se passando pelo DSH Go, que podem conter malware. Baixe apenas pelos canais oficiais abaixo, nunca de fontes de terceiros.';
+      'Recomendamos os canais oficiais do DSH Go abaixo. Terceiros podem redistribuir o DSH Go nos termos da AGPL-3.0. Confira a origem, as alterações e o checksum de builds de terceiros. Desconfie de sites que se passam pelo projeto e de mudanças não declaradas.';
 
   @override
   String get shellOfficialDownloadSection => 'Canais oficiais de download';

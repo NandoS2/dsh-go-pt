@@ -387,5 +387,6 @@
   "shellSelectionSearchPrompt": "Find information about the selected text below and include the sources.",
   "shellAgentInUseHint": "The host is still using this chat. End the session before managing its history.",
   "shellAgentCurrentHint": "Switch to another chat before managing this history entry.",
-  "shellAgentLocalOnlyHint": "The host offers no archive or delete action. Hiding the chat on this device keeps it on the host."
+  "shellAgentLocalOnlyHint": "The host offers no archive or delete action. Hiding the chat on this device keeps it on the host.",
+  "shellArchiveChatConfirmation": "Archive “{title}”?"
 }

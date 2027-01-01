@@ -138,5 +138,6 @@
   "iosPhoneLinkPromptUnavailable": "The system dialog could not open. Dismiss other dialogs and try again here.",
   "iosPhoneLinkPreparationInterrupted": "Local connection setup was interrupted. Check the connection again.",
   "iosPhoneLinkCheckCopy": "Check for a copy in Documents",
-  "iosPhoneLinkCopyNotFound": "No pairingFile.plist found. Check the name and location of the copy."
+  "iosPhoneLinkCopyNotFound": "No pairingFile.plist found. Check the name and location of the copy.",
+  "iosLinuxUninstallTitle": "Uninstall the Linux environment?"
 }

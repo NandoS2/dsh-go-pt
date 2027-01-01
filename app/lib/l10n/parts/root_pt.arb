@@ -59,6 +59,5 @@
   "androidShellConnectRoot": "Conectar o canal Root",
   "androidShellRootAvailable": "Plugin Root ativado",
   "selfUpdateRoot": "Root",
-  "selfUpdateSecurityNoteRoot": "Todas as rotas obedecem à assinatura e à política de segurança do sistema, e nenhuma promete pular verificações. A rota Root vem de um plugin Root ativado; uma falha nunca troca de rota sozinha.",
   "selfUpdateRootHint": "Instala só atualizações verificadas deste app, como UID 0. Seu gerenciador de root pode pedir acesso."
 }

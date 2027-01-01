@@ -142,5 +142,7 @@
   "skydiveProbeCost": "This test starts a WebRTC session. Charges may apply.",
   "skydiveGatewayError": "Cannot read realtime service settings. Set up the service again.",
   "skydiveGatewayProtocol": "Expected a Skydive WebRTC session. Check the URL and H.264 support.",
-  "skydiveGatewayAuth": "The service rejected the API key. Check the key and permissions."
+  "skydiveGatewayAuth": "The service rejected the API key. Check the key and permissions.",
+  "skydiveEntryHint": "ChatGPT watches the screen live and acts",
+  "skydiveExperimental": "Beta"
 }

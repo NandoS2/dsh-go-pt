@@ -7,7 +7,6 @@
   "botsWorkingFolder": "Diretório de trabalho",
   "botsFolderTeamDefault": "Espaço de trabalho da equipe",
   "botsFolderRoomDefault": "Diretório próprio de cada Bot",
-  "botsFolderHint": "Pastas no host conectado.",
   "botsFolderCurrent": "Diretório atual",
   "botsFolderUnavailable": "A conexão ou a pasta mudou. Reabra para continuar.",
   "botsFolderNoChoices": "Nenhuma outra pasta no host.",
@@ -175,12 +174,8 @@
   "botsNamedWorking": "{name} está trabalhando",
   "botsNamesWorking": "{names} estão trabalhando",
   "botsMemberCount": "{count, plural, =1{1 membro} other{{count} membros}}",
-  "botsUpdateRequired": "O DS Bot precisa de atualização",
   "botsInstall": "Instalar DS Bot",
-  "botsUpdateForPhone": "Atualize para usar no seu celular",
   "botsInstallDescription": "Bots sempre ativos, cada um com memória e função próprias",
-  "botsInstallOnHost": "Instale em {host} para começar",
-  "botsRunsOnHost": "Roda em {host}",
   "botsInstalling": "Instalando",
   "botsMemory": "Memória",
   "botsEditMemory": "Editar memória",
@@ -431,7 +426,6 @@
   "botsToolWorkingWork": "Trabalhando",
   "botsToolApprovalWork": "{name} quer trabalhar",
   "botsEveryone": "Todos",
-  "botsActivelyRunning": "Em execução",
   "botsListSeparator": ",",
   "botsNameSeparator": ",",
   "botsGlyphSubagent": "Subagente",
@@ -506,5 +500,6 @@
     }
   },
   "botsPetFollowHost": "Let the host choose the pet",
-  "botsPetFollowHostHint": "Use an installed pet from this host’s ui.json. Picking a pet yourself turns this off. The current pet.id is {id}."
+  "botsPetFollowHostHint": "Use an installed pet from this host’s ui.json. Picking a pet yourself turns this off. The current pet.id is {id}.",
+  "botsFolderUse": "Use it"
 }

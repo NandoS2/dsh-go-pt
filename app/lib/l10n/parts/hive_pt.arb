@@ -108,7 +108,6 @@
   "hiveAskWantsLeave": "precisa do seu OK",
   "hiveAskAsksYou": "pergunta a você",
   "hiveAskAllow": "Permitir",
-  "hiveAskAlways": "Permitir sempre",
   "hiveAskDeny": "Negar",
   "hiveAskAllowForRoom": "Permitir {name} na sala",
   "@hiveAskAllowForRoom": {
@@ -146,7 +145,6 @@
       }
     }
   },
-  "hiveNewRoomPermissions": "Permissões",
   "hiveKeyTooltip": "Colmeia",
   "hiveKeyRoom": "Voltar para “{room}”",
   "@hiveKeyRoom": {
@@ -158,7 +156,6 @@
   },
   "hiveSend": "Enviar",
   "hiveClose": "Fechar",
-  "hiveExchanged": "{count} mensagens",
   "hiveThisDevice": "Na sua mão",
   "hiveConnected": "Conectado",
   "roomMembers": "{agents} agentes e você",
@@ -172,7 +169,6 @@
   "roomAbout": "“{task}”: {text}",
   "roomWhole": "Ler tudo · {count} caracteres",
   "roomLess": "Menos",
-  "roomWorking": "{agent}: {task}",
   "roomPaused": "Todos pararam. Diga algo e eles continuam",
   "roomAddTask": "Adicionar tarefa",
   "roomStopAll": "Parar todos",
@@ -237,7 +233,6 @@
     }
   },
   "roomSee": "Dar uma olhada",
-  "roomSideOpen": "Detalhes da sala",
   "roomSideStarted": "Iniciada {ago}",
   "@roomSideStarted": {
     "placeholders": {
@@ -280,17 +275,7 @@
   "roomSideFolder": "Pasta de trabalho",
   "roomSideCopyFolder": "Copiar pasta de trabalho",
   "roomLiveThinking": "Pensando…",
-  "roomLiveBefore": "Antes: {what}",
-  "@roomLiveBefore": {
-    "placeholders": {
-      "what": {
-        "type": "String"
-      }
-    }
-  },
   "roomMade": "Resultados",
-  "roomMadeGone": "O arquivo sumiu ou é grande demais para exibir aqui",
-  "roomMadeNoPreview": "Este tipo de arquivo não pode ser exibido aqui",
   "hiveNowTitle": "Agora",
   "roomDigestProgress": "Progresso",
   "roomDigestStuck": "Travado",
@@ -499,7 +484,6 @@
     }
   },
   "roomDeleteBody": "Isso interrompe o trabalho ativo nesta sala e exclui o histórico de discussão, o quadro de tarefas e os anexos da sala. O histórico de conversa e os arquivos do espaço de trabalho de cada agente são mantidos. Não é possível desfazer.",
-  "roomDeleteConfirm": "Excluir sala",
   "hivePairSshNode": "Parear como computador",
   "hivePairSshNodeAbout": "Pareie diretamente com o serviço de agente deste host para sincronizar entre dispositivos sem SSH",
   "hivePairSshNodeDone": "{name} pareado",
@@ -616,9 +600,7 @@
     }
   },
   "roomMadeRefresh": "Refresh file",
-  "roomMadeChanged": "The size or modification time has changed since the task finished. Review the file again.",
-  "roomMadeModified": "Modified {time}",
-  "roomMadeDetailsOnly": "This file is too large to preview. Only file details are shown.",
+  "roomMadeChanged": "Alterado · modificado em {time}",
   "roomReportReview": "Needs review",
   "roomReportMember": "Member report",
   "roomReportChanged": "Files changed",
@@ -637,5 +619,7 @@
   "hiveReportOlderOutput": "These files predate the start of this task. Check their versions.",
   "hiveReportLaterChange": "Other tasks reported changes to these files after this task finished. Check the results again.",
   "roomArchiveDone": "Archive completed tasks",
-  "roomArchiveBody": "Remove completed tasks from the board. The room keeps its history, results and files."
+  "roomArchiveBody": "Remove completed tasks from the board. The room keeps its history, results and files.",
+  "roomArchiveTitle": "Archive finished tasks?",
+  "roomArchiveConfirm": "Archive"
 }

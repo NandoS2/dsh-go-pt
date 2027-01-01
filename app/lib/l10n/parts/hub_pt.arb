@@ -47,27 +47,20 @@
   "hubSettingsRestartNow": "Reiniciar agora",
   "hubSettingsInterface": "Interface",
   "hubSettingsChat": "Conversa",
-  "hubSettingsAutoCommands": "Executar comandos automaticamente",
   "hubSettingsPhoneFiles": "Acessar arquivos do celular",
   "hubSettingsPhoneFilesHint": "A IA pode ler e gravar no armazenamento do celular",
   "hubSettingsVisualReplies": "Respostas visuais",
   "hubSettingsVisualRepliesHint": "Gráficos, comparações e opções tocáveis",
   "hubSettingsPhoneControl": "Controle do celular",
-  "hubSettingsPhoneControlHint": "Vê sua tela e toca por você",
   "hubSettingsPreferences": "Preferências pessoais",
   "hubSettingsAppearance": "Aparência",
   "hubSettingsChatTextSize": "Tamanho do texto da conversa",
   "hubSettingsCollapseSteps": "Recolher etapas ao concluir",
-  "hubSettingsCollapseStepsHint": "Agrupa raciocínio e chamadas de ferramenta em uma linha",
-  "hubSettingsWebPhoneLayout": "Layout de celular na Web",
   "hubSettingsWebPhoneLayoutHint": "Adapta o DSH Web às telas de celular",
-  "hubSettingsEngineExtensions": "Motor e extensões",
   "hubSettingsEngine": "Motor local",
   "hubSettingsProviders": "Modelos",
-  "hubSettingsEngineSettings": "Parâmetros do motor",
   "hubSettingsShareConfig": "Compartilhar configuração",
   "hubSettingsAllFeatures": "Todos os recursos",
-  "hubSettingsAbout": "Sobre",
   "hubSettingsCommunity": "Comunidade",
   "hubSettingsLicenses": "Licenças de código aberto",
   "hubSettingsAccount": "Conta DeepSeek",
@@ -169,7 +162,6 @@
       }
     }
   },
-  "hubValueNoHosts": "Nenhum",
   "hubValuePlugins": "{count, plural, =1{1 plugin} other{{count} plugins}}",
   "@hubValuePlugins": {
     "placeholders": {
@@ -244,30 +236,8 @@
     }
   },
   "stargazerBadgeHint": "Dica: Dê uma estrela ao DSH Go no GitHub e verifique na página Sobre para forjar esta medalha dourada",
-  "stargazerInviteEyebrow": "OBSERVADOR DE ESTRELAS · MEDALHA DE LEMBRANÇA",
-  "stargazerInviteTitle": "Etiqueta Pixel do Observador",
-  "stargazerInviteBody": "Dê uma estrela no GitHub para incrustar a estrela dourada e carimbar o verso",
-  "stargazerInviteAction": "Inspecionar",
-  "stargazerPlaqueEyebrow": "ETIQUETA DO OBSERVADOR",
-  "stargazerPlaqueTitle": "Toque para inspecionar em 3D",
-  "stargazerTiltHint": "Arraste 360° para inspecionar · Vire para ver o carimbo do verso",
-  "stargazerSheetTitle": "Inspecionar etiqueta",
-  "stargazerInspectFront": "Frente",
-  "stargazerInspectBack": "Verso",
-  "stargazerInspectZoom": "Macro",
-  "stargazerSheetLead": "Cada estrela no GitHub é um farol que guia este pequeno peixe-voador mais longe no mar. Verifique com acesso de leitura e escopo zero ao GitHub para gravar seu nome para sempre.",
   "stargazerSignInTitle": "Conecte o GitHub para verificar a estrela",
   "stargazerSignInLead": "Lê apenas seu perfil público e o status público de estrela (sem escopos de repositório ou escrita).",
-  "stargazerVerifySignedIn": "Verificar @{login} e forjar medalha",
-  "@stargazerVerifySignedIn": {
-    "placeholders": {
-      "login": {
-        "type": "String"
-      }
-    }
-  },
-  "stargazerConnectAndVerify": "Conectar GitHub e verificar",
-  "stargazerOpenRepo": "Dar estrela ao DSH Go no GitHub",
   "stargazerChecking": "Verificando a estrela no GitHub de @{login}…",
   "@stargazerChecking": {
     "placeholders": {
@@ -287,11 +257,6 @@
   "stargazerVerifyAgain": "Dei a estrela — verificar de novo",
   "stargazerNetworkError": "Não foi possível acessar o GitHub agora. Tente de novo em instantes.",
   "stargazerUnconfigured": "O login pelo GitHub não está configurado nesta versão.",
-  "stargazerForgedTitle": "Sua Medalha de Estrela Dourada está forjada",
-  "stargazerForgedBody": "Exibida permanentemente em Sobre e na sua Caixa de Lembranças — e alguém na Cabine da Companhia tem um agradecimento esperando por você.",
-  "stargazerEngravedAccount": "Gravada para",
-  "stargazerEngravedDate": "Estrela em",
-  "stargazerSwitchAccount": "Trocar conta do GitHub",
   "whaleIslandTitle": "Ilha da Baleia · Cabine 3D",
   "whaleIslandNumberedTitle": "Ilha da Baleia #{serialNo}",
   "@whaleIslandNumberedTitle": {
@@ -456,5 +421,6 @@
   "hubMobileWebEnterSendsHint": "For the updated built-in DSH web view. Enter inserts a new line when off. Shift+Enter still inserts a new line when on.",
   "hubHideReplyFork": "Move Fork to the More menu",
   "hubHideReplyRegenerate": "Move Regenerate to the More menu",
-  "hubSessionQuestionIndex": "Your questions"
+  "hubSessionQuestionIndex": "Your questions",
+  "hubBackupRestoreTitle": "Replace current settings with this backup?"
 }

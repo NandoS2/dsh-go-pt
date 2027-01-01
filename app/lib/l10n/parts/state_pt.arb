@@ -311,7 +311,6 @@
   "stateExportRelayUnsupported": "A exportação ainda não está disponível via Relay",
   "stateExportChatMissing": "Conversa não encontrada",
   "stateExportFailed": "Não foi possível exportar",
-  "stateSizeExtraLarge": "Extra grande",
   "stateSubscriptionUnsupported": "Este motor não permite entrar com assinatura",
   "stateSubscriptionUnreachable": "Não é possível acessar o serviço de entrada. Verifique a rede e tente de novo.",
   "stateSubscriptionSignInFailed": "Não foi possível concluir a entrada. Tente de novo.",

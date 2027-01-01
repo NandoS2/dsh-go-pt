@@ -223,5 +223,6 @@
   "mcpJsonInvalid": "Check the configuration. Use command for stdio or url for HTTP.",
   "mcpPlaywrightProfile": "Browser profile directory (optional)",
   "mcpPlaywrightProfileHint": "Leave blank to forget sign-ins on close. To keep them, use a dedicated directory on the host. Avoid your personal browser profile.",
-  "mcpPlaywrightOutput": "Output directory on the host (optional)"
+  "mcpPlaywrightOutput": "Output directory on the host (optional)",
+  "mcpJsonUnsupported": "Configuration not supported"
 }

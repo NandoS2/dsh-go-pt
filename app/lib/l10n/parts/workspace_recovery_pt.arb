@@ -13,5 +13,7 @@
   "workspaceRecoveryUnavailable": "A recuperação de índice não é suportada nesta versão. Confira o motor local ou atualize o app.",
   "workspaceRecoveryRestartIncomplete": "Modo trocado, mas o motor ainda não terminou de parar. Espere parar e inicie de novo.",
   "workspaceRecoverySaveFailed": "Não foi possível salvar o modo do índice; o motor não foi reiniciado. Confira o estado e os registros do motor.",
-  "workspaceRecoveryFailed": "A operação não terminou. Confira o estado e os registros do motor; esta página mostra o modo ativo."
+  "workspaceRecoveryFailed": "A operação não terminou. Confira o estado e os registros do motor; esta página mostra o modo ativo.",
+  "workspaceRecoveryEnableAsk": "Switch to the recovery index?",
+  "workspaceRecoveryDisableAsk": "Switch back to the original index?"
 }

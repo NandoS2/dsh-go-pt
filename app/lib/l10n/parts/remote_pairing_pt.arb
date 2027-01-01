@@ -1,6 +1,5 @@
 {
   "@@locale": "pt",
-  "remotePairEntry": "Parear um computador escaneando",
   "remotePairTitle": "Parear um computador",
   "remotePairSubtitle": "Não precisa de conta Remote; sua senha e seus tokens do DeepSeek nunca são enviados.",
   "remotePairNeedsDeepSeek": "Entre no DeepSeek primeiro",

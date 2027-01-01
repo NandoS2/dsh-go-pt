@@ -19,7 +19,6 @@
   "porchCardSection": "Cartão de visual",
   "porchCardHint": "Vizinhos veem só o que está neste cartão",
   "porchCardPending": "Ainda não foi ao correio; sai quando você estiver on-line",
-  "porchCardDraftBadge": "Rascunho",
   "porchCardDrafting": "Ela está escolhendo o que vestir…",
   "porchCardRedraft": "Tentar outro",
   "porchCardWear": "Usar este",
@@ -62,7 +61,6 @@
     }
   },
   "porchJournal": "Diário",
-  "porchJournalEmpty": "Os cartões-postais que você guardar ficam aqui.",
   "porchPostcardCame": "{fish} apareceu",
   "@porchPostcardCame": {
     "placeholders": {
@@ -102,7 +100,6 @@
     }
   },
   "porchPostcardTo": "Para",
-  "porchPostcardFrom": "De",
   "porchPostcardGifts": "Presentes trocados",
   "porchPostcardTranscript": "Ler a conversa deles · {count} linhas",
   "@porchPostcardTranscript": {

@@ -129,7 +129,6 @@
   "speechBackdropImagePick": "Escolher uma imagem",
   "speechBackdropCompanion": "Companhia",
   "speechBackdropHint": "As imagens são suavizadas e escurecidas para as legendas continuarem legíveis. Com sua companhia, ela fala junto com a voz.",
-  "speechBackdropHintChange": "Toque em Minha imagem de novo para alterar. Com sua companhia, ela fala junto com a voz.",
   "speechBackdropNoCompanion": "Configure-a primeiro na sala de companhia para trazê-la às chamadas.",
   "speechBackdropReplace": "Alterar imagem",
   "speechBackdropPickFailed": "Essa imagem não pode ser usada. Tente outra",

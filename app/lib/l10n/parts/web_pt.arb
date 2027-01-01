@@ -56,5 +56,6 @@
   "webReopenConfirm": "Unsent text and attachments may be lost. Reopen this page?",
   "webPluginBootSlow": "Web plugins haven’t made progress in a while. You can keep waiting or retry.",
   "webSidebarBrowser": "Use the built-in browser",
-  "webSidebarBrowserHint": "Open addresses entered in the chat sidebar inside the app. Account sign-in still uses the system browser."
+  "webSidebarBrowserHint": "Open addresses entered in the chat sidebar inside the app. Account sign-in still uses the system browser.",
+  "webReopenTitle": "Reopen this page?"
 }

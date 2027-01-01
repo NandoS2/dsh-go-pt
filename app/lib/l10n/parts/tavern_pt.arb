@@ -116,7 +116,6 @@
       }
     }
   },
-  "tavernDeleteFromMessage": "Exclui esta mensagem até a última, incluindo alternativas e ramificações. Não dá para desfazer.",
   "tavernSwitchedBranch": "Mudou para outra ramificação",
   "tavernUndo": "Desfazer",
   "tavernSettingsDisplay": "Exibição",
@@ -546,8 +545,6 @@
     }
   },
   "tavernLorebookConstant": "Sempre",
-  "tavernLorebookOff": "Desativado",
-  "tavernLorebookEmpty": "Este cartão não tem lorebook",
   "tavernImportFromFile": "De um arquivo",
   "tavernImportFromFileSubtitle": "Cartões, presets, lorebooks e mais, reconhecidos para você",
   "tavernImportFromLink": "De um link",
@@ -1627,7 +1624,6 @@
       }
     }
   },
-  "tavernGroupTag": "Grupo",
   "tavernGroupMemberCount": "{count} membros",
   "@tavernGroupMemberCount": {
     "placeholders": {
@@ -2283,5 +2279,6 @@
   "tavernInspectCacheShorter": "Only the start of the last turn remains",
   "tavernExcludeCacheWindow": "Reused the last turn’s cache window",
   "tavernExcludeCacheTrim": "Made room in the cache window",
-  "tavernLive2dLoadFailed": "Live2D couldn’t load. A still image is shown for now."
+  "tavernLive2dLoadFailed": "Live2D couldn’t load. A still image is shown for now.",
+  "tavernPromptCleanupTitle": "Clear old request details?"
 }

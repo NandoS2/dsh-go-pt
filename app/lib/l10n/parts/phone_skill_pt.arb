@@ -3,8 +3,6 @@
   "phoneSkillsTitle": "Skills de celular",
   "phoneSkillImport": "Importar um skill de celular",
   "phoneSkillImportHint": "Escolha um arquivo .md em UTF-8",
-  "phoneSkillImportPreview": "Prévia da importação",
-  "phoneSkillImportPreviewHint": "É isto que será salvo. Importar não executa nenhuma tarefa no celular.",
   "phoneSkillImportConfirm": "Importar skill",
   "phoneSkillImportDone": "Skill de celular importado",
   "phoneSkillImportExtension": "Escolha um arquivo .md.",
@@ -144,5 +142,6 @@
   "phoneSkillsSkipExisting": "This task used an existing skill, so there was no new draft.",
   "phoneSkillsSkipProvider": "The model and provider for this task could not be reused.",
   "phoneSkillsSkipOff": "Phone control or learning was off at the time.",
-  "phoneSkillsSkipFailed": "Drafting or saving failed. Check the engine log in Diagnostics."
+  "phoneSkillsSkipFailed": "Drafting or saving failed. Check the engine log in Diagnostics.",
+  "phoneSkillsEmptyTitle": "No skills yet"
 }

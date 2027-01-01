@@ -89,14 +89,6 @@
     }
   },
   "plugslotsPanelOffline": "Não é possível alcançar o plugin",
-  "plugslotsIssueTooMany": "Até {max}; o resto fica oculto",
-  "@plugslotsIssueTooMany": {
-    "placeholders": {
-      "max": {
-        "type": "int"
-      }
-    }
-  },
   "plugslotsIssueTrimmed": "Mais de {max} caracteres; encurtado",
   "@plugslotsIssueTrimmed": {
     "placeholders": {
@@ -105,16 +97,7 @@
       }
     }
   },
-  "plugslotsIssueNeedsApp": "Precisa do DSH Go {version} ou mais novo",
-  "@plugslotsIssueNeedsApp": {
-    "placeholders": {
-      "version": {
-        "type": "String"
-      }
-    }
-  },
   "plugslotsIssueNewerProtocol": "Precisa de um app mais novo",
-  "plugslotsIssueUnknownIcon": "Ícone desconhecido; usando o padrão",
   "plugslotsIssueUnknownEffect": "Efeito não suportado \"{name}\"",
   "@plugslotsIssueUnknownEffect": {
     "placeholders": {
@@ -134,25 +117,8 @@
     }
   },
   "plugslotsIssueThrottled": "Avisos frequentes demais; ignorados",
-  "plugslotsIssueInvoke": "A chamada falhou: {message}",
-  "@plugslotsIssueInvoke": {
-    "placeholders": {
-      "message": {
-        "type": "String"
-      }
-    }
-  },
-  "plugslotsIssueStream": "Os dados falharam: {message}",
-  "@plugslotsIssueStream": {
-    "placeholders": {
-      "message": {
-        "type": "String"
-      }
-    }
-  },
   "plugslotsIssueMissing": "Falta um campo obrigatório",
   "plugslotsIssueDuplicate": "ID duplicado; ignorado",
-  "plugslotsIssueNoPlacement": "Nenhum lugar para mostrar",
   "plugslotsWantsMessage": "{plugin} quer ler esta resposta",
   "@plugslotsWantsMessage": {
     "placeholders": {

@@ -54,7 +54,7 @@
   "phoneEngineCrashed": "Falhou",
   "phoneEngineKilled": "Parado pelo Android",
   "phoneEngineError": "Algo deu errado",
-  "phoneEngineRuntimeCorrupt": "O runtime incluído está danificado. Reinstale o DSH.",
+  "phoneEngineRuntimeCorrupt": "O runtime incluído não passou na verificação SHA-256. Baixe o app novamente da página oficial de releases e instale por cima da versão atual. Não desinstale nem redefina o ambiente.",
   "phoneEngineExited": "O motor encerrou inesperadamente",
   "phoneEngineRuntimeMissing": "O runtime ainda não está instalado",
   "phoneEngineSafeUnsupported": "Este runtime não oferece suporte ao modo seguro. Atualize o DSH.",

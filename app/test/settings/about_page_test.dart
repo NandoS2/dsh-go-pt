@@ -152,7 +152,7 @@ void main() {
   }
 
   testWidgets('project links use the localized license section and leave the star prompt alone', (tester) async {
-    const repo = 'https://github.com/ccch1mneyyy/dsh-go';
+    const repo = 'https://github.com/NandoS2/dsh-go-pt';
     for (final (locale, target) in [
       (AppLocale.zhCN, 'README.zh.md#授权与致谢'),
       (AppLocale.en, 'README.md#license-and-credits'),

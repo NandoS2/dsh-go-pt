@@ -1457,7 +1457,7 @@
   "companionHostPresetUnavailable": "The host couldn’t enable the dsh-go-companion-full preset. Check the companion plugin on the host or switch to Light mode.",
   "companionVoiceUseSystemFallback": "Use the system voice if the service fails",
   "companionVoiceUseSystemFallbackHint": "Turn this off to skip just the failed line. The next line still uses the selected voice.",
-  "companionVoiceStyleDefault": "Speak in a gentle, slightly playful young woman's voice, as if chatting with a friend.",
+  "companionVoiceStyleDefault": "Fale com uma voz jovem, natural, suave e um pouco brincalhona, como se estivesse conversando com um amigo.",
   "companionScreenNotStarted": "Screen watching hasn’t started. Try turning “Stay with me” off and on again.",
   "companionScreenLastNoModel": "No model was available last time. Check your model settings.",
   "companionScreenLastQuota": "The hourly comment limit was reached last time. Wait or adjust the limit.",

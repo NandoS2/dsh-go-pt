@@ -100,7 +100,7 @@
     },
     {
       "path": "app/test/support/bundle_widgets.dart",
-      "sha256": "f05642e65cc15318c82fa1410fc6a3a0326c98baa1a3be4db73375a8bac720fe"
+      "sha256": "976aca781894531517a36e02ab248a6e721cd9fb07de8e5426431d42324c91d5"
     },
     {
       "path": "app/test/support/companion_notes_peer.dart",

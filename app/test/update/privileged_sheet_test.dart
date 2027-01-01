@@ -143,7 +143,7 @@ void main() {
   });
 
   const file = 'dsh-go-1.2.0-arm64.apk';
-  const official = 'https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.2.0/$file';
+  const official = 'https://github.com/NandoS2/dsh-go-pt/releases/download/v1.2.0/$file';
   AppUpdateState blockedOffer({String? url, String? digest, String name = file}) => _ready().copyWith(
     task: UpdateTaskPhase.failed,
     problem: () => UpdateProblem.blocked,

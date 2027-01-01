@@ -258,7 +258,8 @@ void main() {
       await pumpPage(tester, onContinue: () => continued++);
 
       expect(find.text('认准官方下载渠道'), findsOneWidget);
-      expect(find.textContaining('盗版网站'), findsOneWidget);
+      expect(find.textContaining('建议从下方官方渠道下载'), findsOneWidget);
+      expect(find.textContaining('AGPL-3.0'), findsOneWidget);
       expect(find.text('github.com/NandoS2/dsh-go-pt'), findsOneWidget);
       expect(find.text('go.chimneys.ai'), findsOneWidget);
       expect(find.text('ccchimneyyy'), findsOneWidget);

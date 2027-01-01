@@ -41,7 +41,7 @@
   "shellWelcomeMessage": "O agente DeepSeek,\nno seu bolso",
   "shellGetStarted": "Começar",
   "shellOfficialChannelsTitle": "Baixe apenas pelos canais oficiais",
-  "shellOfficialChannelsMessage": "Surgiram sites não oficiais e builds modificadas se passando pelo DSH Go, que podem conter malware. Baixe apenas pelos canais oficiais abaixo, nunca de fontes de terceiros.",
+  "shellOfficialChannelsMessage": "Recomendamos os canais oficiais do DSH Go abaixo. Terceiros podem redistribuir o DSH Go nos termos da AGPL-3.0. Confira a origem, as alterações e o checksum de builds de terceiros. Desconfie de sites que se passam pelo projeto e de mudanças não declaradas.",
   "shellOfficialDownloadSection": "Canais oficiais de download",
   "shellOfficialGithubRepo": "Repositório no GitHub",
   "shellOfficialWebsite": "Site oficial",

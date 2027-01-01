@@ -15,9 +15,14 @@ HttpOverrides? _http;
 void _freshBinding() {
   final binding = TestWidgetsFlutterBinding.ensureInitialized();
   // A file that runs first in a shard gets here before any override
-  // exists, so there is nothing to wrap yet.
+  // exists, so there is nothing to wrap yet. A test earlier in a bundle may
+  // have left `global` null: reinstall the wrapper cached from the first file.
   final current = HttpOverrides.current;
-  if (current != null) HttpOverrides.global = _http ??= _WidgetTestHttp(current);
+  if (current != null) {
+    HttpOverrides.global = _http ??= _WidgetTestHttp(current);
+  } else if (_http != null) {
+    HttpOverrides.global = _http;
+  }
   binding.platformDispatcher.clearAllTestValues();
   for (final view in binding.platformDispatcher.views) {
     view.reset();

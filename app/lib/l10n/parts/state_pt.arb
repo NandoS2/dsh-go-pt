@@ -311,7 +311,6 @@
   "stateExportRelayUnsupported": "A exportação ainda não está disponível via Relay",
   "stateExportChatMissing": "Conversa não encontrada",
   "stateExportFailed": "Não foi possível exportar",
-  "stateSizeExtraLarge": "Extra grande",
   "stateSubscriptionUnsupported": "Este motor não permite entrar com assinatura",
   "stateSubscriptionUnreachable": "Não é possível acessar o serviço de entrada. Verifique a rede e tente de novo.",
   "stateSubscriptionSignInFailed": "Não foi possível concluir a entrada. Tente de novo.",
@@ -390,5 +389,60 @@
   "statePasteEmpty": "Não há texto na área de transferência para colar",
   "statePasteDenied": "A colagem não foi permitida. Toque em Colar de novo.",
   "statePasteBusy": "O prompt de colagem ainda está fechando. Conclua ou cancele e tente de novo.",
-  "statePasteFailed": "Não foi possível ler a área de transferência. Tente de novo ou digite."
+  "statePasteFailed": "Não foi possível ler a área de transferência. Tente de novo ou digite.",
+  "stateChatSubagentOwned": "A subagent manages this session. Use the parent session instead.",
+  "stateChatSubagentModelUnavailable": "This subagent can’t switch models right now",
+  "stateChatSubagentModelUnconfirmed": "The model may have changed. Reopen the child chat to check.",
+  "stateChatSyncReceiving": "Receiving chat · {received}/{total} chunks",
+  "@stateChatSyncReceiving": {
+    "placeholders": {
+      "received": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "stateChatSyncPreparing": "Preparing chat",
+  "stateChatSyncCancelled": "Sync cancelled. Sync again to download the chat from the start.",
+  "stateChatSyncRetrying": "Retrying chat sync · attempt {attempt}",
+  "@stateChatSyncRetrying": {
+    "placeholders": {
+      "attempt": {
+        "type": "int"
+      }
+    }
+  },
+  "stateChatSyncSlow": "Slow connection. Waiting for the next chunk.",
+  "stateChatSendUnconfirmed": "The request timed out. The host may have received the message. Check the chat before retrying.",
+  "stateSubscriptionAccessPolicy": "This workspace does not allow this sign-in. Ask an administrator to check the ChatGPT policy for external apps.",
+  "stateFileOutsideWorkspace": "This file is outside the conversation’s workspace.",
+  "stateFileAccessDenied": "The host denied access to this file.",
+  "stateAttachmentWriteFailed": "The engine couldn’t save the attachment. Check free space and write permissions on the host.",
+  "stateAttachmentCodecUnavailable": "The engine’s image codec is unavailable.",
+  "stateForumRefused": "The forum refused the connection. Try again later or switch networks.",
+  "stateForumTimedOut": "The forum timed out. Try again later or switch networks.",
+  "stateForumTlsFailed": "Couldn’t establish a secure connection to the forum.",
+  "stateCredentialWriteRejected": "The engine couldn’t save the credential. Check the credentials file and its write permissions.",
+  "stateMissingProviderCredential": "Missing API key (MISSING_CREDENTIAL)",
+  "stateProviderLanUnreachable": "Can’t reach the local network service. Check the Base URL, the address the service listens on, and LAN access and VPN settings on the device running the engine.",
+  "stateProviderWriteRejected": "The host rejected the provider settings. Check model and protocol compatibility and write permissions for the host’s config directory.",
+  "stateProviderKeyServiceAccount": "Enter an API key. Configure service account JSON on the host.",
+  "statePluginStopProfile": "Disable the plugin in its details, restart the engine on this host, then try again.",
+  "statePluginPackageMismatch": "Incompatible plugin dependencies",
+  "statePluginPackageEngine": "The host’s Node.js or pnpm version does not meet the requirements. Check the required versions in Details or choose a compatible plugin version.",
+  "statePluginPackagePlatform": "This package does not support the host’s operating system or processor architecture. Choose a compatible version or another host.",
+  "statePluginPackagePeers": "The host is missing a peer dependency or has an incompatible version. Check Details for the packages and versions required.",
+  "stateChatCorrupt": "This conversation’s history is damaged. Keep the original, export diagnostics, and use a new chat for now.",
+  "stateChatSyncEta": "About {time} left",
+  "@stateChatSyncEta": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "stateChatSyncRestartHint": "Retrying will start the download over.",
+  "stateChatSyncRecent": "Load recent messages first"
 }

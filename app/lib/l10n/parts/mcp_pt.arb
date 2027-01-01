@@ -215,5 +215,14 @@
   "mcpAdvancedHint": "Como as ferramentas carregam, tempos limite e reconexão",
   "mcpAdvancedUnavailable": "Estes não podem ser alterados agora: o servidor não está em execução ou este host ainda não oferece suporte.",
   "mcpAdvancedReadOnly": "Neste host, estes só podem ser visualizados, não alterados pelo app.",
-  "mcpReconnectOrder": "A primeira espera não pode ser maior que a espera mais longa"
+  "mcpReconnectOrder": "A primeira espera não pode ser maior que a espera mais longa",
+  "mcpPlaywrightTemplate": "Fill in the Playwright MCP command",
+  "mcpPlaywrightHint": "Requires Playwright MCP and a browser on the host. Runs headless and forgets sign-ins when the browser closes.",
+  "mcpJsonImport": "Import from JSON",
+  "mcpJsonHint": "Paste mcpServers or a single server configuration. Check commands and secrets before saving.",
+  "mcpJsonInvalid": "Check the configuration. Use command for stdio or url for HTTP.",
+  "mcpPlaywrightProfile": "Browser profile directory (optional)",
+  "mcpPlaywrightProfileHint": "Leave blank to forget sign-ins on close. To keep them, use a dedicated directory on the host. Avoid your personal browser profile.",
+  "mcpPlaywrightOutput": "Output directory on the host (optional)",
+  "mcpJsonUnsupported": "Configuration not supported"
 }

@@ -28,5 +28,11 @@
       }
     }
   },
-  "agentCustomEntryHint": "Adicione qualquer agente de linha de comando que fale ACP"
+  "agentCustomEntryHint": "Adicione qualquer agente de linha de comando que fale ACP",
+  "agentCustomHostMcp": "Use host MCP servers",
+  "agentCustomHostMcpHint": "The host can provide tools for collaboration. Turn this off for commands that only support ACP.",
+  "agentCustomHostMcpOff": "Host MCP servers disabled",
+  "agentCustomAvatarPick": "Choose avatar (this device only)",
+  "agentCustomAvatarReset": "Restore default avatar",
+  "agentCustomAvatarFailed": "Couldn’t update the avatar. Try again."
 }

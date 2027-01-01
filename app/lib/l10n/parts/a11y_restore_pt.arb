@@ -4,16 +4,31 @@
   "searchKwA11yRestore": "acessibilidade,restaurar,reconectar,recuperação automática,permissão,ADB,Shizuku,Sui,root",
   "a11yRestoreNeedsGrant": "Autorização necessária",
   "a11yRestoreNotice": "Uma vez autorizado, a acessibilidade será reativada se for desligada nas configurações do sistema. Para parar o controle do celular, desligue no DSH Go.",
-  "a11yRestoreForceStop": "Depois de uma parada forçada, reabra o DSH Go para restaurar o serviço.",
   "a11yRestoreGrant": "Autorizar e ativar",
   "a11yRestoreGrantShizuku": "Conceder com Shizuku",
   "a11yRestoreGrantShizukuPermission": "Autorize o Shizuku e depois conceda",
   "a11yRestoreGrantAdb": "Conceder com ADB direto",
-  "a11yRestoreRootNote": "Usa a conexão root autorizada para conceder apenas esta permissão.",
   "a11yRestoreSetup": "Configure o Shizuku ou a depuração sem fio",
   "a11yRestoreWaiting": "Permita o pedido no Shizuku",
   "a11yRestoreWaitingSui": "Permita o pedido no Sui",
   "a11yRestoreComputer": "Ou conecte a um computador e rode uma vez:",
   "a11yRestoreCopy": "Copiar comando",
-  "a11yRestoreCopied": "Comando copiado"
+  "a11yRestoreCopied": "Comando copiado",
+  "a11yRestoreIndependentSetup": "Set up Shizuku or pair self-ADB here. You can leave Android Shell off. Then go back to Restore accessibility automatically and tap to authorize.",
+  "a11yRestorePause": "Disable DSH accessibility and pause restoration",
+  "a11yRestorePaused": "Automatic restoration paused",
+  "a11yRestoreResume": "Restore DSH accessibility",
+  "a11yRestorePauseHint": "Tasks that use this service will stop. Other accessibility services stay on. Come back here to restore it manually.",
+  "a11yRestoreProfile": "Current Android user ID is {userId}. Permission applies only to this user. If DSH Phone Control is missing from the list, check whether this profile allows accessibility services.",
+  "@a11yRestoreProfile": {
+    "placeholders": {
+      "userId": {
+        "type": "int"
+      }
+    }
+  },
+  "a11yRestoreUnlisted": "Automatic restoration has permission. Android hasn’t enabled the DSH accessibility service yet.",
+  "a11yRestoreManualResume": "Automatic restoration lost permission. After resuming, turn on the DSH accessibility service in system settings.",
+  "a11yRestorePauseTitle": "Turn off DSH accessibility?",
+  "a11yRestorePauseAction": "Turn off"
 }

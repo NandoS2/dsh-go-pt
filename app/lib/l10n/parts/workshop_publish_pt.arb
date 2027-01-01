@@ -142,5 +142,7 @@
   "workshopPublishLetGoConfirm": "Liberar",
   "workshopPublishLetGoDone": "O registro deste telefone foi liberado",
   "workshopPublishLetGoStale": "O registro acabou de mudar. Toque novamente para confirmar de novo.",
-  "workshopPublishLetGoUnsupported": "Esta versão não pode liberar o registro aqui."
+  "workshopPublishLetGoUnsupported": "Esta versão não pode liberar o registro aqui.",
+  "workshopPublishLocalStart": "Started on this device",
+  "workshopPublishCapacityUnknown": "The Workshop server is at capacity. Keep this record until a maintainer frees up space, then check the result here to resume the same submission without duplicating it."
 }

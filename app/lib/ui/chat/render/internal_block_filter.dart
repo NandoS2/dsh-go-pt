@@ -46,6 +46,10 @@ final _fenceLine = RegExp(r'^[ \t]{0,3}(`{3,}|~{3,})');
 String stripInternalBlocks(String text) {
   if (!text.contains('<')) return text;
   final src = text.replaceAll(_zeroWidth, '');
+  // Nothing to strip: hand the text back verbatim. Trimming or collapsing
+  // blank lines here would eat whitespace at the edge of streaming chunks,
+  // which the preparation caches and re-applies piece by piece.
+  var removed = false;
   final fences = _fenceRanges(src);
   final out = StringBuffer();
   var i = 0;
@@ -77,6 +81,7 @@ String stripInternalBlocks(String text) {
     }
     out.write(src.substring(i, at));
     final close = _closers[tag]!.firstMatch(src.substring(at));
+    removed = true;
     if (close != null) {
       // A complete block: drop it and keep what follows.
       i = at + close.end;
@@ -87,6 +92,7 @@ String stripInternalBlocks(String text) {
     }
     out.write('\n');
   }
+  if (!removed) return src;
   final cleaned = out.toString().replaceAll(_blankRuns, '\n\n');
   return cleaned.trim();
 }

@@ -4,18 +4,9 @@
   "selfUpdateSystem": "Instalação normal (padrão)",
   "selfUpdateShizuku": "Shizuku",
   "selfUpdateAdb": "ADB local",
-  "selfUpdateSecurityNote": "Todas as rotas seguem as regras de assinatura de APK e de segurança do sistema; verificações ainda podem rodar. Root não é suportado, e rotas com falha não trocam sozinhas.",
   "selfUpdateNativeConfirm": "Instala só atualizações verificadas deste app, ainda exigindo a confirmação do sistema. Autorizar o Shizuku não aprova a instalação, e o controle do celular pode continuar desligado.",
   "selfUpdateAuthorize": "Pedir autorização do Shizuku para atualizações",
   "selfUpdateRefresh": "Atualizar o estado da rota",
-  "selfUpdateShizukuStatus": "Shizuku: {status}",
-  "@selfUpdateShizukuStatus": {
-    "placeholders": {
-      "status": {
-        "type": "String"
-      }
-    }
-  },
   "selfUpdateReady": "Autorizado",
   "selfUpdatePermissionRequired": "Instale, inicie e autorize o Shizuku primeiro",
   "selfUpdateUnsupportedIdentity": "Aceita só o shell UID 2000; root e outras identidades não são suportados",
@@ -50,6 +41,5 @@
       }
     }
   },
-  "selfUpdateEndWaiting": "Encerrar esta espera",
-  "selfUpdateEndWaitingNote": "Só encerre a espera quando o sistema terminar. Isto limpa nosso estado de espera sem cancelar a instalação do sistema nem tentar de novo automaticamente; reinstalar ainda exige confirmação."
+  "selfUpdateEndWaiting": "Encerrar esta espera"
 }

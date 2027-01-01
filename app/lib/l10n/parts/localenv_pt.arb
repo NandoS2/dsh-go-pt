@@ -39,5 +39,6 @@
   "marketInstallRefused": "Este motor não consegue instalar plugins do mercado",
   "localEnvChooseUseTitle": "Como você vai usar o dsh-Go?",
   "localEnvTavernTitle": "Conversar com personagens",
-  "localEnvTavernDetail": "Traga também as conversas do DeepSeek para cá · nada para instalar"
+  "localEnvTavernDetail": "Traga também as conversas do DeepSeek para cá · nada para instalar",
+  "engineLifecycleRetry": "Foreground and background state are out of sync. Local tasks may still be paused or running. Retrying…"
 }

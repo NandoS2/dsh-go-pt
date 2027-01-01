@@ -86,5 +86,18 @@
   "updateDownloadingPercent": "Baixando {percent}%",
   "updateDesktopInstallRestart": "Instalar e reiniciar",
   "updateDesktopInstallingNote": "Abrindo o instalador. O app fechará e reabrirá automaticamente após a atualização.",
-  "updateDesktopOpenInstaller": "Abrir instalador manualmente"
+  "updateDesktopOpenInstaller": "Abrir instalador manualmente",
+  "updateSourceTitle": "Update download source",
+  "updateSourceAutomatic": "Automatic",
+  "updateSourceOfficial": "Official sources only",
+  "updateSourceCustom": "Custom GitHub proxy",
+  "updateSourceAddress": "Proxy address",
+  "updateSourceInvalid": "Enter an HTTPS address without credentials, a query, a fragment or a target URL.",
+  "updateSourceHint": "Downloads try your proxy first, then official sources. Official release information takes precedence.",
+  "searchKwUpdateSource": "GitHub proxy,download source,mirror,update source",
+  "updateSignatureUnavailable": "Could not verify the app signature",
+  "updateSignatureUnavailableMessage": "Android did not provide complete signing information, so installation stopped. Check the source on the releases page. Keep your current app and its local data.",
+  "updatePackageUnreadableMessage": "The file matches the published SHA-256, but Android could not read the package details. Check the release source. Include your device model, Android version and the error code below when reporting this issue.",
+  "updateCopyDownloadLink": "Copy installer link",
+  "updateCopyApkDetails": "Copy APK details"
 }

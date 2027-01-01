@@ -19,7 +19,6 @@
   "porchCardSection": "Cartão de visual",
   "porchCardHint": "Vizinhos veem só o que está neste cartão",
   "porchCardPending": "Ainda não foi ao correio; sai quando você estiver on-line",
-  "porchCardDraftBadge": "Rascunho",
   "porchCardDrafting": "Ela está escolhendo o que vestir…",
   "porchCardRedraft": "Tentar outro",
   "porchCardWear": "Usar este",
@@ -62,7 +61,6 @@
     }
   },
   "porchJournal": "Diário",
-  "porchJournalEmpty": "Os cartões-postais que você guardar ficam aqui.",
   "porchPostcardCame": "{fish} apareceu",
   "@porchPostcardCame": {
     "placeholders": {
@@ -102,7 +100,6 @@
     }
   },
   "porchPostcardTo": "Para",
-  "porchPostcardFrom": "De",
   "porchPostcardGifts": "Presentes trocados",
   "porchPostcardTranscript": "Ler a conversa deles · {count} linhas",
   "@porchPostcardTranscript": {
@@ -307,5 +304,6 @@
   "porchHostCapNote": "Convidados acima do limite ainda aparecem; a companheira deles conclui a visita do lado deles, na cota deles.",
   "porchShareMemories": "Ela pode falar dos dias de vocês",
   "porchShareMemoriesHint": "Ela compartilha um momento recente, sem detalhes privados",
-  "porchMailPaused": "O serviço de caixa de correio está pausado. O emparelhamento e as visitas estão indisponíveis. Os cartões continuam funcionando."
+  "porchMailPaused": "O serviço de caixa de correio está pausado. O emparelhamento e as visitas estão indisponíveis. Os cartões continuam funcionando.",
+  "porchFailModelRequest": "The model request failed. Try again or choose a different model."
 }

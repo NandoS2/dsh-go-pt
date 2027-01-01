@@ -98,5 +98,7 @@
       }
     }
   },
-  "workshopReportUnknownAgain": "Entendi, escrever de novo"
+  "workshopReportUnknownAgain": "Entendi, escrever de novo",
+  "workshopMineHideWithdrawn": "Hide withdrawn submissions on this device",
+  "workshopMineAllHidden": "All loaded submissions are hidden. Turn this off to show them again."
 }

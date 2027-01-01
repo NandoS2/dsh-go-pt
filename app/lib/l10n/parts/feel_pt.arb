@@ -13,5 +13,13 @@
   "feelLaunchSoundHint": "Um som curto junto com a tela de abertura quando o app abre",
   "searchKwFeelHaptics": "vibração,vibrar,retorno tátil,toque,feedback",
   "searchKwFeelSounds": "som,sons,efeitos sonoros,toque,áudio,silencioso,volume,volume de mídia,toque do celular",
-  "searchKwFeelLaunchSound": "som de abertura,som de início,splash,tela de abertura"
+  "searchKwFeelLaunchSound": "som de abertura,som de início,splash,tela de abertura",
+  "feelTouchStrength": "Tap strength",
+  "feelTouchStrengthHint": "Tap the selected level again to try it. The effect varies by device.",
+  "feelTouchLight": "Light",
+  "feelTouchStandard": "Standard",
+  "feelTouchStrong": "Strong",
+  "feelLaunchHaptics": "Launch haptics",
+  "feelLaunchHapticsHint": "Vibrate during the default launch animation. Launch sound is separate.",
+  "searchKwFeelLaunchHaptics": "launch,startup,splash screen,vibration,haptics"
 }

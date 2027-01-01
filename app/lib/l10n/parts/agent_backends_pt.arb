@@ -7,7 +7,6 @@
   "agentBackendReady": "Pronto",
   "agentBackendNeedsLogin": "Precisa entrar",
   "agentBackendNotInstalled": "Não instalado",
-  "agentBackendInstallComponent": "Toque para instalar",
   "agentBackendInstalling": "Instalando…",
   "agentBackendInstallFailed": "Falha na instalação: {detail}",
   "@agentBackendInstallFailed": {
@@ -188,14 +187,6 @@
   "agentEndpointModels": "Modelos",
   "agentEndpointModelsHint": "Nomes de modelos da documentação do provedor; separe vários por vírgulas",
   "agentEndpointModelsMissing": "Informe ao menos um nome de modelo",
-  "agentEndpointSaved": "{name} salvo",
-  "@agentEndpointSaved": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
   "modelChannelsTitle": "Canais de modelo",
   "modelChannelsSubtitle": "Digite a chave uma vez; todo agente que puder usá-la compartilha",
   "modelChannelsOf": "Canais de modelo de {name}",
@@ -206,16 +197,12 @@
       }
     }
   },
-  "modelChannelsOneHint": "Novas conversas rodam na conta, ou em um canal abaixo",
   "modelChannelsManyHint": "Vários canais ao mesmo tempo; escolha o modelo na conversa",
   "modelChannelsKeys": "Canais de API",
   "modelChannelsAdd": "Adicionar um canal",
   "modelChannelsAddHint": "A chave de um provedor, ou seu próprio endpoint e chave",
   "modelChannelsUnused": "Nenhum agente usa ainda",
   "modelChannelsAccounts": "No que cada agente roda",
-  "modelChannelsAccountsNote": "Os logins de conta pertencem a cada agente e não podem ser compartilhados; toque para entrar ou trocar.",
-  "modelChannelsAccount": "Login de conta",
-  "modelChannelsAll": "Gerenciar todos os canais",
   "modelChannelsDshHint": "Canais e assinaturas do próprio DSH",
   "modelChannelsRunsOn": "Roda em {name}",
   "@modelChannelsRunsOn": {
@@ -235,8 +222,6 @@
   },
   "modelChannelsLoadFailed": "Não foi possível ler os canais de modelo",
   "modelChannelsUnsupported": "Este host ainda não suporta canais de modelo; atualize-o primeiro",
-  "modelChannelAddresses": "Endereços",
-  "modelChannelOfficial": "endereço oficial",
   "modelChannelGeminiUrlHint": "Deixe vazio para o endereço do próprio Google",
   "modelChannelKeyKeep": "Deixe vazio para manter a chave atual ({tail}); uma nova chega a todo agente que a usa",
   "@modelChannelKeyKeep": {
@@ -246,7 +231,6 @@
       }
     }
   },
-  "modelChannelUsers": "Quem usa",
   "modelChannelNoUsers": "Do jeito que está, nenhum agente pode usar este canal ainda",
   "modelChannelSwitches": "Ativado, as novas conversas dele rodam neste canal",
   "modelChannelDshNote": "O DSH guarda as próprias chaves: para ativar isto, digite a chave acima de novo primeiro",
@@ -256,15 +240,6 @@
     "placeholders": {
       "names": {
         "type": "String"
-      }
-    }
-  },
-  "modelChannelModelsWait": "Listados automaticamente assim que o endereço e a chave forem informados",
-  "modelChannelModelsFound": "{count} modelos encontrados. Toque em Escolher para selecionar os que usar",
-  "@modelChannelModelsFound": {
-    "placeholders": {
-      "count": {
-        "type": "int"
       }
     }
   },
@@ -286,7 +261,6 @@
       }
     }
   },
-  "modelChannelModelsPick": "Escolha os modelos a usar",
   "modelChannelRemove": "Apagar canal",
   "modelChannelRemoveBody": "Ele é retirado de todo agente que o usa; eles voltam para o login de conta.",
   "agentSettingsChannels": "Canais de modelo",
@@ -380,5 +354,16 @@
   "agentStartupNote": "Salvo por host. Trocar de conversa ou abrir o histórico não sobrescreve isto.",
   "agentStartupLastUsed": "Seguir o último usado",
   "agentStartupLastUsedSubtitle": "Reabre o último motor que você usou",
-  "agentStartupUnavailable": "Não detectado no momento"
+  "agentStartupUnavailable": "Não detectado no momento",
+  "agentWake": "Wake session",
+  "agentOpenCwdMissing": "The working directory on the host is missing or inaccessible. Restore access and try again.",
+  "agentRemoveNpm": "Uninstall {name} npm components",
+  "@agentRemoveNpm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentRemoveNpmConfirm": "Uninstall only global npm packages that DSH Go installed on this host. Other apps and devices will also lose access to those commands. Independently installed components, sign-ins and chat history will stay."
 }

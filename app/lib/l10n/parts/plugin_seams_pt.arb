@@ -5,5 +5,8 @@
   "seamsOverlayNote": "Fica sobre o chat e sai quando a memória aperta",
   "seamsSidebarPage": "Entrada na barra lateral",
   "seamsSettingsPage": "Página de configurações do plugin",
-  "seamsDetailPage": "Extensão de detalhes do plugin"
+  "seamsDetailPage": "Extensão de detalhes do plugin",
+  "seamsChatPages": "Show web plugin in conversations",
+  "seamsChatPagesNote": "Hide its web entries in chats and conversation details. The plugin stays available elsewhere.",
+  "seamsOpenPluginPages": "View plugin pages"
 }

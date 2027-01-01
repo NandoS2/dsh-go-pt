@@ -150,7 +150,6 @@
   "tavernPackStateInvalid": "O valor atual não atende à definição composta",
   "tavernPackStateMissing": "Esta conversa não tem esse valor",
   "tavernPackCardExport": "Exportar com pacotes",
-  "tavernPackCardExportMenuSubtitle": "Incorporar à ficha os recursos dos pacotes escolhidos",
   "tavernPackCardExportSubtitle": "Visualize antes; exporte quando nada bloquear",
   "tavernPackExportFormat": "Formato",
   "tavernPackExportCopyMedia": "Incluir as imagens da ficha",

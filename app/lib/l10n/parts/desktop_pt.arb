@@ -248,5 +248,10 @@
   "desktopSshHiveUnverified": "Impressão digital não verificada",
   "desktopPairScopeLanOnly": "QR só para LAN · Ative Relay auto-hospedado ou DSH Remote à direita para acesso remoto",
   "desktopPairScopeRelay": "Inclui relay auto-hospedado · Pronto para entre redes",
-  "desktopPairScopeLanWithRemote": "QR de LAN · Entre redes ativo via DSH Remote"
+  "desktopPairScopeLanWithRemote": "QR de LAN · Entre redes ativo via DSH Remote",
+  "desktopDshNotFound": "The dsh command was not found. Run dsh --version in a terminal on the target computer. Check that dsh is installed and on PATH, then try again.",
+  "desktopDshStartCancelled": "DSH startup was cancelled. You can start it again.",
+  "desktopDshNotResponding": "DSH is running but did not respond. Try again later or check the DSH logs on the target computer.",
+  "desktopDshNpmMissing": "npm was not found on this computer. Install Node.js with npm, restart DSH Go on this computer, then try again.",
+  "desktopNextIntro": "Enable browser access in DSH NEXT settings, copy the local login link, then use the paste button below to fill in the address and token. LAN access can stay off."
 }

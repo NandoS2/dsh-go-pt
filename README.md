@@ -118,12 +118,21 @@
 
 ## Instalação
 
-- **Android (8.0+):** baixe o APK `arm64` em [GitHub Releases](https://github.com/ccch1mneyyy/dsh-go/releases/latest) ou em [go.chimneys.ai](https://go.chimneys.ai/download) (com atualização dentro do app).
+- **Android (8.0+):** baixe o APK `arm64` em [GitHub Releases](https://github.com/ccch1mneyyy/dsh-go/releases/latest) ou em [go.chimneys.ai](https://go.chimneys.ai/download) (com atualização dentro do app). O APK exige Android com suporte a `arm64-v8a`. Aparelhos com sistema apenas `armeabi-v7a` (32 bits) não conseguem instalá-lo.
+  - Se o instalador informar `PackageInfo is null`, verifique se é Android 8.0 ou superior e se tem suporte a `arm64-v8a`. Compare o tamanho do arquivo com o APK do release e baixe de novo se estiver incompleto. Se ainda falhar, relate o modelo do aparelho, a versão do sistema, o nome do APK e uma captura do erro. Mantenha a instalação anterior para preservar os dados locais.
 - **iOS (15.0+):** baixe `*-ios-unsigned.ipa` nos Releases e assine você mesmo, ou compile a partir do código conforme [app/ios/README.md](app/ios/README.md).
 - **HarmonyOS (7.0 / API 26+):** baixe `*-ohos-unsigned.hap` nos Releases e instale manualmente ([guia do primeiro aparelho](docs/design/harmonyos/first-device.md) · [app/ohos/README.md](app/ohos/README.md)).
 - **Windows (x64):** baixe `dsh-go-windows-x64-*.zip`, descompacte e execute (inclui Node 22 e o runtime do VC++; leia o QR code do celular para parear na LAN).
 - **macOS (13+):** baixe `dsh-go-macos-arm64-*.dmg` (Apple silicon) ou `dsh-go-macos-x64-*.dmg` (Intel) e arraste o DSH Go para Aplicativos. A compilação não é notarizada pela Apple: se o primeiro lançamento for bloqueado, escolha **Abrir mesmo assim** em Ajustes do Sistema › Privacidade e Segurança. Inclui Node 22 e npm; atualiza a si mesmo dentro do app.
 - **Linux (x64):** baixe `dsh-go-linux-x64-*.AppImage` (pacote único executável; `chmod +x` ou permita a execução e lance direto — inclui Node 22 e as bibliotecas de bandeja/segredo, sem exigir `libfuse2`) ou descompacte `dsh-go-linux-x64-*.tar.gz` e execute `./dsh_go` (opcional: `./install-linux.sh` para lançador e ícone no menu de aplicativos).
+- **NixOS / Nix (Linux x86_64)** — com flakes habilitados, rode `nix run .#dsh-go` na raiz do repositório, ou instale o lançador e a entrada de desktop com `nix profile add .#dsh-go`. O flake empacota o [release Linux 2.3.0](https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.3.0). Edições locais não fazem parte desse binário.
+
+  Para experimentar outro AppImage (inclusive um que você gerou com `tooling/build-desktop-linux.sh --format appimage --out dist`), veja o [guia de AppImage no NixOS](https://wiki.nixos.org/wiki/AppImage). Troque o caminho de exemplo pelo caminho real do seu arquivo.
+
+  ```sh
+  nix-shell -p appimage-run
+  appimage-run ./dist/dsh-go-linux-x64-VERSION.AppImage
+  ```
 
 No primeiro lançamento você pode escolher **Este celular**, **Host remoto** ou **Somente Taverna** — as opções somente remoto e somente Taverna dispensam o runtime local.
 
@@ -139,6 +148,17 @@ bash tooling/setup-toolchain.sh && source tooling/env.sh
 bash runtime/build-runtime.sh arm64-v8a
 bash tooling/build-apk.sh -f arm64 --no-companion
 ```
+
+Para Android x86_64, compile um APK somente remoto, sem o runtime local. As duas chaves de compatibilidade abaixo são opcionais.
+
+```bash
+bash tooling/build-apk.sh --debug -f x64 --remote-only --no-companion -- \
+  --dart-define=DSH_WIDE_LANDSCAPE=true --dart-define=DSH_X64_SKIA=true
+```
+
+`DSH_WIDE_LANDSCAPE` usa os pontos de quebra de largura habituais mesmo abaixo de 480 pixels lógicos de altura. `DSH_X64_SKIA` usa Skia em x64 para aparelhos com artefatos de renderização Vulkan. O motor Flutter atual avisa que desativar o Impeller está obsoleto. Teste de novo no aparelho alvo depois de atualizar o Flutter. Para um APK com motor local, rode primeiro `bash runtime/build-runtime.sh x86_64` e omita `--remote-only`.
+
+Para chat remoto, rode `bash tooling/build-apk.sh --debug --remote-chat --no-companion` para compilar o **DSH Go Chat**. Ele instala separadamente e deixa de fora o motor local, o controle do aparelho, as sobreposições, o acesso a notificações e a instalação de APK dentro do app. Conexões remotas, notificações de chat, câmera e entrada de voz continuam disponíveis. Veja as [notas de build](docs/release.md) para atualizações e permissões.
 
 - **iOS** (macOS + Xcode): execute `tooling/ios/prepare-engine.sh` e compile em `app/` ([app/ios/README.md](app/ios/README.md)).
 - **HarmonyOS**: veja [app/ohos/README.md](app/ohos/README.md) e o [guia do primeiro aparelho](docs/design/harmonyos/first-device.md).

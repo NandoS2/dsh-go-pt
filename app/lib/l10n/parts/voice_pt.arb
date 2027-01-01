@@ -86,5 +86,21 @@
   "voiceCloudSection": "Serviço de reconhecimento em nuvem",
   "voiceCloudFooter": "As gravações são enviadas a este serviço. A chave fica neste celular.",
   "voiceCloudBaseHelper": "Até /v1; o app chama …/audio/transcriptions",
-  "voiceCloudModelHelper": "Por exemplo whisper-1 ou FunAudioLLM/SenseVoiceSmall"
+  "voiceCloudModelHelper": "Por exemplo whisper-1 ou FunAudioLLM/SenseVoiceSmall",
+  "voiceHoldEmptyField": "Hold the empty message field to talk",
+  "voiceHoldEmptyFieldHint": "Turn this off to paste with a long press. You can still hold the microphone to talk.",
+  "voiceSlideCancel": "Slide up to cancel",
+  "voiceSendOnRelease": "Send dictated text on release",
+  "voiceSendOnReleaseHint": "Hold to talk in an empty draft. Release to send the transcription or slide up to cancel.",
+  "voiceErrorRecognizerUnresponsive": "System speech recognition didn’t respond. Try again or switch recognition methods.",
+  "voiceMicCheck": "Microphone check",
+  "voiceMicCheckHint": "Speak for 2 seconds. This checks the signal on this device without transcribing, saving or uploading audio.",
+  "voiceMicCheckSpeak": "Checking, please speak",
+  "voiceMicCheckBusy": "Microphone in use. Try again when it’s free.",
+  "voiceMicCheckEmpty": "Recording started, but no audio samples arrived.",
+  "voiceMicCheckSilent": "All samples were zero. Check the system microphone switch and try again.",
+  "voiceMicCheckSignal": "Audio signal detected",
+  "voiceOfflineDictation": "Offline dictation in the message box",
+  "voiceOfflineDictationHint": "Uses the streaming model below. Audio stays on this device and text goes into a draft for review. Calls still use your selected service.",
+  "voiceOfflineUnavailable": "Offline dictation is unavailable. Check the streaming model under Live captions in voice settings."
 }

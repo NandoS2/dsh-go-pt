@@ -9,6 +9,13 @@
       }
     }
   },
-  "phoneStartupTokenTimeout": "O início demorou demais (nenhum token de inicialização após 180 segundos). Confira os registros.",
-  "phoneStartupPortNotReady": "O token de inicialização chegou, mas a porta do serviço local não está pronta. Confira os registros."
+  "phoneStartupTokenTimeout": "O início demorou demais (nenhum token de inicialização após {seconds} segundos). Confira os registros.",
+  "phoneStartupPortNotReady": "O token de inicialização chegou, mas a porta do serviço local não está pronta. Confira os registros.",
+  "@phoneStartupTokenTimeout": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  }
 }

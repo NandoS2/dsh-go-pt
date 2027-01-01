@@ -106,7 +106,6 @@
   "accessRestrictedTitle": "Permita primeiro as configurações restritas",
   "accessRestrictedTap": "Em Acessibilidade, toque em “DSH Phone Control”; quando “Configuração restrita” aparecer, toque em OK",
   "accessRestrictedMenu": "Em Informações do app, toque nos três pontos no canto superior direito e escolha “Permitir configurações restritas”",
-  "accessRestrictedAdvanced": "Em Informações do app, abra “Configurações avançadas” e ative “Permitir configurações restritas”",
   "accessRestrictedBack": "De volta em Acessibilidade, ative “DSH Phone Control”",
   "accessRestrictedHelp": "Ver como",
   "accessOpenA11y": "Abrir acessibilidade",
@@ -135,5 +134,6 @@
     }
   },
   "accessPageTitle": "Permissões do sistema",
-  "accessPageSubtitle": "O que cada recurso precisa do Android"
+  "accessPageSubtitle": "O que cada recurso precisa do Android",
+  "accessRestrictedXiaomi": "On HyperOS 4 use App info → ⋮ → Allow restricted settings. On HyperOS 3 use Permissions → ⋮ → Allow app to get permissions. For older MIUI, see the diagrams."
 }

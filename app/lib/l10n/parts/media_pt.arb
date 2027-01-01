@@ -28,14 +28,6 @@
   "mediaOpenElsewhere": "Abrir em outro app",
   "mediaShowInFiles": "Mostrar nos arquivos",
   "mediaGenerating": "Gerando",
-  "mediaGeneratingProgress": "Gerando · {progress}",
-  "@mediaGeneratingProgress": {
-    "placeholders": {
-      "progress": {
-        "type": "String"
-      }
-    }
-  },
   "mediaCancelled": "Cancelado",
   "mediaNotGenerated": "Não criado",
   "mediaPartial": "{done} de {total}",
@@ -224,7 +216,6 @@
   "mediaSettingsModelMissing": "Não está no catálogo",
   "mediaSettingsAdvanced": "Avançado",
   "mediaSettingsBaseUrl": "URL base da API",
-  "mediaSettingsBaseUrlInvalid": "O endereço precisa começar com https://",
   "mediaSettingsProvider": "ID do provedor",
   "mediaSettingsKeyRef": "Nome da credencial",
   "mediaSettingsKeyRefInvalid": "Use somente letras, dígitos e sublinhados",

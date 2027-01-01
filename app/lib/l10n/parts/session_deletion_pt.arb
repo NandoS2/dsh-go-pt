@@ -21,5 +21,11 @@
   "shellDeleteInventoryChanged": "A lista de conversas mudou. Atualize e selecione de novo.",
   "shellDeleteProtocolError": "Exclusão não confirmada. Atualize a lista de conversas para conferir.",
   "shellDeleteNotAttempted": "Ainda não excluída. Confira a lista de conversas e tente de novo.",
-  "shellDeleteFailed": "O host não conseguiu confirmar a exclusão. Atualize antes de tentar de novo."
+  "shellDeleteFailed": "O host não conseguiu confirmar a exclusão. Atualize antes de tentar de novo.",
+  "shellDeleteStorageFull": "Host storage is full. Free up space, then refresh the chat list to check whether the chat was deleted.",
+  "shellDeleteStorageDenied": "Host storage is read-only or access was denied. Check write permissions, then refresh the chat list to verify the result.",
+  "shellDeleteOtherVersions": "Also delete the other versions in these groups",
+  "shellDeleteSchedule": "Remove the linked scheduled tasks first, then try deleting again.",
+  "shellDeleteSubagent": "This is a subagent chat. It is deleted with its parent chat.",
+  "shellDeleteGoal": "This chat or a subagent still has an active goal. End the goal and try again."
 }

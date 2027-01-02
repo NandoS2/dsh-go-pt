@@ -29,6 +29,6 @@
   },
   "a11yRestoreUnlisted": "A restauração automática tem permissão. O Android ainda não ativou o serviço de acessibilidade do DSH.",
   "a11yRestoreManualResume": "A restauração automática perdeu a permissão. Depois de retomar, ative o serviço de acessibilidade do DSH nas configurações do sistema.",
-  "a11yRestorePauseTitle": "Turn off DSH accessibility?",
-  "a11yRestorePauseAction": "Turn off"
+  "a11yRestorePauseTitle": "Desativar a acessibilidade do DSH?",
+  "a11yRestorePauseAction": "Desativar"
 }

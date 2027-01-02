@@ -51,13 +51,13 @@
   "selfUpdateRootRiskTitle": "Instalar a atualização sem aviso com Root?",
   "selfUpdateRootRiskBody": "Esta atualização com assinatura verificada será instalada direto como UID 0, sem o aviso de instalação do sistema. Seu gerenciador de root pode perguntar antes.",
   "selfUpdateRootRiskAction": "Instalar com Root",
-  "androidShellRootBackend": "Root",
+  "androidShellRootBackend": "Superusuário",
   "androidShellErrorRootPluginRequired": "O plugin Root foi desligado ou removido. Ligue de novo, ou volte para Shizuku / ADB.",
   "androidShellErrorRootCancelled": "O acesso root foi cancelado",
   "androidShellErrorRootStartFailed": "O canal Root não iniciou; confira se o gerenciador de root concedeu o acesso",
   "androidShellRootHint": "O backend Root roda comandos como UID 0, cada um ainda confirmado; fica disponível só enquanto um plugin Root estiver ativado.",
   "androidShellConnectRoot": "Conectar o canal Root",
   "androidShellRootAvailable": "Plugin Root ativado",
-  "selfUpdateRoot": "Root",
+  "selfUpdateRoot": "Superusuário",
   "selfUpdateRootHint": "Instala só atualizações verificadas deste app, como UID 0. Seu gerenciador de root pode pedir acesso."
 }

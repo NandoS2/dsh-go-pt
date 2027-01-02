@@ -139,5 +139,5 @@
   "iosPhoneLinkPreparationInterrupted": "A configuração da conexão local foi interrompida. Verifique a conexão novamente.",
   "iosPhoneLinkCheckCopy": "Verificar se há uma cópia em Documentos",
   "iosPhoneLinkCopyNotFound": "Nenhum pairingFile.plist encontrado. Verifique o nome e o local da cópia.",
-  "iosLinuxUninstallTitle": "Uninstall the Linux environment?"
+  "iosLinuxUninstallTitle": "Desinstalar o ambiente Linux?"
 }

@@ -173,6 +173,6 @@
   "agentComponentBusy": "O componente está em uso. Feche as sessões ativas e aguarde a conclusão do login ou da instalação.",
   "agentRemoveAgy": "Desinstalar o Antigravity CLI",
   "agentRemoveAgyConfirm": "Remove apenas o programa agy baixado para este host pelo DSH Go. Os dados de login e o histórico de chat permanecem no host. Outros dispositivos também precisarão aguardar até que ele seja reinstalado.",
-  "agentCodexReinstallTitle": "Reinstall Codex?",
-  "agentRemoveTitle": "Uninstall {name}?"
+  "agentCodexReinstallTitle": "Reinstalar o Codex?",
+  "agentRemoveTitle": "Desinstalar {name}?"
 }

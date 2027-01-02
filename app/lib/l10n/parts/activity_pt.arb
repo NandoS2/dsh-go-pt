@@ -35,7 +35,7 @@
   "activityThinkingLogicFirst": "Vamos acertar a lógica primeiro",
   "activityThinkingLocate": "Localizando",
   "activityThinkingInvestigate": "Investigando",
-  "activityThinkingGif": "thinking.gif",
+  "activityThinkingGif": "pensando.gif",
   "activityThinkingLook": "Deixa eu dar uma olhada",
   "activityThinkingInteresting": "Hmm… interessante",
   "activityThinkingHands": "Aquecendo o cérebro",
@@ -455,6 +455,6 @@
   "activityStepFirstText": "Primeiro texto da resposta",
   "activityStepChunks": "Saída em streaming",
   "activityStepChunkSpan": "{count} chunks · {elapsed}",
-  "activityCumulativeCost": "Total",
+  "activityCumulativeCost": "Custo total",
   "activityLoadedCost": "Total carregado"
 }

@@ -3,7 +3,7 @@
   "hiveTitle": "Colmeia",
   "hiveSubtitle": "Veja onde estão seus agentes e o que fazem, e coloque alguns para trabalhar juntos",
   "hiveYou": "Você",
-  "hiveOnline": "Online",
+  "hiveOnline": "Conectado",
   "hiveBusy": "Trabalhando",
   "hiveIdle": "Ocioso",
   "hiveWaitsForYou": "Aguarda você",
@@ -620,6 +620,6 @@
   "hiveReportLaterChange": "Outras tarefas relataram alterações nesses arquivos depois que esta tarefa terminou. Verifique os resultados novamente.",
   "roomArchiveDone": "Arquivar tarefas concluídas",
   "roomArchiveBody": "Remova as tarefas concluídas do quadro. A sala mantém seu histórico, resultados e arquivos.",
-  "roomArchiveTitle": "Archive finished tasks?",
-  "roomArchiveConfirm": "Archive"
+  "roomArchiveTitle": "Arquivar tarefas concluídas?",
+  "roomArchiveConfirm": "Arquivar"
 }

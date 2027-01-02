@@ -121,7 +121,7 @@
   "phoneSkillDirRight": "para a direita",
   "phoneSkillKeyBack": "Voltar",
   "phoneSkillKeyHome": "Início",
-  "phoneSkillKeyEnter": "Enter",
+  "phoneSkillKeyEnter": "Confirmar",
   "phoneSkillConditionGroup": "({text})",
   "phoneSkillStepPageCap": "{pages, plural, =1{, até 1 página} other{, até {pages} páginas}}",
   "phoneSkillStepScrollIn": "Role {dir} em {target}",
@@ -143,5 +143,5 @@
   "phoneSkillsSkipProvider": "O modelo e o provedor desta tarefa não puderam ser reutilizados.",
   "phoneSkillsSkipOff": "O controle do telefone ou o aprendizado estava desativado no momento.",
   "phoneSkillsSkipFailed": "Falha ao criar ou salvar o rascunho. Verifique o log do mecanismo em Diagnóstico.",
-  "phoneSkillsEmptyTitle": "No skills yet"
+  "phoneSkillsEmptyTitle": "Nenhuma skill ainda"
 }

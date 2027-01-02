@@ -57,5 +57,5 @@
   "webPluginBootSlow": "Os plugins web não avançaram por um tempo. Você pode continuar esperando ou tentar novamente.",
   "webSidebarBrowser": "Usar o navegador integrado",
   "webSidebarBrowserHint": "Abrir endereços digitados na barra lateral do chat dentro do app. O login na conta ainda usa o navegador do sistema.",
-  "webReopenTitle": "Reopen this page?"
+  "webReopenTitle": "Reabrir esta página?"
 }

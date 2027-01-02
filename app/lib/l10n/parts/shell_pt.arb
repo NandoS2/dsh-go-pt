@@ -165,7 +165,7 @@
   "shellSeatNative": "Nativo",
   "shellSeatIsland": "Web incorporada",
   "shellSeatWeb": "Abrir no DSH Web",
-  "shellPlugins": "Plugins",
+  "shellPlugins": "Plugues",
   "shellHeaderActions": "Botões do cabeçalho",
   "shellAllHidden": "Tudo oculto",
   "shellSettingCount": "{count, plural, =1{1 item} other{{count} itens}}",
@@ -279,7 +279,7 @@
   "shellPanelOverview": "Informações",
   "shellPanelWorkspace": "Espaço de trabalho",
   "shellPanelModel": "Modelo",
-  "shellPanelHost": "Host",
+  "shellPanelHost": "Servidor",
   "shellPanelOpenFull": "Abrir página completa",
   "shellPanelNoPlugins": "Ainda não há painéis de plugin para esta conversa",
   "shellPanelTokensUsed": "{tokens} tokens usados",
@@ -388,5 +388,5 @@
   "shellAgentInUseHint": "O host ainda está usando este chat. Encerre a sessão antes de gerenciar o histórico.",
   "shellAgentCurrentHint": "Troque para outro chat antes de gerenciar esta entrada do histórico.",
   "shellAgentLocalOnlyHint": "O host não oferece ação de arquivar ou excluir. Ocultar o chat neste dispositivo o mantém no host.",
-  "shellArchiveChatConfirmation": "Archive “{title}”?"
+  "shellArchiveChatConfirmation": "Arquivar “{title}”?"
 }

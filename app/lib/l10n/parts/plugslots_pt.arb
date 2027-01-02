@@ -194,7 +194,7 @@
   "plugslotsPlaceNewChat": "Nova conversa",
   "plugslotsPlaceElsewhere": "Em outro lugar",
   "plugslotsPlaceUnknown": "A interface web dele",
-  "plugslotsChatEntry": "Plugins",
+  "plugslotsChatEntry": "Plugues",
   "plugslotsChatWebFrom": "Plugins web · {names}",
   "plugslotsNewCommandTitle": "Executar este comando em um novo chat?",
   "plugslotsNewCommandRun": "Criar e executar",

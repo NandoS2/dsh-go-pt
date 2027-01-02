@@ -37,13 +37,13 @@
   "backupOfflineSearch": "Pesquisar perguntas e respostas",
   "backupOfflineNoMatch": "Nenhuma mensagem correspondente",
   "backupOfflineAssistant": "Assistente",
-  "backupRestoreAction": "Restore",
-  "backupRestoreBody": "Creates a new chat in “{workspace}”. Nothing is overwritten.",
-  "backupRestoreTitle": "Restore “{title}”?",
-  "backupAcknowledgeBody": "Clearing this lets you import again, which may create a duplicate chat.",
-  "backupAcknowledgeTitle": "Already checked on the host?",
-  "backupEmptyTitle": "No backups yet",
-  "backupDeleteBody": "Its restore records go too. The chat on the host stays.",
-  "backupDeleteTitle": "Delete this backup?",
-  "backupOfflineDeleteBody": "The chat on the host stays."
+  "backupRestoreAction": "Restaurar",
+  "backupRestoreBody": "Cria um novo chat em “{workspace}”. Nada é sobrescrito.",
+  "backupRestoreTitle": "Restaurar “{title}”?",
+  "backupAcknowledgeBody": "Limpar isto permite importar novamente, o que pode criar um chat duplicado.",
+  "backupAcknowledgeTitle": "Já verificou no host?",
+  "backupEmptyTitle": "Nenhum backup ainda",
+  "backupDeleteBody": "Os registros de restauração também são removidos. O chat no host permanece.",
+  "backupDeleteTitle": "Excluir este backup?",
+  "backupOfflineDeleteBody": "O chat no host permanece."
 }

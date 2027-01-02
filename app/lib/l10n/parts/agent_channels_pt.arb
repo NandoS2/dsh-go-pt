@@ -9,7 +9,7 @@
   "channelOauthMissing": "Não conectado",
   "channelOauthUnknown": "Desconhecido",
   "channelInUse": "Em uso",
-  "channelTransportGateway": "Gateway",
+  "channelTransportGateway": "Portal",
   "channelTransportGatewayLong": "Gateway local (recomendado)",
   "channelTransportDirect": "Direto",
   "channelTransportGatewayHint": "Passa pelo gateway local do host: traduz entre protocolos, alterna sem reiniciar e pode fazer failover",

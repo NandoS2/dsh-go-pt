@@ -27,7 +27,7 @@
   "phoneEngineKeepAliveHint": "Impedir que o Android pare o motor",
   "phoneEngineDiagnostics": "Diagnóstico",
   "phoneEngineDiagnosticsHint": "Informações do runtime e relatórios de bug",
-  "phoneEngineRuntime": "Runtime",
+  "phoneEngineRuntime": "Ambiente de execução",
   "phoneEngineArchitecture": "Arquitetura",
   "phoneEngineStopTitle": "Parar o motor?",
   "phoneEngineStopBody": "As conversas ativas serão interrompidas. Você pode iniciar de novo a qualquer momento.",
@@ -154,7 +154,7 @@
   "phoneDndStateNotRunning": "Não está em execução",
   "phoneDndStateNotInstalled": "Não instalado",
   "phoneDndStateNotFound": "Não encontrado",
-  "phoneDndStateViaSui": "Via Sui",
+  "phoneDndStateViaSui": "Pelo Sui",
   "phoneDndStateWaiting": "Aguardando",
   "phoneDndStateDisconnected": "Não conectado",
   "phoneDndStateNotPaired": "Não pareado",
@@ -761,8 +761,8 @@
   "phoneRemoteAutoStartHint": "Restaurar um host remoto ignora o mecanismo local por padrão. Ative para iniciá-lo também.",
   "phoneActionCursor": "Cursor de ação",
   "phoneActionCursorHint": "Mostra onde a IA toca, mantém pressionado e desliza na tela principal",
-  "phoneFailureReinstallEngineAsk": "Reinstall the engine?",
-  "phoneFailureReinstallEngineStart": "Reinstall and start",
-  "phoneParkedDisplayCloseTitle": "Close this background screen?",
-  "phoneAlwaysAllowAsk": "Send without asking?"
+  "phoneFailureReinstallEngineAsk": "Reinstalar o engine?",
+  "phoneFailureReinstallEngineStart": "Reinstalar e iniciar",
+  "phoneParkedDisplayCloseTitle": "Fechar esta tela em segundo plano?",
+  "phoneAlwaysAllowAsk": "Enviar sem perguntar?"
 }

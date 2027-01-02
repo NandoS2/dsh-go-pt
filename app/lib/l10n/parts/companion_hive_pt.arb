@@ -90,7 +90,7 @@
   "companionHiveHubEmptySub": "Crie uma sala para os agentes trabalharem juntos ou apenas diga ao Companion o que você precisa.",
   "companionHiveHubDeviceLoad": "{agents} online · {busy} ocupados",
   "companionHiveHubDeviceIdle": "{agents} online · ociosos",
-  "companionHiveHubDeviceOffline": "Offline",
+  "companionHiveHubDeviceOffline": "Desconectado",
   "companionHiveHubOpenMap": "Abrir mapa completo do Hive",
   "companionHiveBadgeLabel": "Hive, {rooms} salas ativas",
   "companionHiveBadgeAttention": "Hive, {count} aguardando você",

@@ -6,7 +6,7 @@
   "seamsSidebarPage": "Entrada na barra lateral",
   "seamsSettingsPage": "Página de configurações do plugin",
   "seamsDetailPage": "Extensão de detalhes do plugin",
-  "seamsChatPages": "Show web plugin in conversations",
-  "seamsChatPagesNote": "Hide its web entries in chats and conversation details. The plugin stays available elsewhere.",
-  "seamsOpenPluginPages": "View plugin pages"
+  "seamsChatPages": "Mostrar plugin web nas conversas",
+  "seamsChatPagesNote": "Oculta as entradas web nas conversas e nos detalhes da conversa. O plugin continua disponível em outros lugares.",
+  "seamsOpenPluginPages": "Ver páginas do plugin"
 }

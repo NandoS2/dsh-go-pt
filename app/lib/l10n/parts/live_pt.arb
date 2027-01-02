@@ -57,11 +57,11 @@
   "liveIosFooter": "Requer iOS 16.2+ (Dynamic Island ou tela de bloqueio; títulos ficam ocultos na tela de bloqueio). O iOS 17+ permite parar um turno pelo cartão; apps suspensos mostram “Sem atualizar”.",
   "liveIosUnsupported": "Precisa de iOS 16.2 ou superior",
   "liveIosBlockedText": "Ative as Atividades ao Vivo em Ajustes → DSH Go",
-  "notifyHideDetails": "Hide chat details",
-  "notifyHideDetailsHint": "Chat notifications, live activities and desktop pet alerts show status only. Open the chat to see details and approve requests.",
-  "searchKwNotifyHideDetails": "privacy lock screen notification preview hide summary approval",
-  "liveChipStatus": "Show status in the chip",
-  "liveChipStatusHint": "While a chat is running, use a short status in the status bar chip instead of a timer. The system decides how it appears.",
-  "searchKwLiveChipStatus": "status bar,chip,timer,island,live activity",
-  "searchNeedsLiveUpdates": "Requires Live Updates permission on Android 16 or later"
+  "notifyHideDetails": "Ocultar detalhes do chat",
+  "notifyHideDetailsHint": "Notificações do chat, atividades ao vivo e alertas do pet da área de trabalho mostram apenas o status. Abra o chat para ver os detalhes e aprovar solicitações.",
+  "searchKwNotifyHideDetails": "privacidade bloqueio de tela notificação prévia ocultar resumo aprovação",
+  "liveChipStatus": "Mostrar status no chip",
+  "liveChipStatusHint": "Enquanto um chat está em execução, use um status curto no chip da barra de status em vez de um cronômetro. O sistema decide como ele aparece.",
+  "searchKwLiveChipStatus": "barra de status,chip,cronômetro,ilha,atividade ao vivo",
+  "searchNeedsLiveUpdates": "Requer permissão de Atualizações ao Vivo no Android 16 ou superior"
 }

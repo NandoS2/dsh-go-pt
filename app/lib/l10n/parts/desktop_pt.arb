@@ -249,9 +249,9 @@
   "desktopPairScopeLanOnly": "QR só para LAN · Ative Relay auto-hospedado ou DSH Remote à direita para acesso remoto",
   "desktopPairScopeRelay": "Inclui relay auto-hospedado · Pronto para entre redes",
   "desktopPairScopeLanWithRemote": "QR de LAN · Entre redes ativo via DSH Remote",
-  "desktopDshNotFound": "The dsh command was not found. Run dsh --version in a terminal on the target computer. Check that dsh is installed and on PATH, then try again.",
-  "desktopDshStartCancelled": "DSH startup was cancelled. You can start it again.",
-  "desktopDshNotResponding": "DSH is running but did not respond. Try again later or check the DSH logs on the target computer.",
-  "desktopDshNpmMissing": "npm was not found on this computer. Install Node.js with npm, restart DSH Go on this computer, then try again.",
-  "desktopNextIntro": "Enable browser access in DSH NEXT settings, copy the local login link, then use the paste button below to fill in the address and token. LAN access can stay off."
+  "desktopDshNotFound": "O comando dsh não foi encontrado. Execute dsh --version em um terminal no computador de destino. Verifique se o dsh está instalado e no PATH e tente novamente.",
+  "desktopDshStartCancelled": "A inicialização do DSH foi cancelada. Você pode iniciá-la novamente.",
+  "desktopDshNotResponding": "O DSH está em execução, mas não respondeu. Tente novamente mais tarde ou verifique os logs do DSH no computador de destino.",
+  "desktopDshNpmMissing": "O npm não foi encontrado neste computador. Instale o Node.js com npm, reinicie o DSH Go neste computador e tente novamente.",
+  "desktopNextIntro": "Ative o acesso pelo navegador nas configurações do DSH NEXT, copie o link de login local e use o botão colar abaixo para preencher o endereço e o token. O acesso pela LAN pode permanecer desativado."
 }

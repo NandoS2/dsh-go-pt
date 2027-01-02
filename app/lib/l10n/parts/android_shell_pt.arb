@@ -80,9 +80,9 @@
   "androidShellErrorStopped": "Este round terminou ou está pausado. Ligue de novo e tente outra vez.",
   "androidShellErrorStopFailed": "A parada não foi confirmada. Atualize o estado e tente parar de novo.",
   "androidShellErrorUnknown": "Não foi possível confirmar o resultado. Confira primeiro; nunca repita um comando enviado automaticamente.",
-  "androidShellErrorServiceConnectFailed": "Could not connect to the selected channel. Check that its service is running, then try again.",
-  "androidShellErrorShizukuCleanup": "The previous Shizuku connection could not be cleared. Check that the service is running and authorized, then tap Connect to retry.",
-  "androidShellErrorConfirmationTimeout": "Confirmation timed out. The command did not run. If you still need it, make a new request.",
-  "androidShellErrorShizukuBindTimeout": "Timed out waiting for Shizuku to start the Android Shell user service. If Shizuku is running and authorized, repeated timeouts may indicate a system compatibility issue.",
-  "androidShellErrorShizukuRequestFailed": "Couldn’t send the permission request to Shizuku. Check that the service is running and try again."
+  "androidShellErrorServiceConnectFailed": "Não foi possível conectar ao canal selecionado. Verifique se o serviço está em execução e tente novamente.",
+  "androidShellErrorShizukuCleanup": "Não foi possível limpar a conexão anterior com o Shizuku. Verifique se o serviço está em execução e autorizado e toque em Conectar para tentar novamente.",
+  "androidShellErrorConfirmationTimeout": "A confirmação expirou. O comando não foi executado. Se ainda precisar dele, faça uma nova solicitação.",
+  "androidShellErrorShizukuBindTimeout": "Tempo esgotado aguardando o Shizuku iniciar o serviço de usuário do Android Shell. Se o Shizuku estiver em execução e autorizado, tempos esgotados repetidos podem indicar um problema de compatibilidade do sistema.",
+  "androidShellErrorShizukuRequestFailed": "Não foi possível enviar a solicitação de permissão ao Shizuku. Verifique se o serviço está em execução e tente novamente."
 }

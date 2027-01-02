@@ -2237,16 +2237,16 @@
       }
     }
   },
-  "tavernLorebookSearch": "Search titles, keywords and text",
-  "tavernVnHoldPage": "Stay on this page after sending in visual novels",
-  "tavernVnHoldPageHint": "Turn the page to keep reading or tap Skip for the latest message.",
-  "tavernPromptLimit": "Clear new prompt details automatically",
-  "tavernPromptLimitHint": "Keep the last two successful prompts per chat from now on. Previously saved prompts are unaffected.",
-  "tavernPromptCleanup": "Clear old prompt details",
-  "tavernPromptCleanupHint": "Keep the last two successful prompts per chat and compact the database",
-  "tavernPromptCleanupConfirm": "Each chat keeps its last two successful prompts. Older prompt bodies will be permanently deleted. Messages, branches and usage totals stay intact. Back up the tavern first if you need a copy.",
-  "tavernPromptCleaning": "Clearing prompt details and compacting the database…",
-  "tavernPromptCleaned": "Cleared {count} prompt snapshots and freed {size}",
+  "tavernLorebookSearch": "Pesquisar títulos, palavras-chave e texto",
+  "tavernVnHoldPage": "Permanecer nesta página após enviar em visual novels",
+  "tavernVnHoldPageHint": "Vire a página para continuar lendo ou toque em Pular para ver a mensagem mais recente.",
+  "tavernPromptLimit": "Limpar automaticamente os detalhes do novo prompt",
+  "tavernPromptLimitHint": "Mantenha os dois últimos prompts bem-sucedidos por chat a partir de agora. Os prompts já salvos não são afetados.",
+  "tavernPromptCleanup": "Limpar detalhes antigos de prompts",
+  "tavernPromptCleanupHint": "Mantenha os dois últimos prompts bem-sucedidos por chat e compacte o banco de dados",
+  "tavernPromptCleanupConfirm": "Cada chat mantém seus dois últimos prompts bem-sucedidos. Os corpos de prompts mais antigos serão excluídos permanentemente. Mensagens, ramificações e totais de uso permanecem intactos. Faça backup da tavern antes, se precisar de uma cópia.",
+  "tavernPromptCleaning": "Limpando detalhes de prompts e compactando o banco de dados…",
+  "tavernPromptCleaned": "Limpou {count} snapshots de prompt e liberou {size}",
   "@tavernPromptCleaned": {
     "placeholders": {
       "count": {
@@ -2257,7 +2257,7 @@
       }
     }
   },
-  "tavernPromptCompactFailed": "Cleared {count} prompt snapshots. Compaction was incomplete. Free some space and try again.",
+  "tavernPromptCompactFailed": "Limpou {count} snapshots de prompt. A compactação ficou incompleta. Libere espaço e tente novamente.",
   "@tavernPromptCompactFailed": {
     "placeholders": {
       "count": {
@@ -2265,20 +2265,20 @@
       }
     }
   },
-  "tavernPromptCleanupBusy": "The tavern is busy. Wait for generation or backup to finish.",
-  "tavernPromptCleanupFailed": "Could not clear prompt details. Try again later.",
-  "tavernPromptMissing": "Full prompt not retained",
-  "tavernCardStorage": "Manage card storage",
-  "tavernCardStorageFileFailed": "Could not read or write card files. Check storage and permissions. If files are missing or damaged, restore from a backup first.",
-  "tavernCardStorageHint": "Review cards by size and delete them without opening them",
-  "tavernDirectorInjectBeat": "Use the next beat in replies",
-  "tavernDirectorInjectBeatNote": "Turn off to keep the next beat out of the prompt, even for manual runs. You can still preview it and pick suggestions.",
-  "tavernEditReasoning": "Edit reasoning",
-  "tavernBackgroundBlur": "Blur background image",
-  "tavernInspectHistoryLost": "The previous turn included chat history. This one has none. Check the history settings in your preset and the context budget.",
-  "tavernInspectCacheShorter": "Only the start of the last turn remains",
-  "tavernExcludeCacheWindow": "Reused the last turn’s cache window",
-  "tavernExcludeCacheTrim": "Made room in the cache window",
-  "tavernLive2dLoadFailed": "Live2D couldn’t load. A still image is shown for now.",
+  "tavernPromptCleanupBusy": "A tavern está ocupada. Aguarde a geração ou o backup terminar.",
+  "tavernPromptCleanupFailed": "Não foi possível limpar os detalhes dos prompts. Tente novamente mais tarde.",
+  "tavernPromptMissing": "Prompt completo não retido",
+  "tavernCardStorage": "Gerenciar armazenamento de cards",
+  "tavernCardStorageFileFailed": "Não foi possível ler ou gravar os arquivos de cards. Verifique o armazenamento e as permissões. Se houver arquivos ausentes ou danificados, restaure de um backup primeiro.",
+  "tavernCardStorageHint": "Revise os cards por tamanho e exclua-os sem abri-los",
+  "tavernDirectorInjectBeat": "Usar o próximo beat nas respostas",
+  "tavernDirectorInjectBeatNote": "Desative para manter o próximo beat fora do prompt, mesmo em execuções manuais. Você ainda pode visualizá-lo e escolher sugestões.",
+  "tavernEditReasoning": "Editar raciocínio",
+  "tavernBackgroundBlur": "Desfocar imagem de fundo",
+  "tavernInspectHistoryLost": "O turno anterior incluía o histórico do chat. Este não tem nenhum. Verifique as configurações de histórico no seu preset e o limite de contexto.",
+  "tavernInspectCacheShorter": "Só resta o início do último turno",
+  "tavernExcludeCacheWindow": "Reutilizou a janela de cache do último turno",
+  "tavernExcludeCacheTrim": "Abriu espaço na janela de cache",
+  "tavernLive2dLoadFailed": "Não foi possível carregar o Live2D. Uma imagem estática é exibida por enquanto.",
   "tavernPromptCleanupTitle": "Clear old request details?"
 }

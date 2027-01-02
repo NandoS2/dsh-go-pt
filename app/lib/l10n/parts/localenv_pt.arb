@@ -40,5 +40,5 @@
   "localEnvChooseUseTitle": "Como você vai usar o dsh-Go?",
   "localEnvTavernTitle": "Conversar com personagens",
   "localEnvTavernDetail": "Traga também as conversas do DeepSeek para cá · nada para instalar",
-  "engineLifecycleRetry": "Foreground and background state are out of sync. Local tasks may still be paused or running. Retrying…"
+  "engineLifecycleRetry": "Os estados de primeiro e segundo plano estão fora de sincronia. Tarefas locais podem ainda estar pausadas ou em execução. Tentando novamente…"
 }

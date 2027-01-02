@@ -99,6 +99,6 @@
     }
   },
   "workshopReportUnknownAgain": "Entendi, escrever de novo",
-  "workshopMineHideWithdrawn": "Hide withdrawn submissions on this device",
-  "workshopMineAllHidden": "All loaded submissions are hidden. Turn this off to show them again."
+  "workshopMineHideWithdrawn": "Ocultar envios retirados neste dispositivo",
+  "workshopMineAllHidden": "Todos os envios carregados estão ocultos. Desative esta opção para mostrá-los novamente."
 }

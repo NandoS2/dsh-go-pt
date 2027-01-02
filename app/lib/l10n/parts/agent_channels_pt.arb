@@ -206,13 +206,13 @@
   "channelPairValue": "valor",
   "channelUsers": "Usar para estes agentes",
   "channelUsersNote": "Novas conversas dos agentes ativados rodam neste canal; pelo gateway, agentes de outro protocolo também podem usá-lo.",
-  "channelGatewayUrlInvalid": "Enter an HTTPS URL. The local gateway also accepts HTTP on localhost and private network IPs. Omit credentials, query parameters and keys.",
-  "channelCodexWindow": "Codex input limit (tokens)",
-  "channelCodexWindowHint": "Pick a custom model and enter the input limit confirmed by your provider. Leave it blank for automatic detection. Restart the chat to apply.",
-  "channelCodexWindowInvalid": "Enter a positive whole number or leave blank for automatic detection.",
-  "channelCodexWindowRaw": "Check DSH_GO_CODEX_MODEL_WINDOWS in Extra environment below. Its value must be a JSON object.",
-  "channelCatalogRestartTitle": "Gateway switched, context limit pending",
-  "channelCatalogRestartBody": "New gateway requests now use “{name}”. Running Codex chats still use the context limit from startup. Restart to reload the model catalog and keep your history and working folder.",
+  "channelGatewayUrlInvalid": "Informe uma URL HTTPS. O gateway local também aceita HTTP em localhost e IPs de rede privada. Omita credenciais, parâmetros de consulta e chaves.",
+  "channelCodexWindow": "Limite de entrada do Codex (tokens)",
+  "channelCodexWindowHint": "Escolha um modelo personalizado e informe o limite de entrada confirmado pelo seu provedor. Deixe em branco para detecção automática. Reinicie o chat para aplicar.",
+  "channelCodexWindowInvalid": "Informe um número inteiro positivo ou deixe em branco para detecção automática.",
+  "channelCodexWindowRaw": "Verifique DSH_GO_CODEX_MODEL_WINDOWS em Ambiente extra abaixo. O valor deve ser um objeto JSON.",
+  "channelCatalogRestartTitle": "Gateway alterado, limite de contexto pendente",
+  "channelCatalogRestartBody": "As novas requisições do gateway agora usam “{name}”. Os chats do Codex em execução ainda usam o limite de contexto da inicialização. Reinicie para recarregar o catálogo de modelos e manter seu histórico e pasta de trabalho.",
   "@channelCatalogRestartBody": {
     "placeholders": {
       "name": {
@@ -220,9 +220,9 @@
       }
     }
   },
-  "channelCatalogRestartHint": "Gateway switched. Restart Codex chats to update the context limit.",
-  "channelModelDeclared": "Service declaration",
-  "channelModelTools": "Tool calls supported",
-  "channelModelNoTools": "Tool calls unsupported",
-  "channelModelOutputType": "Output type"
+  "channelCatalogRestartHint": "Gateway alterado. Reinicie os chats do Codex para atualizar o limite de contexto.",
+  "channelModelDeclared": "Declaração do serviço",
+  "channelModelTools": "Chamadas de ferramentas suportadas",
+  "channelModelNoTools": "Chamadas de ferramentas não suportadas",
+  "channelModelOutputType": "Tipo de saída"
 }

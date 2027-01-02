@@ -26,10 +26,10 @@
   "fileSharingSaveFailed": "Não foi possível salvar a configuração de compartilhamento. Tente de novo.",
   "fileSharingErrorLocked": "O modo manutenção do rootfs está ligado. Desligue antes de iniciar o motor.",
   "fileSharingErrorFailed": "A operação não terminou. Confira o estado e os registros do motor.",
-  "fileSharingBackupTitle": "Back up home directory",
-  "fileSharingBackupHint": "Save files from /root, including hidden files, as a ZIP.",
-  "fileSharingBackupBody": "The ZIP is unencrypted and may contain chats, keys and sign-in details. Choose a trusted location and keep it private.\n\nSymbolic links and special files are skipped. Keep maintenance mode on and avoid editing files until saving finishes.",
-  "fileSharingBackupSaved": "Files backed up: {files}. Items skipped: {skipped}.",
+  "fileSharingBackupTitle": "Fazer backup do diretório home",
+  "fileSharingBackupHint": "Salve os arquivos de /root, incluindo os ocultos, como um ZIP.",
+  "fileSharingBackupBody": "O ZIP não é criptografado e pode conter conversas, chaves e dados de acesso. Escolha um local confiável e mantenha-o privado.\n\nLinks simbólicos e arquivos especiais são ignorados. Mantenha o modo de manutenção ativado e evite editar arquivos até o salvamento terminar.",
+  "fileSharingBackupSaved": "Arquivos com backup: {files}. Itens ignorados: {skipped}.",
   "@fileSharingBackupSaved": {
     "placeholders": {
       "files": {
@@ -40,11 +40,11 @@
       }
     }
   },
-  "fileSharingBackupFailed": "Backup did not finish. Check maintenance mode and free space, then discard the incomplete ZIP before retrying.",
-  "fileSharingBackupDestination": "Choose a location outside DSH Go shared folders.",
-  "fileSharingBackupUnavailable": "Cannot choose a location. Check maintenance mode or copy the files manually in a file manager.",
-  "fileSharingBackupDshOnly": "Back up only /root/.dsh",
-  "fileSharingBackupDshOnlyHint": "Includes readable chats, history caches and settings in this folder. Excludes the workspace and other folders.",
+  "fileSharingBackupFailed": "O backup não foi concluído. Verifique o modo de manutenção e o espaço livre, depois descarte o ZIP incompleto antes de tentar novamente.",
+  "fileSharingBackupDestination": "Escolha um local fora das pastas compartilhadas do DSH Go.",
+  "fileSharingBackupUnavailable": "Não é possível escolher um local. Verifique o modo de manutenção ou copie os arquivos manualmente em um gerenciador de arquivos.",
+  "fileSharingBackupDshOnly": "Fazer backup apenas de /root/.dsh",
+  "fileSharingBackupDshOnlyHint": "Inclui conversas legíveis, caches de histórico e configurações desta pasta. Exclui o workspace e outras pastas.",
   "fileSharingBackupAsk": "Back up the home folder?",
   "fileSharingBackupConfirm": "Choose location"
 }

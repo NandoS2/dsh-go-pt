@@ -9,6 +9,7 @@ import 'app_localizations_en.dart';
 import 'app_localizations_es.dart';
 import 'app_localizations_ja.dart';
 import 'app_localizations_ko.dart';
+import 'app_localizations_pt.dart';
 import 'app_localizations_ru.dart';
 import 'app_localizations_zh.dart';
 
@@ -99,6 +100,7 @@ abstract class L10n {
     Locale('es'),
     Locale('ja'),
     Locale('ko'),
+    Locale('pt'),
     Locale('ru'),
     Locale('zh'),
   ];
@@ -22343,6 +22345,12 @@ abstract class L10n {
   /// **'加入蜂巢'**
   String get desktopRemoteJoinHive;
 
+  /// No description provided for @desktopRemoteDisconnectHive.
+  ///
+  /// In zh, this message translates to:
+  /// **'断开'**
+  String get desktopRemoteDisconnectHive;
+
   /// No description provided for @desktopRemoteInHive.
   ///
   /// In zh, this message translates to:
@@ -29777,18 +29785,6 @@ abstract class L10n {
   /// **'没能继续：{reason}'**
   String hiveTrouble(String reason);
 
-  /// No description provided for @hiveRefusedModel.
-  ///
-  /// In zh, this message translates to:
-  /// **'没用上 {model}，这段对话还在用 {current}。换个模型再试'**
-  String hiveRefusedModel(String model, String current);
-
-  /// No description provided for @hiveRefusedModelOnly.
-  ///
-  /// In zh, this message translates to:
-  /// **'没用上 {model}。换个模型再试'**
-  String hiveRefusedModelOnly(String model);
-
   /// No description provided for @hiveAfresh.
   ///
   /// In zh, this message translates to:
@@ -30551,95 +30547,17 @@ abstract class L10n {
   /// **'换目录会开新对话，群里的记录保留'**
   String get roomMemberCwdResetNote;
 
+  /// No description provided for @roomMemberSave.
+  ///
+  /// In zh, this message translates to:
+  /// **'保存配置'**
+  String get roomMemberSave;
+
   /// No description provided for @roomMemberRemoveFromDraft.
   ///
   /// In zh, this message translates to:
   /// **'从列表中移除'**
   String get roomMemberRemoveFromDraft;
-
-  /// No description provided for @hiveSeatModelTitle.
-  ///
-  /// In zh, this message translates to:
-  /// **'{name} 的模型'**
-  String hiveSeatModelTitle(String name);
-
-  /// No description provided for @hiveSeatModelSemantics.
-  ///
-  /// In zh, this message translates to:
-  /// **'{name}的模型：{model}'**
-  String hiveSeatModelSemantics(String name, String model);
-
-  /// No description provided for @hiveModelDefaultOwn.
-  ///
-  /// In zh, this message translates to:
-  /// **'由它自己决定'**
-  String get hiveModelDefaultOwn;
-
-  /// No description provided for @hiveModelDefaultLater.
-  ///
-  /// In zh, this message translates to:
-  /// **'现在的对话不变，换新对话后才用默认模型'**
-  String get hiveModelDefaultLater;
-
-  /// No description provided for @hiveEffortDefault.
-  ///
-  /// In zh, this message translates to:
-  /// **'默认是「{level}」'**
-  String hiveEffortDefault(String level);
-
-  /// No description provided for @hiveModelsLoading.
-  ///
-  /// In zh, this message translates to:
-  /// **'正在读取模型，第一次可能要等一会儿'**
-  String get hiveModelsLoading;
-
-  /// No description provided for @hiveModelsFailed.
-  ///
-  /// In zh, this message translates to:
-  /// **'没能读到模型清单'**
-  String get hiveModelsFailed;
-
-  /// No description provided for @hiveModelsTooOld.
-  ///
-  /// In zh, this message translates to:
-  /// **'这台设备版本太旧，更新后才能选模型'**
-  String get hiveModelsTooOld;
-
-  /// No description provided for @hiveModelsAway.
-  ///
-  /// In zh, this message translates to:
-  /// **'这台设备没连上，连上后才能选模型'**
-  String get hiveModelsAway;
-
-  /// No description provided for @hiveModelNotListed.
-  ///
-  /// In zh, this message translates to:
-  /// **'不在现在的清单里'**
-  String get hiveModelNotListed;
-
-  /// No description provided for @hiveModelsNotInstalled.
-  ///
-  /// In zh, this message translates to:
-  /// **'这台设备上没找到 {agent}，装好后再试'**
-  String hiveModelsNotInstalled(String agent);
-
-  /// No description provided for @hiveModelsSignIn.
-  ///
-  /// In zh, this message translates to:
-  /// **'{agent} 在这台设备上还没登录，登录后再试'**
-  String hiveModelsSignIn(String agent);
-
-  /// No description provided for @roomMemberMore.
-  ///
-  /// In zh, this message translates to:
-  /// **'昵称和工作目录'**
-  String get roomMemberMore;
-
-  /// No description provided for @roomMemberNameAuto.
-  ///
-  /// In zh, this message translates to:
-  /// **'自动起名'**
-  String get roomMemberNameAuto;
 
   /// No description provided for @hiveNewRoomAddAnother.
   ///
@@ -30724,6 +30642,102 @@ abstract class L10n {
   /// In zh, this message translates to:
   /// **'任务会移出看板，记录和文件保留。'**
   String get roomArchiveBody;
+
+  /// No description provided for @hiveRefusedModel.
+  ///
+  /// In zh, this message translates to:
+  /// **'没用上 {model}，这段对话还在用 {current}。换个模型再试'**
+  String hiveRefusedModel(String model, String current);
+
+  /// No description provided for @hiveRefusedModelOnly.
+  ///
+  /// In zh, this message translates to:
+  /// **'没用上 {model}。换个模型再试'**
+  String hiveRefusedModelOnly(String model);
+
+  /// No description provided for @hiveSeatModelTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'{name} 的模型'**
+  String hiveSeatModelTitle(String name);
+
+  /// No description provided for @hiveSeatModelSemantics.
+  ///
+  /// In zh, this message translates to:
+  /// **'{name}的模型：{model}'**
+  String hiveSeatModelSemantics(String name, String model);
+
+  /// No description provided for @hiveModelDefaultOwn.
+  ///
+  /// In zh, this message translates to:
+  /// **'由它自己决定'**
+  String get hiveModelDefaultOwn;
+
+  /// No description provided for @hiveModelDefaultLater.
+  ///
+  /// In zh, this message translates to:
+  /// **'现在的对话不变，换新对话后才用默认模型'**
+  String get hiveModelDefaultLater;
+
+  /// No description provided for @hiveEffortDefault.
+  ///
+  /// In zh, this message translates to:
+  /// **'默认是「{level}」'**
+  String hiveEffortDefault(String level);
+
+  /// No description provided for @hiveModelsLoading.
+  ///
+  /// In zh, this message translates to:
+  /// **'正在读取模型，第一次可能要等一会儿'**
+  String get hiveModelsLoading;
+
+  /// No description provided for @hiveModelsFailed.
+  ///
+  /// In zh, this message translates to:
+  /// **'没能读到模型清单'**
+  String get hiveModelsFailed;
+
+  /// No description provided for @hiveModelsTooOld.
+  ///
+  /// In zh, this message translates to:
+  /// **'这台设备版本太旧，更新后才能选模型'**
+  String get hiveModelsTooOld;
+
+  /// No description provided for @hiveModelsAway.
+  ///
+  /// In zh, this message translates to:
+  /// **'这台设备没连上，连上后才能选模型'**
+  String get hiveModelsAway;
+
+  /// No description provided for @hiveModelNotListed.
+  ///
+  /// In zh, this message translates to:
+  /// **'不在现在的清单里'**
+  String get hiveModelNotListed;
+
+  /// No description provided for @hiveModelsNotInstalled.
+  ///
+  /// In zh, this message translates to:
+  /// **'这台设备上没找到 {agent}，装好后再试'**
+  String hiveModelsNotInstalled(String agent);
+
+  /// No description provided for @hiveModelsSignIn.
+  ///
+  /// In zh, this message translates to:
+  /// **'{agent} 在这台设备上还没登录，登录后再试'**
+  String hiveModelsSignIn(String agent);
+
+  /// No description provided for @roomMemberMore.
+  ///
+  /// In zh, this message translates to:
+  /// **'昵称和工作目录'**
+  String get roomMemberMore;
+
+  /// No description provided for @roomMemberNameAuto.
+  ///
+  /// In zh, this message translates to:
+  /// **'自动起名'**
+  String get roomMemberNameAuto;
 
   /// No description provided for @hiveLaterTitle.
   ///
@@ -34594,6 +34608,12 @@ abstract class L10n {
   /// In zh, this message translates to:
   /// **'한국어'**
   String get localeKo;
+
+  /// No description provided for @localePt.
+  ///
+  /// In zh, this message translates to:
+  /// **'Português (Brasil)'**
+  String get localePt;
 
   /// No description provided for @localEnvChooseTitle.
   ///
@@ -76223,7 +76243,7 @@ class _L10nDelegate extends LocalizationsDelegate<L10n> {
   }
 
   @override
-  bool isSupported(Locale locale) => <String>['en', 'es', 'ja', 'ko', 'ru', 'zh'].contains(locale.languageCode);
+  bool isSupported(Locale locale) => <String>['en', 'es', 'ja', 'ko', 'pt', 'ru', 'zh'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_L10nDelegate old) => false;
@@ -76240,6 +76260,8 @@ L10n lookupL10n(Locale locale) {
       return L10nJa();
     case 'ko':
       return L10nKo();
+    case 'pt':
+      return L10nPt();
     case 'ru':
       return L10nRu();
     case 'zh':

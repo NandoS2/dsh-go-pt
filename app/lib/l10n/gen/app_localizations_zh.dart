@@ -12104,6 +12104,9 @@ class L10nZh extends L10n {
   String get desktopRemoteJoinHive => '加入蜂巢';
 
   @override
+  String get desktopRemoteDisconnectHive => '断开';
+
+  @override
   String get desktopRemoteInHive => '已加入蜂巢';
 
   @override
@@ -16149,16 +16152,6 @@ class L10nZh extends L10n {
   }
 
   @override
-  String hiveRefusedModel(String model, String current) {
-    return '没用上 $model，这段对话还在用 $current。换个模型再试';
-  }
-
-  @override
-  String hiveRefusedModelOnly(String model) {
-    return '没用上 $model。换个模型再试';
-  }
-
-  @override
   String get hiveAfresh => '原来的对话打不开了，换了一个新的接着做';
 
   @override
@@ -16626,7 +16619,66 @@ class L10nZh extends L10n {
   String get roomMemberCwdResetNote => '换目录会开新对话，群里的记录保留';
 
   @override
+  String get roomMemberSave => '保存配置';
+
+  @override
   String get roomMemberRemoveFromDraft => '从列表中移除';
+
+  @override
+  String hiveNewRoomAddAnother(String name) {
+    return '再加一个 $name';
+  }
+
+  @override
+  String hiveRoomSeatLimitReached(int count) {
+    return '每个群最多 $count 位成员';
+  }
+
+  @override
+  String get hivePickExistingDsh => '选择已有 DSH 对话';
+
+  @override
+  String get hiveUseExistingDsh => '沿用已有 DSH 对话';
+
+  @override
+  String get hiveExistingAbout => '加入后，群成员能看到后续消息';
+
+  @override
+  String get hiveExistingReplaceDefaults => '会替换自动选的成员';
+
+  @override
+  String get hiveExistingOccupied => '已在群里';
+
+  @override
+  String get hiveExistingUnavailable => '所选对话已不可用，重新选一个。';
+
+  @override
+  String get hiveReportOlderOutput => '这些文件比任务更早，核对一下版本';
+
+  @override
+  String get hiveReportLaterChange => '完成后又被其他任务改过，核对一下';
+
+  @override
+  String get roomArchiveDone => '归档已完成的任务';
+
+  @override
+  String get roomArchiveTitle => '归档已完成的任务？';
+
+  @override
+  String get roomArchiveConfirm => '归档';
+
+  @override
+  String get roomArchiveBody => '任务会移出看板，记录和文件保留。';
+
+  @override
+  String hiveRefusedModel(String model, String current) {
+    return '没用上 $model，这段对话还在用 $current。换个模型再试';
+  }
+
+  @override
+  String hiveRefusedModelOnly(String model) {
+    return '没用上 $model。换个模型再试';
+  }
 
   @override
   String hiveSeatModelTitle(String name) {
@@ -16679,52 +16731,6 @@ class L10nZh extends L10n {
 
   @override
   String get roomMemberNameAuto => '自动起名';
-
-  @override
-  String hiveNewRoomAddAnother(String name) {
-    return '再加一个 $name';
-  }
-
-  @override
-  String hiveRoomSeatLimitReached(int count) {
-    return '每个群最多 $count 位成员';
-  }
-
-  @override
-  String get hivePickExistingDsh => '选择已有 DSH 对话';
-
-  @override
-  String get hiveUseExistingDsh => '沿用已有 DSH 对话';
-
-  @override
-  String get hiveExistingAbout => '加入后，群成员能看到后续消息';
-
-  @override
-  String get hiveExistingReplaceDefaults => '会替换自动选的成员';
-
-  @override
-  String get hiveExistingOccupied => '已在群里';
-
-  @override
-  String get hiveExistingUnavailable => '所选对话已不可用，重新选一个。';
-
-  @override
-  String get hiveReportOlderOutput => '这些文件比任务更早，核对一下版本';
-
-  @override
-  String get hiveReportLaterChange => '完成后又被其他任务改过，核对一下';
-
-  @override
-  String get roomArchiveDone => '归档已完成的任务';
-
-  @override
-  String get roomArchiveTitle => '归档已完成的任务？';
-
-  @override
-  String get roomArchiveConfirm => '归档';
-
-  @override
-  String get roomArchiveBody => '任务会移出看板，记录和文件保留。';
 
   @override
   String get hiveLaterTitle => '稍后';
@@ -18747,6 +18753,9 @@ class L10nZh extends L10n {
 
   @override
   String get localeKo => '한국어';
+
+  @override
+  String get localePt => 'Português (Brasil)';
 
   @override
   String get localEnvChooseTitle => 'DSH 在哪里运行？';

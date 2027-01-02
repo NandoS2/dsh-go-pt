@@ -12675,6 +12675,9 @@ class L10nEs extends L10n {
   String get desktopRemoteJoinHive => 'Unir a Colmena';
 
   @override
+  String get desktopRemoteDisconnectHive => 'Desconectar';
+
+  @override
   String get desktopRemoteInHive => 'En Colmena';
 
   @override
@@ -16902,16 +16905,6 @@ class L10nEs extends L10n {
   }
 
   @override
-  String hiveRefusedModel(String model, String current) {
-    return 'no pudo usar $model; esta conversación sigue con $current. Elige otro modelo e inténtalo de nuevo';
-  }
-
-  @override
-  String hiveRefusedModelOnly(String model) {
-    return 'no pudo usar $model. Elige otro modelo e inténtalo de nuevo';
-  }
-
-  @override
   String get hiveAfresh => 'perdió la conversación original y sigue en una nueva';
 
   @override
@@ -17393,7 +17386,66 @@ class L10nEs extends L10n {
       'Cambiar de carpeta inicia una conversación nueva; el historial de la sala se conserva';
 
   @override
+  String get roomMemberSave => 'Guardar cambios';
+
+  @override
   String get roomMemberRemoveFromDraft => 'Quitar de la lista';
+
+  @override
+  String hiveNewRoomAddAnother(String name) {
+    return 'Añadir otro $name';
+  }
+
+  @override
+  String hiveRoomSeatLimitReached(int count) {
+    return 'Hasta $count miembros por sala';
+  }
+
+  @override
+  String get hivePickExistingDsh => 'Elegir chats de DSH existentes';
+
+  @override
+  String get hiveUseExistingDsh => 'Usar el chat de DSH seleccionado';
+
+  @override
+  String get hiveExistingAbout => 'Al añadirla, los miembros verán sus próximos mensajes';
+
+  @override
+  String get hiveExistingReplaceDefaults => 'Sustituye a los miembros elegidos automáticamente';
+
+  @override
+  String get hiveExistingOccupied => 'Ya está en un grupo';
+
+  @override
+  String get hiveExistingUnavailable => 'Esa conversación ya no está disponible. Elige otra.';
+
+  @override
+  String get hiveReportOlderOutput => 'Estos archivos son anteriores a la tarea. Revisa la versión';
+
+  @override
+  String get hiveReportLaterChange => 'Otras tareas los cambiaron después. Revísalos';
+
+  @override
+  String get roomArchiveDone => 'Archivar tareas completadas';
+
+  @override
+  String get roomArchiveTitle => '¿Archivar las tareas terminadas?';
+
+  @override
+  String get roomArchiveConfirm => 'Archivar';
+
+  @override
+  String get roomArchiveBody => 'Salen del tablero. El historial y los archivos se conservan.';
+
+  @override
+  String hiveRefusedModel(String model, String current) {
+    return 'no pudo usar $model; esta conversación sigue con $current. Elige otro modelo e inténtalo de nuevo';
+  }
+
+  @override
+  String hiveRefusedModelOnly(String model) {
+    return 'no pudo usar $model. Elige otro modelo e inténtalo de nuevo';
+  }
 
   @override
   String hiveSeatModelTitle(String name) {
@@ -17446,52 +17498,6 @@ class L10nEs extends L10n {
 
   @override
   String get roomMemberNameAuto => 'Nombre automático';
-
-  @override
-  String hiveNewRoomAddAnother(String name) {
-    return 'Añadir otro $name';
-  }
-
-  @override
-  String hiveRoomSeatLimitReached(int count) {
-    return 'Hasta $count miembros por sala';
-  }
-
-  @override
-  String get hivePickExistingDsh => 'Elegir chats de DSH existentes';
-
-  @override
-  String get hiveUseExistingDsh => 'Usar el chat de DSH seleccionado';
-
-  @override
-  String get hiveExistingAbout => 'Al añadirla, los miembros verán sus próximos mensajes';
-
-  @override
-  String get hiveExistingReplaceDefaults => 'Sustituye a los miembros elegidos automáticamente';
-
-  @override
-  String get hiveExistingOccupied => 'Ya está en un grupo';
-
-  @override
-  String get hiveExistingUnavailable => 'Esa conversación ya no está disponible. Elige otra.';
-
-  @override
-  String get hiveReportOlderOutput => 'Estos archivos son anteriores a la tarea. Revisa la versión';
-
-  @override
-  String get hiveReportLaterChange => 'Otras tareas los cambiaron después. Revísalos';
-
-  @override
-  String get roomArchiveDone => 'Archivar tareas completadas';
-
-  @override
-  String get roomArchiveTitle => '¿Archivar las tareas terminadas?';
-
-  @override
-  String get roomArchiveConfirm => 'Archivar';
-
-  @override
-  String get roomArchiveBody => 'Salen del tablero. El historial y los archivos se conservan.';
 
   @override
   String get hiveLaterTitle => 'Más tarde';
@@ -19626,6 +19632,9 @@ class L10nEs extends L10n {
 
   @override
   String get localeKo => '한국어';
+
+  @override
+  String get localePt => 'Português (Brasil)';
 
   @override
   String get localEnvChooseTitle => '¿Dónde debe ejecutarse DSH?';

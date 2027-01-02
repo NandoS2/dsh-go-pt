@@ -12129,6 +12129,9 @@ class L10nKo extends L10n {
   String get desktopRemoteJoinHive => '하이브 합류';
 
   @override
+  String get desktopRemoteDisconnectHive => '연결 해제';
+
+  @override
   String get desktopRemoteInHive => '하이브 연결됨';
 
   @override
@@ -16177,16 +16180,6 @@ class L10nKo extends L10n {
   }
 
   @override
-  String hiveRefusedModel(String model, String current) {
-    return '$model 모델을 사용하지 못했어요. 이 대화는 아직 $current 모델을 쓰고 있어요. 다른 모델로 다시 시도해 주세요';
-  }
-
-  @override
-  String hiveRefusedModelOnly(String model) {
-    return '$model 모델을 사용하지 못했어요. 다른 모델로 다시 시도해 주세요';
-  }
-
-  @override
   String get hiveAfresh => '기존 대화를 열지 못해 새 대화에서 이어서 진행해요';
 
   @override
@@ -16655,7 +16648,66 @@ class L10nKo extends L10n {
   String get roomMemberCwdResetNote => '폴더를 바꾸면 새 대화가 열려요. 룸 기록은 남아요';
 
   @override
+  String get roomMemberSave => '설정 저장';
+
+  @override
   String get roomMemberRemoveFromDraft => '목록에서 제거';
+
+  @override
+  String hiveNewRoomAddAnother(String name) {
+    return '$name 하나 더 추가';
+  }
+
+  @override
+  String hiveRoomSeatLimitReached(int count) {
+    return '룸당 최대 $count명까지 추가할 수 있어요';
+  }
+
+  @override
+  String get hivePickExistingDsh => '기존 DSH 대화 선택';
+
+  @override
+  String get hiveUseExistingDsh => '선택한 DSH 대화 사용';
+
+  @override
+  String get hiveExistingAbout => '추가하면 이후 메시지를 멤버가 볼 수 있어요';
+
+  @override
+  String get hiveExistingReplaceDefaults => '자동으로 고른 멤버를 대신해요';
+
+  @override
+  String get hiveExistingOccupied => '이미 그룹에 참여 중';
+
+  @override
+  String get hiveExistingUnavailable => '고른 대화를 더는 쓸 수 없어요. 다시 골라 주세요.';
+
+  @override
+  String get hiveReportOlderOutput => '작업보다 오래된 파일이에요. 버전을 확인해 주세요';
+
+  @override
+  String get hiveReportLaterChange => '완료 후 다른 작업이 바꿨어요. 다시 확인해 주세요';
+
+  @override
+  String get roomArchiveDone => '완료된 작업 보관';
+
+  @override
+  String get roomArchiveTitle => '완료한 작업을 보관할까요?';
+
+  @override
+  String get roomArchiveConfirm => '보관';
+
+  @override
+  String get roomArchiveBody => '보드에서 빠지고 기록과 파일은 남아요.';
+
+  @override
+  String hiveRefusedModel(String model, String current) {
+    return '$model 모델을 사용하지 못했어요. 이 대화는 아직 $current 모델을 쓰고 있어요. 다른 모델로 다시 시도해 주세요';
+  }
+
+  @override
+  String hiveRefusedModelOnly(String model) {
+    return '$model 모델을 사용하지 못했어요. 다른 모델로 다시 시도해 주세요';
+  }
 
   @override
   String hiveSeatModelTitle(String name) {
@@ -16708,52 +16760,6 @@ class L10nKo extends L10n {
 
   @override
   String get roomMemberNameAuto => '자동 이름';
-
-  @override
-  String hiveNewRoomAddAnother(String name) {
-    return '$name 하나 더 추가';
-  }
-
-  @override
-  String hiveRoomSeatLimitReached(int count) {
-    return '룸당 최대 $count명까지 추가할 수 있어요';
-  }
-
-  @override
-  String get hivePickExistingDsh => '기존 DSH 대화 선택';
-
-  @override
-  String get hiveUseExistingDsh => '선택한 DSH 대화 사용';
-
-  @override
-  String get hiveExistingAbout => '추가하면 이후 메시지를 멤버가 볼 수 있어요';
-
-  @override
-  String get hiveExistingReplaceDefaults => '자동으로 고른 멤버를 대신해요';
-
-  @override
-  String get hiveExistingOccupied => '이미 그룹에 참여 중';
-
-  @override
-  String get hiveExistingUnavailable => '고른 대화를 더는 쓸 수 없어요. 다시 골라 주세요.';
-
-  @override
-  String get hiveReportOlderOutput => '작업보다 오래된 파일이에요. 버전을 확인해 주세요';
-
-  @override
-  String get hiveReportLaterChange => '완료 후 다른 작업이 바꿨어요. 다시 확인해 주세요';
-
-  @override
-  String get roomArchiveDone => '완료된 작업 보관';
-
-  @override
-  String get roomArchiveTitle => '완료한 작업을 보관할까요?';
-
-  @override
-  String get roomArchiveConfirm => '보관';
-
-  @override
-  String get roomArchiveBody => '보드에서 빠지고 기록과 파일은 남아요.';
 
   @override
   String get hiveLaterTitle => '나중에';
@@ -18780,6 +18786,9 @@ class L10nKo extends L10n {
 
   @override
   String get localeKo => '한국어';
+
+  @override
+  String get localePt => 'Português (Brasil)';
 
   @override
   String get localEnvChooseTitle => 'DSH를 어디에서 실행할까요?';

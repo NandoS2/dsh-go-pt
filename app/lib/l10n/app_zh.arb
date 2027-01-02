@@ -2236,6 +2236,22 @@
   "peersWorkAdd": "列出要做的事",
   "peersWorkStep": "报了进度",
   "peersWorkLook": "看看群里的任务",
+  "peersOwnWords": "原话",
+  "peersLook": "只看",
+  "peersChange": "可修改",
+  "peersPublish": "可发布",
+  "peersShared": "可回看对话",
+  "peersToolLater": "稍后",
+  "peersLaterAsk": "稍后问 {agent}",
+  "@peersLaterAsk": {
+    "placeholders": {
+      "agent": {
+        "type": "String"
+      }
+    }
+  },
+  "peersLaterTell": "发出通知",
+  "peersLaterCancel": "取消稍后的事",
   "agentSettingsTitle": "Agent 设置",
   "agentSettingsEntryHint": "登录、API Key 和新对话默认值",
   "agentSettingsSignInGroup": "账号与登录",
@@ -2434,6 +2450,9 @@
   "agentLimitsTitle": "运行与回收",
   "agentLimitsIdle": "空闲多久后结束",
   "agentLimitsIdleNow": "立即",
+  "agentLimitsIdleNever": "永不",
+  "agentLimitsIdleNeverHint": "同时运行的对话满了，仍会先结束最久没用的",
+  "agentLimitsIdleNeverUnsupported": "这台主机还不支持「永不」，更新主机上的 DSH Go 后再试",
   "agentLimitsIdleMinutes": "{minutes, plural, other{{minutes} 分钟}}",
   "@agentLimitsIdleMinutes": {
     "placeholders": {
@@ -5029,6 +5048,26 @@
   "chatMediaOnly": "只看图片、音频和视频",
   "chatCommandViewSummary": "查看压缩摘要",
   "agentWakeForImages": "唤醒会话查看图片",
+  "chatImagePrevious": "上一张图片",
+  "chatImageNext": "下一张图片",
+  "chatImageAsk": "就这张图提问",
+  "chatImageMarkUp": "圈画",
+  "chatImageMarkPen": "画笔",
+  "chatImageMarkCircle": "圆圈",
+  "chatImageMarkArrow": "箭头",
+  "chatImageMarkText": "文字",
+  "chatImageMarkColor": "颜色",
+  "chatImageMarkUndo": "撤销",
+  "chatImageMarkRedo": "重做",
+  "chatImageMarkDone": "放进输入框",
+  "chatImageCount": "{count, plural, other{{count} 张图片}}",
+  "@chatImageCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "commonCancel": "取消",
   "commonRetry": "重试",
   "commonClose": "关闭",
@@ -7304,6 +7343,38 @@
   "desktopPairScopeRelay": "已附带自建中继，可跨网连接",
   "desktopPairScopeLanWithRemote": "二维码限局域网，跨网走 DSH Remote",
   "desktopNextIntro": "在 DSH NEXT 设置里开启浏览器访问，复制本机登录链接，再点粘贴",
+  "desktopControl": "控制",
+  "desktopControlling": "正在控制",
+  "desktopBackToThisComputer": "回到这台电脑",
+  "desktopSwitchComputer": "切换电脑",
+  "desktopManageDevices": "管理设备",
+  "desktopPairedComputers": "已配对的电脑",
+  "desktopControlSignedOut": "在「设备」里登录 DSH Remote，就能控制同账号的其他电脑",
+  "desktopControlPreparing": "正在准备，稍后就能控制其他电脑",
+  "desktopControlOutdated": "这台电脑上的主机版本太旧，还不能控制其他电脑。更新并重新打开 DSH Go 后再试",
+  "desktopControlUnlisted": "没能读到账号里的电脑",
+  "desktopSwitcherRemote": "正在控制远程电脑 {name}，{status}。切换电脑",
+  "@desktopSwitcherRemote": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "desktopSwitcherHere": "正在使用这台电脑 {name}，{status}。切换电脑",
+  "@desktopSwitcherHere": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "status": {
+        "type": "String"
+      }
+    }
+  },
   "macAutoStartHint": "登录时在后台启动",
   "macCloseToMenuBar": "关闭窗口后继续运行",
   "macCloseToMenuBarHint": "关窗后留在菜单栏，关闭此项则直接退出",
@@ -10269,6 +10340,98 @@
   "roomArchiveTitle": "归档已完成的任务？",
   "roomArchiveConfirm": "归档",
   "roomArchiveBody": "任务会移出看板，记录和文件保留。",
+  "hiveRefusedModel": "没用上 {model}，这段对话还在用 {current}。换个模型再试",
+  "@hiveRefusedModel": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      },
+      "current": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveRefusedModelOnly": "没用上 {model}。换个模型再试",
+  "@hiveRefusedModelOnly": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveSeatModelTitle": "{name} 的模型",
+  "@hiveSeatModelTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveSeatModelSemantics": "{name}的模型：{model}",
+  "@hiveSeatModelSemantics": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveModelDefaultOwn": "由它自己决定",
+  "hiveModelDefaultLater": "现在的对话不变，换新对话后才用默认模型",
+  "hiveEffortDefault": "默认是「{level}」",
+  "@hiveEffortDefault": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveModelsLoading": "正在读取模型，第一次可能要等一会儿",
+  "hiveModelsFailed": "没能读到模型清单",
+  "hiveModelsTooOld": "这台设备版本太旧，更新后才能选模型",
+  "hiveModelsAway": "这台设备没连上，连上后才能选模型",
+  "hiveModelNotListed": "不在现在的清单里",
+  "hiveModelsNotInstalled": "这台设备上没找到 {agent}，装好后再试",
+  "@hiveModelsNotInstalled": {
+    "placeholders": {
+      "agent": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveModelsSignIn": "{agent} 在这台设备上还没登录，登录后再试",
+  "@hiveModelsSignIn": {
+    "placeholders": {
+      "agent": {
+        "type": "String"
+      }
+    }
+  },
+  "roomMemberMore": "昵称和工作目录",
+  "roomMemberNameAuto": "自动起名",
+  "hiveLaterTitle": "稍后",
+  "hiveLaterAfter": "等{name}做完",
+  "@hiveLaterAfter": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveLaterGoing": "进行中",
+  "hiveLaterInterrupted": "已中断",
+  "hiveCardCores": "{count} 核",
+  "@hiveCardCores": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hiveCardBuilds": "可构建",
+  "hiveCardTools": "工具",
   "hostDetailsConnectionType": "连接方式",
   "hostDetailsSshNetworkHint": "SSH 隧道连接，不测延迟",
   "hubSessionDetails": "对话详情",
@@ -15970,6 +16133,8 @@
   },
   "remoteSwitchToPhone": "切回本机",
   "remoteSignInAgain": "重新登录",
+  "remoteEnrollFailed": "这个 App 没能跟着这台电脑登录，稍后会自动重试",
+  "remoteSignInOnDevices": "登录在「设备」页，登录后就能控制同账号的其他电脑",
   "remoteHostSettings": "主机设置",
   "remoteReconnect": "重新连接",
   "remoteReconnectingEllipsis": "重新连接中…",
@@ -25684,170 +25849,5 @@
   "workspaceRecoverySaveFailed": "没能切换，引擎没有重启。看看日志后重试。",
   "workspaceRecoveryFailed": "操作未完成，看看引擎日志后重试。",
   "workspaceRecoveryEnableAsk": "改用救援索引？",
-  "workspaceRecoveryDisableAsk": "改回原索引？",
-  "peersOwnWords": "原话",
-  "peersLook": "只看",
-  "peersChange": "可修改",
-  "peersPublish": "可发布",
-  "peersShared": "可回看对话",
-  "peersToolLater": "稍后",
-  "peersLaterAsk": "稍后问 {agent}",
-  "@peersLaterAsk": {
-    "placeholders": {
-      "agent": {
-        "type": "String"
-      }
-    }
-  },
-  "peersLaterTell": "发出通知",
-  "peersLaterCancel": "取消稍后的事",
-  "agentLimitsIdleNever": "永不",
-  "agentLimitsIdleNeverHint": "同时运行的对话满了，仍会先结束最久没用的",
-  "agentLimitsIdleNeverUnsupported": "这台主机还不支持「永不」，更新主机上的 DSH Go 后再试",
-  "chatImagePrevious": "上一张图片",
-  "chatImageNext": "下一张图片",
-  "chatImageAsk": "就这张图提问",
-  "chatImageMarkUp": "圈画",
-  "chatImageMarkPen": "画笔",
-  "chatImageMarkCircle": "圆圈",
-  "chatImageMarkArrow": "箭头",
-  "chatImageMarkText": "文字",
-  "chatImageMarkColor": "颜色",
-  "chatImageMarkUndo": "撤销",
-  "chatImageMarkRedo": "重做",
-  "chatImageMarkDone": "放进输入框",
-  "chatImageCount": "{count, plural, other{{count} 张图片}}",
-  "@chatImageCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "desktopControl": "控制",
-  "desktopControlling": "正在控制",
-  "desktopBackToThisComputer": "回到这台电脑",
-  "desktopSwitchComputer": "切换电脑",
-  "desktopManageDevices": "管理设备",
-  "desktopPairedComputers": "已配对的电脑",
-  "desktopControlSignedOut": "在「设备」里登录 DSH Remote，就能控制同账号的其他电脑",
-  "desktopControlPreparing": "正在准备，稍后就能控制其他电脑",
-  "desktopControlOutdated": "这台电脑上的主机版本太旧，还不能控制其他电脑。更新并重新打开 DSH Go 后再试",
-  "desktopControlUnlisted": "没能读到账号里的电脑",
-  "desktopSwitcherRemote": "正在控制远程电脑 {name}，{status}。切换电脑",
-  "@desktopSwitcherRemote": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      },
-      "status": {
-        "type": "String"
-      }
-    }
-  },
-  "desktopSwitcherHere": "正在使用这台电脑 {name}，{status}。切换电脑",
-  "@desktopSwitcherHere": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      },
-      "status": {
-        "type": "String"
-      }
-    }
-  },
-  "hiveRefusedModel": "没用上 {model}，这段对话还在用 {current}。换个模型再试",
-  "@hiveRefusedModel": {
-    "placeholders": {
-      "model": {
-        "type": "String"
-      },
-      "current": {
-        "type": "String"
-      }
-    }
-  },
-  "hiveRefusedModelOnly": "没用上 {model}。换个模型再试",
-  "@hiveRefusedModelOnly": {
-    "placeholders": {
-      "model": {
-        "type": "String"
-      }
-    }
-  },
-  "hiveSeatModelTitle": "{name} 的模型",
-  "@hiveSeatModelTitle": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
-  "hiveSeatModelSemantics": "{name}的模型：{model}",
-  "@hiveSeatModelSemantics": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      },
-      "model": {
-        "type": "String"
-      }
-    }
-  },
-  "hiveModelDefaultOwn": "由它自己决定",
-  "hiveModelDefaultLater": "现在的对话不变，换新对话后才用默认模型",
-  "hiveEffortDefault": "默认是「{level}」",
-  "@hiveEffortDefault": {
-    "placeholders": {
-      "level": {
-        "type": "String"
-      }
-    }
-  },
-  "hiveModelsLoading": "正在读取模型，第一次可能要等一会儿",
-  "hiveModelsFailed": "没能读到模型清单",
-  "hiveModelsTooOld": "这台设备版本太旧，更新后才能选模型",
-  "hiveModelsAway": "这台设备没连上，连上后才能选模型",
-  "hiveModelNotListed": "不在现在的清单里",
-  "hiveModelsNotInstalled": "这台设备上没找到 {agent}，装好后再试",
-  "@hiveModelsNotInstalled": {
-    "placeholders": {
-      "agent": {
-        "type": "String"
-      }
-    }
-  },
-  "hiveModelsSignIn": "{agent} 在这台设备上还没登录，登录后再试",
-  "@hiveModelsSignIn": {
-    "placeholders": {
-      "agent": {
-        "type": "String"
-      }
-    }
-  },
-  "roomMemberMore": "昵称和工作目录",
-  "roomMemberNameAuto": "自动起名",
-  "hiveLaterTitle": "稍后",
-  "hiveLaterAfter": "等{name}做完",
-  "@hiveLaterAfter": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
-  "hiveLaterGoing": "进行中",
-  "hiveLaterInterrupted": "已中断",
-  "hiveCardCores": "{count} 核",
-  "@hiveCardCores": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "hiveCardBuilds": "可构建",
-  "hiveCardTools": "工具",
-  "remoteEnrollFailed": "这个 App 没能跟着这台电脑登录，稍后会自动重试",
-  "remoteSignInOnDevices": "登录在「设备」页，登录后就能控制同账号的其他电脑"
+  "workspaceRecoveryDisableAsk": "改回原索引？"
 }

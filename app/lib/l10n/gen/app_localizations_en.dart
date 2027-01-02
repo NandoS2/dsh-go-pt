@@ -12552,6 +12552,9 @@ class L10nEn extends L10n {
   String get desktopRemoteJoinHive => 'Join Hive';
 
   @override
+  String get desktopRemoteDisconnectHive => 'Disconnect';
+
+  @override
   String get desktopRemoteInHive => 'In Hive';
 
   @override
@@ -16732,16 +16735,6 @@ class L10nEn extends L10n {
   }
 
   @override
-  String hiveRefusedModel(String model, String current) {
-    return 'could not use $model; this chat is still on $current. Pick another model and try again';
-  }
-
-  @override
-  String hiveRefusedModelOnly(String model) {
-    return 'could not use $model. Pick another model and try again';
-  }
-
-  @override
   String get hiveAfresh => 'lost its conversation and goes on in a new one';
 
   @override
@@ -17214,7 +17207,66 @@ class L10nEn extends L10n {
   String get roomMemberCwdResetNote => 'A new folder starts a fresh chat; the room\'s history stays';
 
   @override
+  String get roomMemberSave => 'Save changes';
+
+  @override
   String get roomMemberRemoveFromDraft => 'Remove from list';
+
+  @override
+  String hiveNewRoomAddAnother(String name) {
+    return 'Add another $name';
+  }
+
+  @override
+  String hiveRoomSeatLimitReached(int count) {
+    return 'Up to $count members per room';
+  }
+
+  @override
+  String get hivePickExistingDsh => 'Choose existing DSH chats';
+
+  @override
+  String get hiveUseExistingDsh => 'Use the selected DSH chat';
+
+  @override
+  String get hiveExistingAbout => 'Once added, members can read its later messages';
+
+  @override
+  String get hiveExistingReplaceDefaults => 'Replaces the members picked for you';
+
+  @override
+  String get hiveExistingOccupied => 'Already in a group';
+
+  @override
+  String get hiveExistingUnavailable => 'That chat is no longer available. Pick another.';
+
+  @override
+  String get hiveReportOlderOutput => 'These files are older than the task. Check the version';
+
+  @override
+  String get hiveReportLaterChange => 'Changed by other tasks since. Check again';
+
+  @override
+  String get roomArchiveDone => 'Archive completed tasks';
+
+  @override
+  String get roomArchiveTitle => 'Archive finished tasks?';
+
+  @override
+  String get roomArchiveConfirm => 'Archive';
+
+  @override
+  String get roomArchiveBody => 'They leave the board. History and files stay.';
+
+  @override
+  String hiveRefusedModel(String model, String current) {
+    return 'could not use $model; this chat is still on $current. Pick another model and try again';
+  }
+
+  @override
+  String hiveRefusedModelOnly(String model) {
+    return 'could not use $model. Pick another model and try again';
+  }
 
   @override
   String hiveSeatModelTitle(String name) {
@@ -17267,52 +17319,6 @@ class L10nEn extends L10n {
 
   @override
   String get roomMemberNameAuto => 'Automatic name';
-
-  @override
-  String hiveNewRoomAddAnother(String name) {
-    return 'Add another $name';
-  }
-
-  @override
-  String hiveRoomSeatLimitReached(int count) {
-    return 'Up to $count members per room';
-  }
-
-  @override
-  String get hivePickExistingDsh => 'Choose existing DSH chats';
-
-  @override
-  String get hiveUseExistingDsh => 'Use the selected DSH chat';
-
-  @override
-  String get hiveExistingAbout => 'Once added, members can read its later messages';
-
-  @override
-  String get hiveExistingReplaceDefaults => 'Replaces the members picked for you';
-
-  @override
-  String get hiveExistingOccupied => 'Already in a group';
-
-  @override
-  String get hiveExistingUnavailable => 'That chat is no longer available. Pick another.';
-
-  @override
-  String get hiveReportOlderOutput => 'These files are older than the task. Check the version';
-
-  @override
-  String get hiveReportLaterChange => 'Changed by other tasks since. Check again';
-
-  @override
-  String get roomArchiveDone => 'Archive completed tasks';
-
-  @override
-  String get roomArchiveTitle => 'Archive finished tasks?';
-
-  @override
-  String get roomArchiveConfirm => 'Archive';
-
-  @override
-  String get roomArchiveBody => 'They leave the board. History and files stay.';
 
   @override
   String get hiveLaterTitle => 'Later';
@@ -19427,6 +19433,9 @@ class L10nEn extends L10n {
 
   @override
   String get localeKo => '한국어';
+
+  @override
+  String get localePt => 'Português (Brasil)';
 
   @override
   String get localEnvChooseTitle => 'Where should DSH run?';

@@ -13033,6 +13033,9 @@ class L10nRu extends L10n {
   String get desktopRemoteJoinHive => 'В Улей';
 
   @override
+  String get desktopRemoteDisconnectHive => 'Отключить';
+
+  @override
   String get desktopRemoteInHive => 'В Улье';
 
   @override
@@ -17392,16 +17395,6 @@ class L10nRu extends L10n {
   }
 
   @override
-  String hiveRefusedModel(String model, String current) {
-    return 'не удалось использовать $model; в этом чате по-прежнему $current. Выберите другую модель и попробуйте снова';
-  }
-
-  @override
-  String hiveRefusedModelOnly(String model) {
-    return 'не удалось использовать $model. Выберите другую модель и попробуйте снова';
-  }
-
-  @override
   String get hiveAfresh => 'потерял прежний чат и продолжает в новом';
 
   @override
@@ -17894,7 +17887,66 @@ class L10nRu extends L10n {
   String get roomMemberCwdResetNote => 'Новая папка — новый чат; история комнаты останется';
 
   @override
+  String get roomMemberSave => 'Сохранить';
+
+  @override
   String get roomMemberRemoveFromDraft => 'Убрать из списка';
+
+  @override
+  String hiveNewRoomAddAnother(String name) {
+    return 'Добавить ещё $name';
+  }
+
+  @override
+  String hiveRoomSeatLimitReached(int count) {
+    return 'До $count участников в комнате';
+  }
+
+  @override
+  String get hivePickExistingDsh => 'Выбрать существующие чаты DSH';
+
+  @override
+  String get hiveUseExistingDsh => 'Использовать выбранный чат DSH';
+
+  @override
+  String get hiveExistingAbout => 'После добавления участники увидят новые сообщения';
+
+  @override
+  String get hiveExistingReplaceDefaults => 'Заменит участников, выбранных автоматически';
+
+  @override
+  String get hiveExistingOccupied => 'Уже в группе';
+
+  @override
+  String get hiveExistingUnavailable => 'Этот чат больше недоступен. Выберите другой.';
+
+  @override
+  String get hiveReportOlderOutput => 'Эти файлы старше задачи. Проверьте версию';
+
+  @override
+  String get hiveReportLaterChange => 'Позже изменены другими задачами. Проверьте снова';
+
+  @override
+  String get roomArchiveDone => 'Архивировать выполненные задачи';
+
+  @override
+  String get roomArchiveTitle => 'Архивировать завершённые задачи?';
+
+  @override
+  String get roomArchiveConfirm => 'В архив';
+
+  @override
+  String get roomArchiveBody => 'Они уйдут с доски. История и файлы останутся.';
+
+  @override
+  String hiveRefusedModel(String model, String current) {
+    return 'не удалось использовать $model; в этом чате по-прежнему $current. Выберите другую модель и попробуйте снова';
+  }
+
+  @override
+  String hiveRefusedModelOnly(String model) {
+    return 'не удалось использовать $model. Выберите другую модель и попробуйте снова';
+  }
 
   @override
   String hiveSeatModelTitle(String name) {
@@ -17947,52 +17999,6 @@ class L10nRu extends L10n {
 
   @override
   String get roomMemberNameAuto => 'Имя автоматически';
-
-  @override
-  String hiveNewRoomAddAnother(String name) {
-    return 'Добавить ещё $name';
-  }
-
-  @override
-  String hiveRoomSeatLimitReached(int count) {
-    return 'До $count участников в комнате';
-  }
-
-  @override
-  String get hivePickExistingDsh => 'Выбрать существующие чаты DSH';
-
-  @override
-  String get hiveUseExistingDsh => 'Использовать выбранный чат DSH';
-
-  @override
-  String get hiveExistingAbout => 'После добавления участники увидят новые сообщения';
-
-  @override
-  String get hiveExistingReplaceDefaults => 'Заменит участников, выбранных автоматически';
-
-  @override
-  String get hiveExistingOccupied => 'Уже в группе';
-
-  @override
-  String get hiveExistingUnavailable => 'Этот чат больше недоступен. Выберите другой.';
-
-  @override
-  String get hiveReportOlderOutput => 'Эти файлы старше задачи. Проверьте версию';
-
-  @override
-  String get hiveReportLaterChange => 'Позже изменены другими задачами. Проверьте снова';
-
-  @override
-  String get roomArchiveDone => 'Архивировать выполненные задачи';
-
-  @override
-  String get roomArchiveTitle => 'Архивировать завершённые задачи?';
-
-  @override
-  String get roomArchiveConfirm => 'В архив';
-
-  @override
-  String get roomArchiveBody => 'Они уйдут с доски. История и файлы останутся.';
 
   @override
   String get hiveLaterTitle => 'Позже';
@@ -20184,6 +20190,9 @@ class L10nRu extends L10n {
 
   @override
   String get localeKo => '한국어';
+
+  @override
+  String get localePt => 'Português (Brasil)';
 
   @override
   String get localEnvChooseTitle => 'Где запускать DSH?';

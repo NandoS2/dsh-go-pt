@@ -621,5 +621,76 @@
   "roomArchiveDone": "Arquivar tarefas concluídas",
   "roomArchiveBody": "Remova as tarefas concluídas do quadro. A sala mantém seu histórico, resultados e arquivos.",
   "roomArchiveTitle": "Arquivar tarefas concluídas?",
-  "roomArchiveConfirm": "Arquivar"
+  "roomArchiveConfirm": "Arquivar",
+  "hiveRefusedModel": "could not use {model}; this chat is still on {current}. Pick another model and try again",
+  "@hiveRefusedModel": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      },
+      "current": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveRefusedModelOnly": "could not use {model}. Pick another model and try again",
+  "@hiveRefusedModelOnly": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveSeatModelTitle": "{name} model",
+  "@hiveSeatModelTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveSeatModelSemantics": "{name} model: {model}",
+  "@hiveSeatModelSemantics": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveModelDefaultOwn": "Its own choice",
+  "hiveModelDefaultLater": "The open chat stays as it is; a fresh chat uses the default",
+  "hiveEffortDefault": "Default is {level}",
+  "@hiveEffortDefault": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveModelsLoading": "Reading the models, the first time can take a while",
+  "hiveModelsFailed": "Couldn't read the model list",
+  "hiveModelsTooOld": "This device needs an update before you can pick a model",
+  "hiveModelsAway": "This device is out of reach; connect it to pick a model",
+  "hiveModelNotListed": "Not on the current list",
+  "hiveModelsNotInstalled": "{agent} wasn't found on this device; install it and try again",
+  "@hiveModelsNotInstalled": {
+    "placeholders": {
+      "agent": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveModelsSignIn": "{agent} isn't signed in on this device; sign in and try again",
+  "@hiveModelsSignIn": {
+    "placeholders": {
+      "agent": {
+        "type": "String"
+      }
+    }
+  },
+  "roomMemberMore": "Name and folder",
+  "roomMemberNameAuto": "Automatic name"
 }

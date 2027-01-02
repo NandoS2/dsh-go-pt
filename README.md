@@ -118,14 +118,21 @@
 
 ## Instalação
 
-- **Android (8.0+):** baixe o APK `arm64` em [GitHub Releases](https://github.com/ccch1mneyyy/dsh-go/releases/latest) ou em [go.chimneys.ai](https://go.chimneys.ai/download) (com atualização dentro do app). O APK exige Android com suporte a `arm64-v8a`. Aparelhos com sistema apenas `armeabi-v7a` (32 bits) não conseguem instalá-lo.
-  - Se o instalador informar `PackageInfo is null`, verifique se é Android 8.0 ou superior e se tem suporte a `arm64-v8a`. Compare o tamanho do arquivo com o APK do release e baixe de novo se estiver incompleto. Se ainda falhar, relate o modelo do aparelho, a versão do sistema, o nome do APK e uma captura do erro. Mantenha a instalação anterior para preservar os dados locais.
-- **iOS (15.0+):** baixe `*-ios-unsigned.ipa` nos Releases e assine você mesmo, ou compile a partir do código conforme [app/ios/README.md](app/ios/README.md).
-- **HarmonyOS (7.0 / API 26+):** baixe `*-ohos-unsigned.hap` nos Releases e instale manualmente ([guia do primeiro aparelho](docs/design/harmonyos/first-device.md) · [app/ohos/README.md](app/ohos/README.md)).
-- **Windows (x64):** baixe `dsh-go-windows-x64-*.zip`, descompacte e execute (inclui Node 22 e o runtime do VC++; leia o QR code do celular para parear na LAN).
-- **macOS (13+):** baixe `dsh-go-macos-arm64-*.dmg` (Apple silicon) ou `dsh-go-macos-x64-*.dmg` (Intel) e arraste o DSH Go para Aplicativos. A compilação não é notarizada pela Apple: se o primeiro lançamento for bloqueado, escolha **Abrir mesmo assim** em Ajustes do Sistema › Privacidade e Segurança. Inclui Node 22 e npm; atualiza a si mesmo dentro do app.
-- **Linux (x64):** baixe `dsh-go-linux-x64-*.AppImage` (pacote único executável; `chmod +x` ou permita a execução e lance direto — inclui Node 22 e as bibliotecas de bandeja/segredo, sem exigir `libfuse2`) ou descompacte `dsh-go-linux-x64-*.tar.gz` e execute `./dsh_go` (opcional: `./install-linux.sh` para lançador e ícone no menu de aplicativos).
-- **NixOS / Nix (Linux x86_64)** — com flakes habilitados, rode `nix run .#dsh-go` na raiz do repositório, ou instale o lançador e a entrada de desktop com `nix profile add .#dsh-go`. O flake empacota o [release Linux 2.3.0](https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.3.0). Edições locais não fazem parte desse binário.
+- **Android (8.0+):** Get the `arm64` APK from [GitHub Releases](https://github.com/ccch1mneyyy/dsh-go/releases/latest) or [go.chimneys.ai](https://go.chimneys.ai/download) (supports in-app updates). The APK requires Android with `arm64-v8a` support. Devices running a 32-bit-only `armeabi-v7a` system cannot install it.
+  - If the installer reports `PackageInfo is null`, check for Android 8.0 or later and `arm64-v8a` support. Compare the file size with the release APK and download it again if incomplete. If installation still fails, report the phone model, OS version, APK filename and an error screenshot. Keep the previous installation to preserve local data.
+- **iOS (15.0+):** Download `*-ios-unsigned.ipa` from Releases and self-sign, or build from source via [app/ios/README.md](app/ios/README.md).
+- **HarmonyOS (7.0 / API 26+):** Download `*-ohos-unsigned.hap` from Releases and sideload ([first-device guide](docs/design/harmonyos/first-device.md) · [app/ohos/README.md](app/ohos/README.md)).
+- **Windows (x64):** Download `dsh-go-windows-x64-*.zip`, unzip, and run (includes Node 22 and the VC++ runtime; scan the QR code from your phone to pair over LAN).
+- **macOS (13+):** Download `dsh-go-macos-arm64-*.dmg` (Apple silicon) or `dsh-go-macos-x64-*.dmg` (Intel) and drag DSH Go into Applications. The build is not notarized by Apple: after the first launch is blocked, choose **Open Anyway** in System Settings › Privacy & Security. Bundles Node 22 and npm; updates itself in the app.
+- **Linux (x64):** Download `dsh-go-linux-x64-*.AppImage` (single-file runnable package; `chmod +x` or allow execution and launch directly — bundles Node 22 and tray/secret runtime libs, no `libfuse2` required) or unpack `dsh-go-linux-x64-*.tar.gz` and run `./dsh_go` (optional `./install-linux.sh` for app-menu launcher/icon).
+- **NixOS / Nix (x86_64 Linux)** — With flakes enabled, run `nix run .#dsh-go` from the repository root, or install the launcher and desktop entry with `nix profile add .#dsh-go`. The flake wraps the pinned [Linux 2.3.0 release](https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.3.0). Local edits are not part of that binary.
+
+  To try a different AppImage (including one you built with `tooling/build-desktop-linux.sh --format appimage --out dist`), see the [NixOS AppImage guide](https://wiki.nixos.org/wiki/AppImage). Replace the example path with your file's actual path.
+
+  ```sh
+  nix-shell -p appimage-run
+  appimage-run ./dist/dsh-go-linux-x64-VERSION.AppImage
+  ```
 
   Para experimentar outro AppImage (inclusive um que você gerou com `tooling/build-desktop-linux.sh --format appimage --out dist`), veja o [guia de AppImage no NixOS](https://wiki.nixos.org/wiki/AppImage). Troque o caminho de exemplo pelo caminho real do seu arquivo.
 
@@ -149,22 +156,22 @@ bash runtime/build-runtime.sh arm64-v8a
 bash tooling/build-apk.sh -f arm64 --no-companion
 ```
 
-Para Android x86_64, compile um APK somente remoto, sem o runtime local. As duas chaves de compatibilidade abaixo são opcionais.
+For x86_64 Android, build a remote-only APK without the local runtime. Both compatibility switches below are optional.
 
 ```bash
 bash tooling/build-apk.sh --debug -f x64 --remote-only --no-companion -- \
   --dart-define=DSH_WIDE_LANDSCAPE=true --dart-define=DSH_X64_SKIA=true
 ```
 
-`DSH_WIDE_LANDSCAPE` usa os pontos de quebra de largura habituais mesmo abaixo de 480 pixels lógicos de altura. `DSH_X64_SKIA` usa Skia em x64 para aparelhos com artefatos de renderização Vulkan. O motor Flutter atual avisa que desativar o Impeller está obsoleto. Teste de novo no aparelho alvo depois de atualizar o Flutter. Para um APK com motor local, rode primeiro `bash runtime/build-runtime.sh x86_64` e omita `--remote-only`.
+`DSH_WIDE_LANDSCAPE` uses the usual width breakpoints even below 480 logical pixels in height. `DSH_X64_SKIA` uses Skia on x64 for devices with Vulkan rendering artifacts. The current Flutter engine warns that opting out of Impeller is deprecated. Retest on the target device after a Flutter upgrade. For an APK with a local engine, first run `bash runtime/build-runtime.sh x86_64` and omit `--remote-only`.
 
-Para chat remoto, rode `bash tooling/build-apk.sh --debug --remote-chat --no-companion` para compilar o **DSH Go Chat**. Ele instala separadamente e deixa de fora o motor local, o controle do aparelho, as sobreposições, o acesso a notificações e a instalação de APK dentro do app. Conexões remotas, notificações de chat, câmera e entrada de voz continuam disponíveis. Veja as [notas de build](docs/release.md) para atualizações e permissões.
+For remote chat, run `bash tooling/build-apk.sh --debug --remote-chat --no-companion` to build **DSH Go Chat**. It installs separately and leaves out the local engine, device control, overlays, notification access and in-app APK installation. Remote connections, chat notifications, the camera and voice input remain available. See [build notes](docs/release.md) for updates and permissions.
 
-- **iOS** (macOS + Xcode): execute `tooling/ios/prepare-engine.sh` e compile em `app/` ([app/ios/README.md](app/ios/README.md)).
-- **HarmonyOS**: veja [app/ohos/README.md](app/ohos/README.md) e o [guia do primeiro aparelho](docs/design/harmonyos/first-device.md).
-- **Desktop Windows**: veja `tooling/build-desktop.ps1` e [docs/design/desktop.md](docs/design/desktop.md).
-- **Desktop macOS**: com Flutter 3.47.7 e Xcode instalados, execute `tooling/build-desktop-macos.sh --out dist` para gerar um `.dmg` por chip (veja [docs/design/desktop.md](docs/design/desktop.md)).
-- **Desktop Linux (x64)**: instale as dependências de compilação do GTK3 listadas em [CONTRIBUTING.en.md](CONTRIBUTING.en.md), execute `tooling/build-desktop-linux.sh --out dist` e inicie `dsh-go-linux-x64-*.AppImage` diretamente (ou descompacte o `.tar.gz` e rode `./dsh_go`; veja [docs/design/desktop.md](docs/design/desktop.md)).
+- **iOS** (macOS + Xcode): run `tooling/ios/prepare-engine.sh`, then build under `app/` ([app/ios/README.md](app/ios/README.md)).
+- **HarmonyOS**: see [app/ohos/README.md](app/ohos/README.md) and the [first-device guide](docs/design/harmonyos/first-device.md).
+- **Windows Desktop**: see `tooling/build-desktop.ps1` and [docs/design/desktop.md](docs/design/desktop.md).
+- **macOS Desktop**: with Flutter 3.47.7 and Xcode installed, run `tooling/build-desktop-macos.sh --out dist` for one `.dmg` per chip (see [docs/design/desktop.md](docs/design/desktop.md)).
+- **Linux Desktop (x64)**: install the GTK3 build dependencies listed in [CONTRIBUTING.en.md](CONTRIBUTING.en.md), run `tooling/build-desktop-linux.sh --out dist`, and launch `dsh-go-linux-x64-*.AppImage` directly (or unpack the `.tar.gz` and run `./dsh_go`; see [docs/design/desktop.md](docs/design/desktop.md)).
 
 </details>
 

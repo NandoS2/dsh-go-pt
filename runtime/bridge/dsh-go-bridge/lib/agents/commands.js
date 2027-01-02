@@ -4,10 +4,12 @@ import { homedir } from 'node:os';
 import { join } from 'node:path';
 import { BadAnswer } from './asks.js';
 import { AgentError } from './hub.js';
+import { shareOf } from './peer-with.js';
 import { MADE_WINDOW } from './room-files.js';
 
 const MAX_MESSAGE = 4 * 1024 * 1024;
 const HISTORY_TURNS = 30;
+const NEVER_IDLE = 525_600; // a year of minutes: AgentHostSettings.neverIdle in the app
 const requestedTurns = n => Number.isSafeInteger(n) && n > 0 ? Math.min(HISTORY_TURNS, n) : undefined;
 const TARGET_KINDS = new Set(['create', 'resume']);
 const PLACEMENTS = new Set(['turn', 'steer', 'followup', 'now']);
@@ -221,6 +223,22 @@ export function createAgentCommands(hub, {
       if (!Number.isSafeInteger(length) || length < 0 || length > MADE_WINDOW) throw bad(`length must be an integer from 0 to ${MADE_WINDOW}`);
       return fitting(message, await hub.rooms.madeRead({ room, task, path, asset, offset, length }), 'too-large', 'file');
     },
+    // A window of a file another agent handed to one here (peer-files.js); `length: 0` only tells about it.
+    async 'hand-read'(message) {
+      const { ref, offset, length } = message;
+      if (!Number.isSafeInteger(offset) || offset < 0) throw bad('offset must be a non-negative integer');
+      if (!Number.isSafeInteger(length) || length < 0 || length > MADE_WINDOW) throw bad(`length must be an integer from 0 to ${MADE_WINDOW}`);
+      if (!hub.peers) throw new AgentError('unsupported', 'this host keeps no files');
+      return fitting(message, await hub.peers.files.open(ref, { offset, length }), 'too-large', 'file');
+    },
+    // Ends what `send` shared with another agent (peer-shares.js); one that is over already is no error.
+    async 'share-stop'(message) {
+      const share = shareOf(message.share);
+      if (!share) throw bad('share is required');
+      if (!hub.peers) throw new AgentError('unsupported', 'this host shares no conversations');
+      await hub.peers.shares.stop(share.id);
+      return {};
+    },
     async 'room-earlier'(message) {
       return hub.rooms.earlier({ room: str(message.room, 64), epoch: message.epoch, before: message.before });
     },
@@ -245,6 +263,14 @@ export function createAgentCommands(hub, {
     },
     async 'room-stop'(message) {
       await hub.rooms.stop({ room: str(message.room, 64) });
+      return {};
+    },
+    // `later`, not `id`: `id` is the channel request's own.
+    async 'later-cancel'(message) {
+      const later = str(message.later, 64);
+      if (!later) throw bad('later is required');
+      if (!hub.peers) throw new AgentError('unsupported', 'this host keeps nothing for later');
+      await hub.peers.later.cancel(later);
       return {};
     },
     async 'room-seat-mode'(message) {
@@ -451,7 +477,7 @@ export function createAgentCommands(hub, {
     },
     settings(message) {
       const { idleMinutes, maxLive, scanWsl } = message;
-      if (idleMinutes !== undefined && ![0, 5, 10, 30, 60].includes(idleMinutes)) throw bad('idleMinutes must be 0, 5, 10, 30 or 60');
+      if (idleMinutes !== undefined && ![0, 5, 10, 30, 60, NEVER_IDLE].includes(idleMinutes)) throw bad(`idleMinutes must be 0, 5, 10, 30, 60 or ${NEVER_IDLE}`);
       if (maxLive !== undefined && (!Number.isInteger(maxLive) || maxLive < 1 || maxLive > 16)) throw bad('maxLive must be an integer from 1 to 16');
       if (scanWsl !== undefined && typeof scanWsl !== 'boolean') throw bad('scanWsl must be a boolean');
       return hub.settings({ idleMinutes, maxLive, scanWsl });
@@ -538,7 +564,8 @@ export function createAgentCommands(hub, {
     async 'model-menu'(message) {
       const backend = str(message.backend, 128);
       if (!backend) throw bad('backend is required');
-      return hub.modelMenu(backend);
+      if (message.discover !== true) return hub.modelMenu(backend);
+      return hub.discoverMenu(backend, { refresh: message.refresh === true, locale: message.lang });
     },
     async capabilities(message) {
       return hub.capabilities(str(message.key, 1024) ?? '', { refreshModels: message.refreshModels === true });
@@ -553,6 +580,8 @@ export function createAgentCommands(hub, {
       const text = str(message.input?.text, 1024 * 1024);
       const clientMessageId = str(message.input?.clientMessageId, 256);
       if (text === undefined || !clientMessageId) throw bad('input.text and input.clientMessageId are required');
+      // Clients show an input under such an id as words of another agent, with what this host says came along.
+      if (clientMessageId.startsWith('peer-')) throw bad('clientMessageId is reserved');
       const placement = PLACEMENTS.has(message.placement) ? message.placement : 'turn';
       const images = message.input.images;
       return hub.submit(str(message.key, 1024) ?? '', { text, clientMessageId, ...(images === undefined ? {} : { images }) }, placement);

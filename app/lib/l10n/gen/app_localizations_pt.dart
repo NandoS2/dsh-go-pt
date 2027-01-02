@@ -3789,6 +3789,35 @@ class L10nPt extends L10n {
   String get peersWorkLook => 'Olhou a sala';
 
   @override
+  String get peersOwnWords => 'In your words';
+
+  @override
+  String get peersLook => 'look only';
+
+  @override
+  String get peersChange => 'may edit';
+
+  @override
+  String get peersPublish => 'may publish';
+
+  @override
+  String get peersShared => 'Conversation shared';
+
+  @override
+  String get peersToolLater => 'Later';
+
+  @override
+  String peersLaterAsk(String agent) {
+    return 'Ask $agent later';
+  }
+
+  @override
+  String get peersLaterTell => 'Announce';
+
+  @override
+  String get peersLaterCancel => 'Cancel what was due later';
+
+  @override
   String get agentSettingsTitle => 'Configurações do agente';
 
   @override
@@ -4122,6 +4151,16 @@ class L10nPt extends L10n {
 
   @override
   String get agentLimitsIdleNow => 'Imediatamente';
+
+  @override
+  String get agentLimitsIdleNever => 'Never';
+
+  @override
+  String get agentLimitsIdleNeverHint => 'When too many are running, the longest idle one still ends first';
+
+  @override
+  String get agentLimitsIdleNeverUnsupported =>
+      'This host doesn\'t support “Never” yet. Update DSH Go there and try again';
 
   @override
   String agentLimitsIdleMinutes(int minutes) {
@@ -8581,6 +8620,48 @@ class L10nPt extends L10n {
   String get agentWakeForImages => 'Ativar chat para ver imagens';
 
   @override
+  String get chatImagePrevious => 'Previous image';
+
+  @override
+  String get chatImageNext => 'Next image';
+
+  @override
+  String get chatImageAsk => 'Ask about this image';
+
+  @override
+  String get chatImageMarkUp => 'Mark up';
+
+  @override
+  String get chatImageMarkPen => 'Pen';
+
+  @override
+  String get chatImageMarkCircle => 'Circle';
+
+  @override
+  String get chatImageMarkArrow => 'Arrow';
+
+  @override
+  String get chatImageMarkText => 'Text';
+
+  @override
+  String get chatImageMarkColor => 'Color';
+
+  @override
+  String get chatImageMarkUndo => 'Undo';
+
+  @override
+  String get chatImageMarkRedo => 'Redo';
+
+  @override
+  String get chatImageMarkDone => 'Add to message';
+
+  @override
+  String chatImageCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count images', one: '1 image');
+    return '$_temp0';
+  }
+
+  @override
   String get commonCancel => 'Cancelar';
 
   @override
@@ -12813,6 +12894,48 @@ class L10nPt extends L10n {
   @override
   String get desktopNextIntro =>
       'Ative o acesso pelo navegador nas configurações do DSH NEXT, copie o link de login local e use o botão colar abaixo para preencher o endereço e o token. O acesso pela LAN pode permanecer desativado.';
+
+  @override
+  String get desktopControl => 'Control';
+
+  @override
+  String get desktopControlling => 'Controlling';
+
+  @override
+  String get desktopBackToThisComputer => 'Back to this computer';
+
+  @override
+  String get desktopSwitchComputer => 'Switch computer';
+
+  @override
+  String get desktopManageDevices => 'Manage devices';
+
+  @override
+  String get desktopPairedComputers => 'Paired computers';
+
+  @override
+  String get desktopControlSignedOut =>
+      'Sign in to DSH Remote under Devices to control other computers on your account';
+
+  @override
+  String get desktopControlPreparing => 'Getting ready to control other computers';
+
+  @override
+  String get desktopControlOutdated =>
+      'The host on this computer is too old to control other computers. Update DSH Go, reopen it and try again';
+
+  @override
+  String get desktopControlUnlisted => 'Couldn’t load the computers on this account';
+
+  @override
+  String desktopSwitcherRemote(String name, String status) {
+    return 'Controlling remote computer $name, $status. Switch computer';
+  }
+
+  @override
+  String desktopSwitcherHere(String name, String status) {
+    return 'Using this computer, $name, $status. Switch computer';
+  }
 
   @override
   String get macAutoStartHint => 'Iniciar ao entrar no sistema sem abrir janela, para este host ficar pronto';
@@ -17540,6 +17663,94 @@ class L10nPt extends L10n {
   @override
   String get roomArchiveBody =>
       'Remova as tarefas concluídas do quadro. A sala mantém seu histórico, resultados e arquivos.';
+
+  @override
+  String hiveRefusedModel(String model, String current) {
+    return 'could not use $model; this chat is still on $current. Pick another model and try again';
+  }
+
+  @override
+  String hiveRefusedModelOnly(String model) {
+    return 'could not use $model. Pick another model and try again';
+  }
+
+  @override
+  String hiveSeatModelTitle(String name) {
+    return '$name model';
+  }
+
+  @override
+  String hiveSeatModelSemantics(String name, String model) {
+    return '$name model: $model';
+  }
+
+  @override
+  String get hiveModelDefaultOwn => 'Its own choice';
+
+  @override
+  String get hiveModelDefaultLater => 'The open chat stays as it is; a fresh chat uses the default';
+
+  @override
+  String hiveEffortDefault(String level) {
+    return 'Default is $level';
+  }
+
+  @override
+  String get hiveModelsLoading => 'Reading the models, the first time can take a while';
+
+  @override
+  String get hiveModelsFailed => 'Couldn\'t read the model list';
+
+  @override
+  String get hiveModelsTooOld => 'This device needs an update before you can pick a model';
+
+  @override
+  String get hiveModelsAway => 'This device is out of reach; connect it to pick a model';
+
+  @override
+  String get hiveModelNotListed => 'Not on the current list';
+
+  @override
+  String hiveModelsNotInstalled(String agent) {
+    return '$agent wasn\'t found on this device; install it and try again';
+  }
+
+  @override
+  String hiveModelsSignIn(String agent) {
+    return '$agent isn\'t signed in on this device; sign in and try again';
+  }
+
+  @override
+  String get roomMemberMore => 'Name and folder';
+
+  @override
+  String get roomMemberNameAuto => 'Automatic name';
+
+  @override
+  String get hiveLaterTitle => 'Later';
+
+  @override
+  String hiveLaterAfter(String name) {
+    return 'After $name';
+  }
+
+  @override
+  String get hiveLaterGoing => 'Underway';
+
+  @override
+  String get hiveLaterInterrupted => 'Interrupted';
+
+  @override
+  String hiveCardCores(int count) {
+    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count cores', one: '$count core');
+    return '$_temp0';
+  }
+
+  @override
+  String get hiveCardBuilds => 'Builds for';
+
+  @override
+  String get hiveCardTools => 'Tools';
 
   @override
   String get hostDetailsConnectionType => 'Tipo de conexão';
@@ -28009,6 +28220,12 @@ class L10nPt extends L10n {
 
   @override
   String get remoteSignInAgain => 'Entrar de novo';
+
+  @override
+  String get remoteEnrollFailed => 'The app couldn’t join this computer’s sign-in. It will retry shortly';
+
+  @override
+  String get remoteSignInOnDevices => 'Sign in on the Devices page to control other computers on the same account';
 
   @override
   String get remoteHostSettings => 'Configurações do host';

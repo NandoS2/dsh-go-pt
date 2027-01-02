@@ -25,5 +25,14 @@
   "peersWorkTake": "Pegou uma tarefa",
   "peersWorkAdd": "Listou tarefas",
   "peersWorkStep": "Informou progresso",
-  "peersWorkLook": "Olhou a sala"
+  "peersWorkLook": "Olhou a sala",
+  "peersOwnWords": "In your words",
+  "peersLook": "look only",
+  "peersChange": "may edit",
+  "peersPublish": "may publish",
+  "peersShared": "Conversation shared",
+  "peersToolLater": "Later",
+  "peersLaterAsk": "Ask {agent} later",
+  "peersLaterTell": "Announce",
+  "peersLaterCancel": "Cancel what was due later"
 }

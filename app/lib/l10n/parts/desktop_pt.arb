@@ -253,5 +253,37 @@
   "desktopDshStartCancelled": "A inicialização do DSH foi cancelada. Você pode iniciá-la novamente.",
   "desktopDshNotResponding": "O DSH está em execução, mas não respondeu. Tente novamente mais tarde ou verifique os logs do DSH no computador de destino.",
   "desktopDshNpmMissing": "O npm não foi encontrado neste computador. Instale o Node.js com npm, reinicie o DSH Go neste computador e tente novamente.",
-  "desktopNextIntro": "Ative o acesso pelo navegador nas configurações do DSH NEXT, copie o link de login local e use o botão colar abaixo para preencher o endereço e o token. O acesso pela LAN pode permanecer desativado."
+  "desktopNextIntro": "Ative o acesso pelo navegador nas configurações do DSH NEXT, copie o link de login local e use o botão colar abaixo para preencher o endereço e o token. O acesso pela LAN pode permanecer desativado.",
+  "desktopControl": "Control",
+  "desktopControlling": "Controlling",
+  "desktopBackToThisComputer": "Back to this computer",
+  "desktopSwitchComputer": "Switch computer",
+  "desktopManageDevices": "Manage devices",
+  "desktopPairedComputers": "Paired computers",
+  "desktopControlSignedOut": "Sign in to DSH Remote under Devices to control other computers on your account",
+  "desktopControlPreparing": "Getting ready to control other computers",
+  "desktopControlOutdated": "The host on this computer is too old to control other computers. Update DSH Go, reopen it and try again",
+  "desktopControlUnlisted": "Couldn’t load the computers on this account",
+  "desktopSwitcherRemote": "Controlling remote computer {name}, {status}. Switch computer",
+  "@desktopSwitcherRemote": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "desktopSwitcherHere": "Using this computer, {name}, {status}. Switch computer",
+  "@desktopSwitcherHere": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "status": {
+        "type": "String"
+      }
+    }
+  }
 }

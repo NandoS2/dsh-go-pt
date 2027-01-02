@@ -114,14 +114,14 @@ final _reasoningHeading = RegExp(r'^(?:#{1,6}\s+(.+)|\*\*([^*]+)\*\*)$');
 
 class _ThinkingPillState extends State<ThinkingPill> with AutomaticKeepAliveClientMixin {
   /// O fork oculta blocos internos do agente no raciocinio; o filtro roda
-  /// uma vez por texto bruto e alimenta previa, tickers e texto expandido.
+  /// uma vez por texto bruto e alimenta previa e texto expandido.
   String? _rawReasoning;
-  String _reasoning = '';
+  String _filteredReasoning = '';
 
   String _filtered(String raw) {
-    if (raw == _rawReasoning) return _reasoning;
+    if (raw == _rawReasoning) return _filteredReasoning;
     _rawReasoning = raw;
-    return _reasoning = stripInternalBlocks(raw);
+    return _filteredReasoning = stripInternalBlocks(raw);
   }
 
   bool? _toggled;

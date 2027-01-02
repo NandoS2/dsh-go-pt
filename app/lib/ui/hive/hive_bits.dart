@@ -39,7 +39,11 @@ String hiveEventText(L10n l10n, HiveEvent event) => switch (event.kind) {
   HiveEventKind.done => l10n.hiveFinished(event.text),
   HiveEventKind.back => l10n.hiveGaveBack(event.text),
   HiveEventKind.need => l10n.hiveAsksYou(event.headline),
-  HiveEventKind.trouble => l10n.hiveTrouble(event.headline),
+  HiveEventKind.trouble => switch (event.refusedModel) {
+    (:final model, :final current?) => l10n.hiveRefusedModel(model, current),
+    (:final model, current: null) => l10n.hiveRefusedModelOnly(model),
+    null => l10n.hiveTrouble(event.headline),
+  },
   HiveEventKind.afresh => l10n.hiveAfresh,
   HiveEventKind.step => event.text,
 };
@@ -47,9 +51,11 @@ String hiveEventText(L10n l10n, HiveEvent event) => switch (event.kind) {
 /// Work going on is in the map and the tasks; the lists tell what was said and settled.
 bool hiveEventListed(HiveEvent event) => event.kind != HiveEventKind.step;
 
+String hiveSayTo(L10n l10n, String name) => l10n.hiveSayTo(hiveNameAmong(l10n, name));
+
 /// 「对 Codex 说…」: a name in Latin letters stands apart from the Chinese around it.
-String hiveSayTo(L10n l10n, String name) =>
-    l10n.hiveSayTo(l10n.localeName.startsWith('zh') && RegExp(r'^[ -~]+$').hasMatch(name) ? ' $name ' : name);
+String hiveNameAmong(L10n l10n, String name) =>
+    l10n.localeName.startsWith('zh') && RegExp(r'^[ -~]+$').hasMatch(name) ? ' $name ' : name;
 
 /// Who it is: its own mark on a tile a shade off what it lies on.
 class HiveMark extends StatelessWidget {
@@ -510,8 +516,8 @@ class HiveKey extends StatelessWidget {
           clipBehavior: Clip.antiAlias,
           child: InkWell(
             onTap: feelTap(onTap),
-            child: SizedBox(
-              height: height,
+            child: ConstrainedBox(
+              constraints: BoxConstraints(minHeight: height),
               child: Padding(
                 padding: EdgeInsetsDirectional.only(start: leading == null ? 13 : 7, end: 13),
                 child: Row(

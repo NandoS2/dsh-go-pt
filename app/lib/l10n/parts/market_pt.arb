@@ -149,10 +149,10 @@
   "marketReactionCute": "Visual ótimo",
   "marketReactionPolished": "Polido",
   "marketReactionFun": "Divertido",
-  "marketBookmarks": "Saved plugins",
-  "marketBookmarkDefault": "Default folder",
-  "marketBookmarkNew": "New folder",
-  "marketBookmarkRemove": "Remove from saved",
-  "marketSearchCommunity": "Search Community",
-  "marketSearchOfficial": "Search DSH Go Market"
+  "marketBookmarks": "Plugins salvos",
+  "marketBookmarkDefault": "Pasta padrão",
+  "marketBookmarkNew": "Nova pasta",
+  "marketBookmarkRemove": "Remover dos salvos",
+  "marketSearchCommunity": "Buscar na comunidade",
+  "marketSearchOfficial": "Buscar no DSH Go Market"
 }

@@ -355,9 +355,9 @@
   "agentStartupLastUsed": "Seguir o último usado",
   "agentStartupLastUsedSubtitle": "Reabre o último motor que você usou",
   "agentStartupUnavailable": "Não detectado no momento",
-  "agentWake": "Wake session",
-  "agentOpenCwdMissing": "The working directory on the host is missing or inaccessible. Restore access and try again.",
-  "agentRemoveNpm": "Uninstall {name} npm components",
+  "agentWake": "Acordar sessão",
+  "agentOpenCwdMissing": "O diretório de trabalho no host está ausente ou inacessível. Restaure o acesso e tente novamente.",
+  "agentRemoveNpm": "Desinstalar componentes npm de {name}",
   "@agentRemoveNpm": {
     "placeholders": {
       "name": {
@@ -365,5 +365,5 @@
       }
     }
   },
-  "agentRemoveNpmConfirm": "Uninstall only global npm packages that DSH Go installed on this host. Other apps and devices will also lose access to those commands. Independently installed components, sign-ins and chat history will stay."
+  "agentRemoveNpmConfirm": "Desinstalar apenas os pacotes npm globais que o DSH Go instalou neste host. Outros apps e dispositivos também perderão o acesso a esses comandos. Componentes instalados de forma independente, logins e histórico de conversas serão mantidos."
 }

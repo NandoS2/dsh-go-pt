@@ -156,9 +156,9 @@
   "agentLimitsMax": "Em execução simultânea, no máximo",
   "agentLimitsNote": "Só é encerrada uma sessão ociosa e que não esteja aberta em lugar nenhum; uma que esteja trabalhando ou aguardando você não é.",
   "agentLimitsFailed": "Não foi possível alterar: {detail}",
-  "agentCodexPackageMissing": "Codex is missing the package for this platform. Check that your npm registry has the package, then rescan in Agent settings or set a custom CLI path to a working copy of Codex.",
-  "agentCodexReinstall": "Reinstall Codex",
-  "agentCodexReinstallConfirm": "npm will install @openai/codex@{version} globally on this device, replacing the current global version. Codex may still fail to start if the registry lacks the platform package.",
+  "agentCodexPackageMissing": "O Codex está sem o pacote para esta plataforma. Verifique se o seu registro npm tem o pacote e depois faça uma nova verificação nas configurações do Agent ou defina um caminho de CLI personalizado para uma cópia funcional do Codex.",
+  "agentCodexReinstall": "Reinstalar o Codex",
+  "agentCodexReinstallConfirm": "O npm instalará @openai/codex@{version} globalmente neste dispositivo, substituindo a versão global atual. O Codex ainda pode falhar ao iniciar se o registro não tiver o pacote da plataforma.",
   "@agentCodexReinstallConfirm": {
     "placeholders": {
       "version": {
@@ -166,13 +166,13 @@
       }
     }
   },
-  "agentCodexServerCrash": "The Codex server crashed (SIGSEGV / 139). Check the CLI version and launch environment on the host. Include the crash time when reporting it.",
-  "agentRemoveComponent": "Uninstall component",
-  "agentRemoveSdk": "Uninstall Claude SDK",
-  "agentRemoveSdkConfirm": "Remove only the Claude SDK and bundled runtime installed by DSH Go on this host. A separate CLI, sign-ins, channels and conversation history will stay. You can reinstall the SDK later.",
-  "agentComponentBusy": "The component is in use. Close its active sessions and wait for sign-in or installation to finish.",
-  "agentRemoveAgy": "Uninstall Antigravity CLI",
-  "agentRemoveAgyConfirm": "Remove only the agy program downloaded to this host by DSH Go. Sign-in data and chat history stay on the host. Other devices will also need to wait until it is reinstalled.",
+  "agentCodexServerCrash": "O servidor do Codex travou (SIGSEGV / 139). Verifique a versão da CLI e o ambiente de inicialização no host. Inclua o horário do travamento ao reportar.",
+  "agentRemoveComponent": "Desinstalar componente",
+  "agentRemoveSdk": "Desinstalar o Claude SDK",
+  "agentRemoveSdkConfirm": "Remove apenas o Claude SDK e o runtime incluído instalados pelo DSH Go neste host. Uma CLI separada, logins, canais e histórico de conversas permanecerão. Você pode reinstalar o SDK depois.",
+  "agentComponentBusy": "O componente está em uso. Feche as sessões ativas e aguarde a conclusão do login ou da instalação.",
+  "agentRemoveAgy": "Desinstalar o Antigravity CLI",
+  "agentRemoveAgyConfirm": "Remove apenas o programa agy baixado para este host pelo DSH Go. Os dados de login e o histórico de chat permanecem no host. Outros dispositivos também precisarão aguardar até que ele seja reinstalado.",
   "agentCodexReinstallTitle": "Reinstall Codex?",
   "agentRemoveTitle": "Uninstall {name}?"
 }

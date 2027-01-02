@@ -196,7 +196,7 @@
   "plugslotsPlaceUnknown": "A interface web dele",
   "plugslotsChatEntry": "Plugins",
   "plugslotsChatWebFrom": "Plugins web · {names}",
-  "plugslotsNewCommandTitle": "Run this command in a new chat?",
-  "plugslotsNewCommandRun": "Create and run",
-  "plugslotsDraftPreserved": "Kept your current draft without replacing it."
+  "plugslotsNewCommandTitle": "Executar este comando em um novo chat?",
+  "plugslotsNewCommandRun": "Criar e executar",
+  "plugslotsDraftPreserved": "Seu rascunho atual foi mantido, sem substituí-lo."
 }

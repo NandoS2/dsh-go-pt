@@ -451,9 +451,9 @@
     }
   },
   "connectorsStateCredentials": "Credenciais ausentes",
-  "pluginsRemoteNativeHint": "DSH Remote does not show native plugin buttons or subagent status in chat. View them in the desktop app on the host.",
-  "pluginsRestartHelp": "How to restart",
-  "pluginsRemoteRestartHelp": "This app does not manage this DSH server and will not restart it automatically. Save your work and check that nobody is using it.\n\nFor the desktop app, quit it completely and reopen it. If you started DSH in a terminal, press Ctrl+C there, wait for it to exit and run the original command again (for example, dsh web) with the same options. For a system service, restart it in the service manager.\n\nReconnect when the host is ready.",
-  "pluginsRestartPending": "Restart pending",
+  "pluginsRemoteNativeHint": "O DSH Remote não mostra botões de plugin nativos nem o status de subagente no chat. Veja-os no app desktop no host.",
+  "pluginsRestartHelp": "Como reiniciar",
+  "pluginsRemoteRestartHelp": "Este app não gerencia este servidor DSH e não vai reiniciá-lo automaticamente. Salve seu trabalho e verifique se ninguém está usando.\n\nNo app desktop, feche-o completamente e abra de novo. Se você iniciou o DSH em um terminal, pressione Ctrl+C nele, aguarde encerrar e execute o comando original novamente (por exemplo, dsh web) com as mesmas opções. Para um serviço do sistema, reinicie-o no gerenciador de serviços.\n\nReconecte quando o host estiver pronto.",
+  "pluginsRestartPending": "Reinicialização pendente",
   "pluginsImportLocalWarning": "Its code runs on this device. Only install packages you trust."
 }

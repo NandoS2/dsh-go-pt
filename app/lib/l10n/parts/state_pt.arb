@@ -327,7 +327,7 @@
   "stateDiagnosticsSaved": "Salvo em {where}",
   "stateDownloadsPrefix": "Downloads/",
   "stateSharePluginCount": "{count, plural, =1{1 plugin} other{{count} plugins}}",
-  "stateShareSkillCount": "{count, plural, =1{1 habilidade} other{{count} habilidades}}",
+  "stateShareSkillCount": "{count, plural, =1{1 skill} other{{count} skills}}",
   "stateShareSettingCount": "{count, plural, =1{1 grupo de configurações} other{{count} grupos de configurações}}",
   "stateAlertCompletedReply": "Concluído · {reply}",
   "stateAlertErrorDetail": "Erro · {detail}",
@@ -390,10 +390,10 @@
   "statePasteDenied": "A colagem não foi permitida. Toque em Colar de novo.",
   "statePasteBusy": "O prompt de colagem ainda está fechando. Conclua ou cancele e tente de novo.",
   "statePasteFailed": "Não foi possível ler a área de transferência. Tente de novo ou digite.",
-  "stateChatSubagentOwned": "A subagent manages this session. Use the parent session instead.",
-  "stateChatSubagentModelUnavailable": "This subagent can’t switch models right now",
-  "stateChatSubagentModelUnconfirmed": "The model may have changed. Reopen the child chat to check.",
-  "stateChatSyncReceiving": "Receiving chat · {received}/{total} chunks",
+  "stateChatSubagentOwned": "Um subagente gerencia esta sessão. Use a sessão pai.",
+  "stateChatSubagentModelUnavailable": "Este subagente não pode trocar de modelo agora",
+  "stateChatSubagentModelUnconfirmed": "O modelo pode ter mudado. Reabra o chat filho para verificar.",
+  "stateChatSyncReceiving": "Recebendo chat · {received}/{total} chunks",
   "@stateChatSyncReceiving": {
     "placeholders": {
       "received": {
@@ -404,9 +404,9 @@
       }
     }
   },
-  "stateChatSyncPreparing": "Preparing chat",
-  "stateChatSyncCancelled": "Sync cancelled. Sync again to download the chat from the start.",
-  "stateChatSyncRetrying": "Retrying chat sync · attempt {attempt}",
+  "stateChatSyncPreparing": "Preparando chat",
+  "stateChatSyncCancelled": "Sincronização cancelada. Sincronize novamente para baixar o chat desde o início.",
+  "stateChatSyncRetrying": "Tentando sincronizar o chat novamente · tentativa {attempt}",
   "@stateChatSyncRetrying": {
     "placeholders": {
       "attempt": {
@@ -414,28 +414,28 @@
       }
     }
   },
-  "stateChatSyncSlow": "Slow connection. Waiting for the next chunk.",
-  "stateChatSendUnconfirmed": "The request timed out. The host may have received the message. Check the chat before retrying.",
-  "stateSubscriptionAccessPolicy": "This workspace does not allow this sign-in. Ask an administrator to check the ChatGPT policy for external apps.",
-  "stateFileOutsideWorkspace": "This file is outside the conversation’s workspace.",
-  "stateFileAccessDenied": "The host denied access to this file.",
-  "stateAttachmentWriteFailed": "The engine couldn’t save the attachment. Check free space and write permissions on the host.",
-  "stateAttachmentCodecUnavailable": "The engine’s image codec is unavailable.",
-  "stateForumRefused": "The forum refused the connection. Try again later or switch networks.",
-  "stateForumTimedOut": "The forum timed out. Try again later or switch networks.",
-  "stateForumTlsFailed": "Couldn’t establish a secure connection to the forum.",
-  "stateCredentialWriteRejected": "The engine couldn’t save the credential. Check the credentials file and its write permissions.",
-  "stateMissingProviderCredential": "Missing API key (MISSING_CREDENTIAL)",
-  "stateProviderLanUnreachable": "Can’t reach the local network service. Check the Base URL, the address the service listens on, and LAN access and VPN settings on the device running the engine.",
-  "stateProviderWriteRejected": "The host rejected the provider settings. Check model and protocol compatibility and write permissions for the host’s config directory.",
-  "stateProviderKeyServiceAccount": "Enter an API key. Configure service account JSON on the host.",
-  "statePluginStopProfile": "Disable the plugin in its details, restart the engine on this host, then try again.",
-  "statePluginPackageMismatch": "Incompatible plugin dependencies",
-  "statePluginPackageEngine": "The host’s Node.js or pnpm version does not meet the requirements. Check the required versions in Details or choose a compatible plugin version.",
-  "statePluginPackagePlatform": "This package does not support the host’s operating system or processor architecture. Choose a compatible version or another host.",
-  "statePluginPackagePeers": "The host is missing a peer dependency or has an incompatible version. Check Details for the packages and versions required.",
-  "stateChatCorrupt": "This conversation’s history is damaged. Keep the original, export diagnostics, and use a new chat for now.",
-  "stateChatSyncEta": "About {time} left",
+  "stateChatSyncSlow": "Conexão lenta. Aguardando o próximo chunk.",
+  "stateChatSendUnconfirmed": "A solicitação expirou. O host pode ter recebido a mensagem. Verifique o chat antes de tentar novamente.",
+  "stateSubscriptionAccessPolicy": "Este workspace não permite este login. Peça a um administrador para verificar a política do ChatGPT para apps externos.",
+  "stateFileOutsideWorkspace": "Este arquivo está fora do workspace da conversa.",
+  "stateFileAccessDenied": "O host negou o acesso a este arquivo.",
+  "stateAttachmentWriteFailed": "O engine não conseguiu salvar o anexo. Verifique o espaço livre e as permissões de gravação no host.",
+  "stateAttachmentCodecUnavailable": "O codec de imagem do engine não está disponível.",
+  "stateForumRefused": "O fórum recusou a conexão. Tente novamente mais tarde ou troque de rede.",
+  "stateForumTimedOut": "O fórum expirou o tempo limite. Tente novamente mais tarde ou troque de rede.",
+  "stateForumTlsFailed": "Não foi possível estabelecer uma conexão segura com o fórum.",
+  "stateCredentialWriteRejected": "O engine não conseguiu salvar a credencial. Verifique o arquivo de credenciais e suas permissões de gravação.",
+  "stateMissingProviderCredential": "API key ausente (MISSING_CREDENTIAL)",
+  "stateProviderLanUnreachable": "Não é possível acessar o serviço da rede local. Verifique a Base URL, o endereço em que o serviço escuta e as configurações de acesso à LAN e VPN no dispositivo que executa o engine.",
+  "stateProviderWriteRejected": "O host rejeitou as configurações do provedor. Verifique a compatibilidade de modelo e protocolo e as permissões de gravação do diretório de configuração do host.",
+  "stateProviderKeyServiceAccount": "Insira uma API key. Configure o JSON da conta de serviço no host.",
+  "statePluginStopProfile": "Desative o plugin nos detalhes dele, reinicie o motor neste host e tente novamente.",
+  "statePluginPackageMismatch": "Dependências de plugin incompatíveis",
+  "statePluginPackageEngine": "A versão de Node.js ou pnpm do host não atende aos requisitos. Verifique as versões necessárias em Detalhes ou escolha uma versão compatível do plugin.",
+  "statePluginPackagePlatform": "Este pacote não é compatível com o sistema operacional ou a arquitetura do processador do host. Escolha uma versão compatível ou outro host.",
+  "statePluginPackagePeers": "O host não tem uma dependência de par ou tem uma versão incompatível. Verifique em Detalhes os pacotes e versões necessários.",
+  "stateChatCorrupt": "O histórico desta conversa está danificado. Mantenha o original, exporte os diagnósticos e use uma nova conversa por enquanto.",
+  "stateChatSyncEta": "Faltam cerca de {time}",
   "@stateChatSyncEta": {
     "placeholders": {
       "time": {
@@ -443,6 +443,6 @@
       }
     }
   },
-  "stateChatSyncRestartHint": "Retrying will start the download over.",
-  "stateChatSyncRecent": "Load recent messages first"
+  "stateChatSyncRestartHint": "Tentar novamente reiniciará o download do início.",
+  "stateChatSyncRecent": "Carregue as mensagens recentes primeiro"
 }

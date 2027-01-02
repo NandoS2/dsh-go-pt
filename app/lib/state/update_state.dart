@@ -745,7 +745,8 @@ class AppUpdateController extends Notifier<AppUpdateState> {
     final run = _run;
     final prefs = _prefs;
     final now = _now();
-    final checker = UpdateChecker(http: _http, sources: _sources, userAgent: _userAgent);
+    final sources = ref.read(updateSourcesProvider).withPreference(state.sourcePreference);
+    final checker = UpdateChecker(http: _http, sources: sources, userAgent: _userAgent);
     final result = await checker.check(preferred: prefs?.getString(_endpointKey));
     if (!ref.mounted) return UpdateCheckPhase.idle;
     unawaited(prefs?.setInt(_attemptKey, now.millisecondsSinceEpoch));
@@ -921,7 +922,7 @@ class AppUpdateController extends Notifier<AppUpdateState> {
     final release = state.latest;
     final asset = state.asset;
     if (!ref.mounted || release == null || asset == null || state.busy) return;
-    final sources = _sources;
+    final sources = ref.read(updateSourcesProvider).withPreference(state.sourcePreference);
     final mirror = _prefs?.getString(_mirrorKey);
     final run = ++_run;
     bool owns() => ref.mounted && run == _run;

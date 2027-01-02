@@ -174,5 +174,8 @@
   "agentRemoveAgy": "Desinstalar o Antigravity CLI",
   "agentRemoveAgyConfirm": "Remove apenas o programa agy baixado para este host pelo DSH Go. Os dados de login e o histórico de chat permanecem no host. Outros dispositivos também precisarão aguardar até que ele seja reinstalado.",
   "agentCodexReinstallTitle": "Reinstalar o Codex?",
-  "agentRemoveTitle": "Desinstalar {name}?"
+  "agentRemoveTitle": "Desinstalar {name}?",
+  "agentLimitsIdleNever": "Never",
+  "agentLimitsIdleNeverHint": "When too many are running, the longest idle one still ends first",
+  "agentLimitsIdleNeverUnsupported": "This host doesn't support “Never” yet. Update DSH Go there and try again"
 }

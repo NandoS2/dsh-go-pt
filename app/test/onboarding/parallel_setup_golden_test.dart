@@ -65,6 +65,12 @@ Future<void> _pickSlim(WidgetTester tester) async {
   await tester.pump(const Duration(milliseconds: 600));
 }
 
+Future<void> _signIn(WidgetTester tester) async {
+  await tester.tap(find.byType(FilledButton).first);
+  await tester.pump();
+  await tester.pump(const Duration(milliseconds: 600));
+}
+
 /// One golden, light only: `goldens/<name>_light.png`, or the English one.
 void _light(
   String name,

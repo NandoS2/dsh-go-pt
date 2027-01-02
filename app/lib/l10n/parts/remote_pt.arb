@@ -788,5 +788,7 @@
   "remoteSshReenterHint": "O app tentará novamente e manterá as credenciais que conseguir ler. Insira novamente o restante, incluindo a passphrase da chave, se houver. Ao salvar, os itens ilegíveis deixados em branco são removidos. Cancele a edição para manter as credenciais salvas inalteradas.",
   "remoteRestartManagedTitle": "Reiniciar o DSH em “{name}”?",
   "remoteStopManagedTitle": "Parar o DSH em “{name}”?",
-  "remoteSshReenterTitle": "Inserir as credenciais novamente?"
+  "remoteSshReenterTitle": "Inserir as credenciais novamente?",
+  "remoteEnrollFailed": "The app couldn’t join this computer’s sign-in. It will retry shortly",
+  "remoteSignInOnDevices": "Sign in on the Devices page to control other computers on the same account"
 }

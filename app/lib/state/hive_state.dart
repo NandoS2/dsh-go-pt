@@ -21,6 +21,7 @@ import 'agent_settings_state.dart';
 import 'computer_introductions.dart' show ComputerIntroducer, computerIntroducerProvider;
 import 'computers_state.dart';
 import 'connection_state.dart';
+import 'hive_later.dart';
 import 'hive_room_cache.dart';
 import 'hosts_state.dart';
 import 'read_list_epoch.dart';
@@ -250,9 +251,16 @@ final _hiveSshAgentHostIdsProvider = FutureProvider.autoDispose<List<String>>((r
   return enabled;
 });
 
-List<RelayHost> _hiveRelayHosts(Ref ref) => isDesktop
-    ? const []
-    : ref.watch(relayAccountProvider.select((a) => a.value?.signedIn == true ? a.value!.hosts : const <RelayHost>[]));
+// A computer's own host keeps the hive's links to the account's others. Here only the one in use counts:
+// it may be a paired computer too, which must not be dialled a second time.
+List<RelayHost> _hiveRelayHosts(Ref ref) {
+  final active = ref.watch(activeHostProvider);
+  if (isDesktop && active.kind != HostKind.relay) return const [];
+  final hosts = ref.watch(
+    relayAccountProvider.select((a) => a.value?.signedIn == true ? a.value!.hosts : const <RelayHost>[]),
+  );
+  return isDesktop ? [...hosts.where((h) => HostRef.relay(h.id) == active)] : hosts;
+}
 
 /// Whether any cross-device host (paired computer, online relay host, or Hive-enabled SSH host) is configured.
 final hiveHasCrossDeviceHostsProvider = Provider.autoDispose<bool>((ref) {
@@ -735,6 +743,12 @@ class HiveCell {
 
 enum HiveEventKind { say, claim, step, done, need, back, trouble, afresh }
 
+/// Why a member stopped, when it is over a model its agent did not accept ([RoomRecord.refusedModel]).
+String hiveRefusedModelText(L10n l10n, ({String model, String? current}) refused) => switch (refused.current) {
+  final current? => l10n.hiveRefusedModel(refused.model, current),
+  null => l10n.hiveRefusedModelOnly(refused.model),
+};
+
 /// Something that happened, for the map, the list and the timeline alike.
 @immutable
 class HiveEvent {
@@ -751,6 +765,7 @@ class HiveEvent {
     this.about,
     this.room,
     this.task,
+    this.refusedModel,
   }) : replayTime = replayTime ?? time;
 
   final String id;
@@ -779,6 +794,9 @@ class HiveEvent {
   final String text;
   final String? room;
   final RoomTask? task;
+
+  /// For [HiveEventKind.trouble]: [RoomRecord.refusedModel]; [text] has the Host's own words for it.
+  final ({String model, String? current})? refusedModel;
 
   /// What a glance shows.
   String get headline => headlineOf(text);
@@ -848,6 +866,7 @@ class HiveModel {
     required this.events,
     this.seatCells = const {},
     this.away = const {},
+    this.later = const [],
   });
 
   final List<HiveSource> devices;
@@ -879,6 +898,9 @@ class HiveModel {
 
   /// Oldest first.
   final List<HiveEvent> events;
+
+  /// What agents settled on for later, ended ones too: `hiveLaterListed` picks those to show.
+  final List<HiveLaterItem> later;
 
   int get agents => cells.length - 1;
   int get busy => cells.values.where((cell) => cell.busy).length;
@@ -1105,6 +1127,35 @@ class HiveModel {
       final order = a.event.replayTime.compareTo(b.event.replayTime);
       return order == 0 ? a.index.compareTo(b.index) : order;
     });
+
+    // Whom something for later is meant for: in a room its member, else the agent.
+    HiveLaterItem? laterOf(_Device device, HiveLater later) {
+      final state = hiveLaterStateAt(later, until);
+      if (state == null) return null;
+      final [key, ...rest] = later.to.split('@');
+      final parts = key.split('/');
+      final seat = parts.length == 3 && parts.first == 'room'
+          ? rooms.where((room) => room.id == parts[1]).firstOrNull?.view.seats[parts[2]]
+          : null;
+      // A member's address does not say where it is; its seat does.
+      final home = seat != null
+          ? deviceOf(seat.node)
+          : rest.isEmpty
+          ? device
+          : deviceOf(rest.last);
+      final agent = seat?.agent ?? (parts.first == 'room' ? '' : parts.first);
+      return HiveLaterItem(
+        id: '${device.at}/${later.id}',
+        device: device.index,
+        later: later,
+        state: state,
+        agent: agent,
+        name: seat != null ? hiveSeatName(seat) : hiveAgentName(agent, later.toLabel.isEmpty ? agent : later.toLabel),
+        elsewhere: home != device,
+        place: home?.source.name,
+      );
+    }
+
     return HiveModel(
       devices: sources,
       cells: cells,
@@ -1112,6 +1163,10 @@ class HiveModel {
       events: [for (final item in timeline) item.event],
       seatCells: seatCells,
       away: away,
+      later: [
+        for (final device in devices)
+          for (final later in device.source.view.later) ?laterOf(device, later),
+      ],
     );
   }
 
@@ -1143,6 +1198,7 @@ class HiveModel {
         text: text,
         room: room,
         task: task,
+        refusedModel: record.refusedModel,
       );
       if (record.say case final say? when say.isNotEmpty) {
         yield event(

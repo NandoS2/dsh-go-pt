@@ -36,7 +36,7 @@
     }
   },
   "tavernScriptDeleteMessage": "As variáveis e os botões dele vão junto. Não dá para recuperar.",
-  "tavernChatScripts": "Scripts",
+  "tavernChatScripts": "Roteiros",
   "tavernChatScriptsNote": "Na ordem em que rodam",
   "tavernScriptSourceGlobal": "Global",
   "tavernScriptSourcePreset": "Predefinição",

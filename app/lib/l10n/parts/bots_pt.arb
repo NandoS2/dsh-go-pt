@@ -55,7 +55,7 @@
   "botsMessagesIncomplete": "Mensagens de alguns membros não carregaram · Tentar de novo",
   "botsDateTime": "{date} {time}",
   "botsViewDetails": "Ver detalhes",
-  "botsAdmin": "Admin",
+  "botsAdmin": "Administrador",
   "botsFullTextChanged": "Esta conversa mudou",
   "botsFullTextReopen": "Abra a mensagem de novo",
   "botsFullTextReadFailed": "Não foi possível carregar o texto completo",
@@ -220,7 +220,7 @@
   "botsSetAdmin": "Tornar admin",
   "botsRemoveMember": "Remover do grupo",
   "botsDeleteRoomBody": "Os registros do grupo ficam. As memórias vão para o arquivo.",
-  "botsNamedAdmin": "Admin {name}",
+  "botsNamedAdmin": "Administrador {name}",
   "botsRoomWorkingCount": "{count, plural, =1{1 trabalhando} other{{count} trabalhando}}",
   "botsMembersCountTitle": "{count, plural, =1{Membros · 1} other{Membros · {count}}}",
   "botsStopMember": "Parar",
@@ -325,7 +325,7 @@
   "botsPetWhaleGirl": "Baleia garota",
   "botsPetPinkFish": "Peixe rosado",
   "botsPetNone": "Nenhum",
-  "botsPets": "Pets",
+  "botsPets": "Mascotes",
   "botsPetSource": "Do DSH-TUI",
   "botsPetImport": "Importar",
   "botsPetImportHint": "Traga seu próprio pet em pixels: um zip com pack.json e folhas PNG de quadros; o formato está em docs/design/pets.md no repositório. Mantenha pressionado um pet importado para excluí-lo.",
@@ -501,5 +501,5 @@
   },
   "botsPetFollowHost": "Deixar o host escolher o pet",
   "botsPetFollowHostHint": "Use um pet instalado no ui.json deste host. Escolher um pet manualmente desativa esta opção. O pet.id atual é {id}.",
-  "botsFolderUse": "Use it"
+  "botsFolderUse": "Usar"
 }

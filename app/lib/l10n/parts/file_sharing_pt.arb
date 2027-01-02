@@ -45,6 +45,6 @@
   "fileSharingBackupUnavailable": "Não é possível escolher um local. Verifique o modo de manutenção ou copie os arquivos manualmente em um gerenciador de arquivos.",
   "fileSharingBackupDshOnly": "Fazer backup apenas de /root/.dsh",
   "fileSharingBackupDshOnlyHint": "Inclui conversas legíveis, caches de histórico e configurações desta pasta. Exclui o workspace e outras pastas.",
-  "fileSharingBackupAsk": "Back up the home folder?",
-  "fileSharingBackupConfirm": "Choose location"
+  "fileSharingBackupAsk": "Fazer backup da pasta home?",
+  "fileSharingBackupConfirm": "Escolher local"
 }

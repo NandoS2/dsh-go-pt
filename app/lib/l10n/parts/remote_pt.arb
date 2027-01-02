@@ -48,8 +48,8 @@
   "remoteErrTooManyRequests": "Muitas solicitações",
   "remoteErrHostUnreachable": "Não é possível acessar o host remoto",
   "remoteErrRemoteConnection": "Não foi possível conectar remotamente",
-  "remoteOnline": "Online",
-  "remoteOffline": "Offline",
+  "remoteOnline": "Conectado",
+  "remoteOffline": "Desconectado",
   "remoteUnavailable": "Indisponível",
   "remoteErrHostNotFound": "Host não encontrado",
   "remoteConnectionStopped": "Conexão remota interrompida",
@@ -272,7 +272,7 @@
   },
   "remotePathDirect": "Direto",
   "remotePathTurn": "TURN",
-  "remotePathRelay": "Relay",
+  "remotePathRelay": "Retransmissor",
   "remoteConnectedSsh": "Conectado · SSH {address}",
   "remoteErrRefreshHosts": "Não foi possível atualizar a lista de hosts",
   "remoteHostOfflineHint": "“{name}” está offline. Inicie o DSH nesse computador e tente de novo.",
@@ -321,7 +321,7 @@
   "remoteSshHostIntro": "Conecte-se ao DSH no seu computador ou servidor",
   "remoteHostBasicInfo": "Informações básicas",
   "remoteHostNameHint": "Por exemplo: computador, Mac de casa",
-  "remoteHost": "Host",
+  "remoteHost": "Servidor",
   "remoteHostAddressHint": "192.168.1.20 ou example.com",
   "remoteUsername": "Nome de usuário",
   "remotePort": "Porta",
@@ -484,7 +484,7 @@
   "devicesLoadFailed": "Não foi possível carregar a lista de dispositivos",
   "devicesUnavailable": "Este host não fornece uma lista de dispositivos",
   "devicesThisDevice": "Este dispositivo",
-  "devicesOnline": "Online",
+  "devicesOnline": "Conectado",
   "devicesLastSignIn": "Entrou em {when}",
   "@devicesLastSignIn": {
     "placeholders": {
@@ -786,7 +786,7 @@
   "remoteSshCredentialsReadFailed": "Não foi possível ler os dados de acesso deste host.",
   "remoteSshReenter": "Inserir credenciais novamente",
   "remoteSshReenterHint": "O app tentará novamente e manterá as credenciais que conseguir ler. Insira novamente o restante, incluindo a passphrase da chave, se houver. Ao salvar, os itens ilegíveis deixados em branco são removidos. Cancele a edição para manter as credenciais salvas inalteradas.",
-  "remoteRestartManagedTitle": "Restart DSH on “{name}”?",
-  "remoteStopManagedTitle": "Stop DSH on “{name}”?",
-  "remoteSshReenterTitle": "Re-enter credentials?"
+  "remoteRestartManagedTitle": "Reiniciar o DSH em “{name}”?",
+  "remoteStopManagedTitle": "Parar o DSH em “{name}”?",
+  "remoteSshReenterTitle": "Inserir as credenciais novamente?"
 }

@@ -224,5 +224,5 @@
   "mcpPlaywrightProfile": "Diretório do perfil do navegador (opcional)",
   "mcpPlaywrightProfileHint": "Deixe em branco para esquecer os logins ao fechar. Para mantê-los, use um diretório dedicado no host. Evite seu perfil pessoal do navegador.",
   "mcpPlaywrightOutput": "Diretório de saída no host (opcional)",
-  "mcpJsonUnsupported": "Configuration not supported"
+  "mcpJsonUnsupported": "Configuração não suportada"
 }

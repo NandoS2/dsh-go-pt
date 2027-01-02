@@ -67,7 +67,7 @@
   },
   "desktopPathLan": "Rede local",
   "desktopPathP2p": "Direto",
-  "desktopPathRelay": "Relay",
+  "desktopPathRelay": "Retransmissor",
   "desktopRemove": "Remover",
   "desktopRemoveAsk": "Remover “{name}”?",
   "@desktopRemoveAsk": {
@@ -209,7 +209,7 @@
   "desktopRelaySaveFailed": "Não foi possível salvar as configurações do relay. Tente de novo.",
   "desktopJoinRelayTokenBody": "O relay deste link exige um token de acesso. Informe-o para continuar entrando.",
   "desktopJoinRelayAuthFailed": "Não foi possível entrar; o token de acesso do relay foi recusado",
-  "desktopRemoteAccountTitle": "DSH Remote",
+  "desktopRemoteAccountTitle": "DSH Remoto",
   "desktopRemoteOptionalBadge": "Opcional",
   "desktopRemoteAccountHint": "Conecte vários computadores entre redes com uma conta, ou use um servidor auto-hospedado",
   "desktopRemoteHostOnline": "Host on-line",

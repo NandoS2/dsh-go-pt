@@ -55,7 +55,7 @@
   "updateInstallKeepsData": "O DSH Go fecha para instalar. Suas conversas e configurações ficam.",
   "updateNoCompatiblePackage": "Nenhum pacote para este celular",
   "updateDownloading": "Baixando",
-  "updateDownloadSource": "Via {source}",
+  "updateDownloadSource": "Por {source}",
   "updateDownloadInBackgroundNote": "O download continua depois que você fechar esta janela",
   "updateVerifyingPackage": "Verificando pacote…",
   "updateVerifyingPackageNote": "Conferindo se o arquivo corresponde ao lançamento",

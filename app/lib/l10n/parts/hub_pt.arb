@@ -37,7 +37,7 @@
   "hubTabSubagents": "Subagentes",
   "hubTabJobs": "Tarefas",
   "hubSessionJobs": "Tarefas",
-  "hubPlugins": "Plugins",
+  "hubPlugins": "Plugues",
   "hubSettingsFullAccessTitle": "Ativar Acesso total?",
   "hubSettingsFullAccessBody": "A IA não perguntará antes de executar comandos ou alterar arquivos.",
   "hubSettingsStorageTitle": "Permitir que a IA acesse arquivos do celular?",
@@ -123,7 +123,7 @@
   "hubGroupAi": "IA",
   "hubGroupCapabilities": "Recursos",
   "hubGroupGeneral": "Geral",
-  "hubGroupHosts": "Hosts",
+  "hubGroupHosts": "Servidores",
   "hubGroupHelp": "Ajuda e sobre",
   "hubPersonalization": "Personalização",
   "hubPersonalizationAboutYou": "Sobre você",
@@ -422,5 +422,5 @@
   "hubHideReplyFork": "Mover Fork para o menu Mais",
   "hubHideReplyRegenerate": "Mover Regenerar para o menu Mais",
   "hubSessionQuestionIndex": "Suas perguntas",
-  "hubBackupRestoreTitle": "Replace current settings with this backup?"
+  "hubBackupRestoreTitle": "Substituir as configurações atuais por este backup?"
 }

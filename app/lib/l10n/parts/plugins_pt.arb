@@ -171,7 +171,7 @@
   "pluginsUnknownReason": "Motivo desconhecido",
   "pluginsBundleProblem": "Problema: {reason}",
   "pluginsRefreshFailure": "Não foi possível atualizar: {reason}",
-  "pluginsTitle": "Plugins",
+  "pluginsTitle": "Plugues",
   "pluginsRefresh": "Atualizar",
   "pluginsMarketTitle": "Mercado de plugins",
   "pluginsConnectToManage": "Conecte-se ao motor para gerenciar plugins",
@@ -232,7 +232,7 @@
   "pluginsDiagnosticsCopied": "Diagnóstico copiado",
   "pluginsDiagnostics": "Diagnóstico",
   "pluginsDiagnosticsDescription": "Inclua em relatórios de bugs. Sem chaves de API ou tokens.",
-  "pluginsRuntime": "Runtime",
+  "pluginsRuntime": "Ambiente de execução",
   "pluginsArchitecture": "Arquitetura",
   "pluginsBundledVersion": "Versão incluída",
   "pluginsInstalledVersion": "Versão instalada",
@@ -455,5 +455,5 @@
   "pluginsRestartHelp": "Como reiniciar",
   "pluginsRemoteRestartHelp": "Este app não gerencia este servidor DSH e não vai reiniciá-lo automaticamente. Salve seu trabalho e verifique se ninguém está usando.\n\nNo app desktop, feche-o completamente e abra de novo. Se você iniciou o DSH em um terminal, pressione Ctrl+C nele, aguarde encerrar e execute o comando original novamente (por exemplo, dsh web) com as mesmas opções. Para um serviço do sistema, reinicie-o no gerenciador de serviços.\n\nReconecte quando o host estiver pronto.",
   "pluginsRestartPending": "Reinicialização pendente",
-  "pluginsImportLocalWarning": "Its code runs on this device. Only install packages you trust."
+  "pluginsImportLocalWarning": "O código dele é executado neste dispositivo. Instale apenas pacotes confiáveis."
 }

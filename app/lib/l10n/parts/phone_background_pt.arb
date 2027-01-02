@@ -10,7 +10,7 @@
   "phoneBackgroundNotificationBlocked": "Permita alertas pop-up para as notificações de controle do celular",
   "phonePrivilegedUpgrade": "Esta versão não aceita esse canal privilegiado. Atualize o DSH Go.",
   "phonePrivilegedSui": "Sui",
-  "phonePrivilegedRoot": "Root",
+  "phonePrivilegedRoot": "Superusuário",
   "phonePrivilegedSuiDescription": "Usa a interface do módulo Sui; pede permissão só quando você toca.",
   "phonePrivilegedRootDescription": "Funciona com Magisk, KernelSU ou APatch. Roda o primeiro comando root só depois que você escolher.",
   "phonePrivilegedRootPrepare": "Autorizar root",

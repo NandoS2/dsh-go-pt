@@ -77,7 +77,7 @@
       }
     }
   },
-  "viewUiSummaryApp": "[Mini app] {value}",
+  "viewUiSummaryApp": "[Miniapp] {value}",
   "@viewUiSummaryApp": {
     "placeholders": {
       "value": {

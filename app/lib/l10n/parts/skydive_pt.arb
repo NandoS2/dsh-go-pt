@@ -143,6 +143,6 @@
   "skydiveGatewayError": "Não foi possível ler as configurações do serviço em tempo real. Configure o serviço novamente.",
   "skydiveGatewayProtocol": "Esperava-se uma sessão WebRTC do Skydive. Verifique a URL e o suporte a H.264.",
   "skydiveGatewayAuth": "O serviço rejeitou a API key. Verifique a chave e as permissões.",
-  "skydiveEntryHint": "ChatGPT watches the screen live and acts",
+  "skydiveEntryHint": "O ChatGPT observa a tela ao vivo e age",
   "skydiveExperimental": "Beta"
 }

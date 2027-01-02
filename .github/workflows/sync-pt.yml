@@ -91,7 +91,7 @@ jobs:
         run: |
           body=$(printf 'O upstream **%s** não pôde ser mesclado automaticamente em `main`.\n\n```\n%s\n```\n\nResolva manualmente e rode este workflow de novo.\n' \
             "$UPSTREAM_SHA" "$(cat /tmp/conflict.txt 2>/dev/null)")
-          gh issue create --title "Sync pt-BR bloqueado: conflito com upstream $UPSTREAM_SHA" --body "$body" || true
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "Sync pt-BR bloqueado: conflito com upstream $UPSTREAM_SHA" --body "$body" || true
           exit 1
 
       - name: Preencher chaves novas com inglês

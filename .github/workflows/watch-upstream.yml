@@ -69,12 +69,12 @@ jobs:
         run: |
           set -euo pipefail
           TITLE="Upstream novo: ${{ steps.up.outputs.short }}"
-          N=$(gh issue list --search 'in:title "Upstream novo"' --state open --json number --jq '.[0].number // empty')
+          N=$(gh issue list --repo "$GITHUB_REPOSITORY" --search 'in:title "Upstream novo"' --state open --json number --jq '.[0].number // empty')
           if [ -n "$N" ]; then
-            gh issue comment "$N" --body-file /tmp/body.md
+            gh issue comment "$N" --repo "$GITHUB_REPOSITORY" --body-file /tmp/body.md
             echo "comentado na issue #$N"
           else
-            gh issue create --title "$TITLE" --body-file /tmp/body.md
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body-file /tmp/body.md
           fi
 
       - name: Avisar no Telegram
